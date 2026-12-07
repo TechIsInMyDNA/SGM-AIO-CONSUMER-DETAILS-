@@ -58,8 +58,8 @@
       "due_date": "2026-10-17",
       "due_type": "recurring",
       "due_recur": "monthly",
-      "last_paid_date": "2026-11-11",
-      "last_paid_amount": "3410"
+      "last_paid_date": "2026-12-07",
+      "last_paid_amount": "3620"
     },
     {
       "category": "DTH",
@@ -635,6 +635,14 @@
     }
   ],
   "payment_history": [
+    {
+      "date": "7/12/2026, 6:23:21 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010149121",
+      "amount": "3620",
+      "mode": "Credit Card",
+      "notes": "AZ016341182255YQ5zbM"
+    },
     {
       "date": "7/12/2026, 6:13:33 pm",
       "target": "PAYAL JEWELLERS (MSEB)",

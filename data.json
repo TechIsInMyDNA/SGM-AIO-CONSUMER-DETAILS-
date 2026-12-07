@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_sync": "2026-11-26",
+  "last_sync": "2026-12-07",
   "accounts": [
     {
       "category": "MSEB",
@@ -170,8 +170,8 @@
       "id": "430011429372",
       "extra": "BU: 1937",
       "name": "SUSHIL CHANDRAKANT CHHITARKA",
-      "last_paid_date": "2026-10-25",
-      "last_paid_amount": "6640"
+      "last_paid_date": "2026-12-07",
+      "last_paid_amount": "2540"
     },
     {
       "category": "MSEB",
@@ -635,6 +635,14 @@
     }
   ],
   "payment_history": [
+    {
+      "date": "7/12/2026, 6:13:33 pm",
+      "target": "PAYAL JEWELLERS (MSEB)",
+      "id": "430011429372",
+      "amount": "2540",
+      "mode": "Credit Card",
+      "notes": "HGANP0E2810124640527"
+    },
     {
       "date": "26/11/2026, 4:21:22 pm",
       "target": "SUSHIL UNCLE (MSEB)",

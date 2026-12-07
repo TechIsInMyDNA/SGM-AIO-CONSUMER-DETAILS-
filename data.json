@@ -46,8 +46,8 @@
       "due_date": "2026-10-17",
       "due_type": "recurring",
       "due_recur": "monthly",
-      "last_paid_date": "2026-11-11",
-      "last_paid_amount": "9170"
+      "last_paid_date": "2026-12-07",
+      "last_paid_amount": "9510"
     },
     {
       "category": "MSEB",
@@ -635,6 +635,14 @@
     }
   ],
   "payment_history": [
+    {
+      "date": "7/12/2026, 6:26:58 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010002715",
+      "amount": "9510",
+      "mode": "Credit Card",
+      "notes": "HGANP0CA150124741302"
+    },
     {
       "date": "7/12/2026, 6:23:21 pm",
       "target": "PAPPU CHHITARKA (MSEB)",

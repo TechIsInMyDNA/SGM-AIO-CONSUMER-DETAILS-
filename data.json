@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_sync": "2026-12-07",
+  "last_sync": "2026-12-08",
   "accounts": [
     {
       "category": "MSEB",
@@ -22,8 +22,8 @@
       "due_date": "2026-10-19",
       "due_type": "recurring",
       "due_recur": "monthly",
-      "last_paid_date": "2026-10-17",
-      "last_paid_amount": "1280"
+      "last_paid_date": "2026-12-08",
+      "last_paid_amount": "680"
     },
     {
       "category": "MSEB",
@@ -635,6 +635,14 @@
     }
   ],
   "payment_history": [
+    {
+      "date": "8/12/2026, 8:08:17 pm",
+      "target": "VIJAY MUNDRA (MSEB)",
+      "id": "430010202889",
+      "amount": "680",
+      "mode": "Credit Card",
+      "notes": "SBM ONE CARD/2065685577910453850"
+    },
     {
       "date": "7/12/2026, 6:26:58 pm",
       "target": "PAPPU CHHITARKA (MSEB)",

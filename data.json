@@ -179,8 +179,8 @@
       "id": "430010145648",
       "extra": "BU: 1937",
       "name": "THE CHIEF OFFICER M.C.",
-      "last_paid_date": "2026-11-19",
-      "last_paid_amount": "2090",
+      "last_paid_date": "2026-12-15",
+      "last_paid_amount": "1660",
       "due_date": "2026-11-19",
       "due_type": "recurring",
       "due_recur": "monthly"
@@ -635,6 +635,14 @@
     }
   ],
   "payment_history": [
+    {
+      "date": "15/12/2026, 8:57:41 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010145648",
+      "amount": "1660",
+      "mode": "Credit Card",
+      "notes": "AXIS/CC/HGANP0C96A0178924636"
+    },
     {
       "date": "15/12/2026, 8:55:53 pm",
       "target": "SANJU UNCLE (MSEB)",

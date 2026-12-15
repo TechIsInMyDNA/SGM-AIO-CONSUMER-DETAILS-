@@ -304,7 +304,7 @@
       <input type="text" id="payNotes" placeholder="e.g. Sept Electricity Bill">
     </div>
     <div style="display:flex; gap:8px; margin-top:16px;">
-      <button class="btn-accent" style="flex:1; justify-content:center;" onclick="savePayment()">Save & Cloud Sync</button>
+      <button class="btn-accent" id="btnSavePayment" style="flex:1; justify-content:center;" onclick="savePayment()">Save & Cloud Sync</button>
       <button class="btn-ghost" onclick="closePayModal()">Cancel</button>
     </div>
   </div>
@@ -596,7 +596,7 @@ function getAutoRepoInfo() {
   return {
     user: savedCfg.user || user,
     repo: finalRepo,
-    branch: savedCfg.branch || 'data', // Dedicated data branch so GitHub Pages never rebuilds
+    branch: savedCfg.branch || 'data',
     file: savedCfg.file || 'data.json'
   };
 }
@@ -607,6 +607,32 @@ let currentPayTarget = null;
 let currentDueTargetId = null;
 let currentEditLogIndex = null;
 let isSyncing = false;
+let isModalOpen = false;
+let pendingPush = false;
+
+function persistLocal() {
+  try {
+    localStorage.setItem('sgm_local_data', JSON.stringify(masterData));
+  } catch (e) {
+    console.error("LocalStorage save failed:", e);
+  }
+}
+
+// Merge remote and local histories safely so local saved entries are NEVER lost
+function mergeHistory(localHist, remoteHist) {
+  const combined = [...(localHist || []), ...(remoteHist || [])];
+  const seen = new Set();
+  const unique = [];
+  for (const item of combined) {
+    if (!item) continue;
+    const key = `${item.date}|${item.id}|${item.amount}|${item.notes}`;
+    if (!seen.has(key)) {
+      seen.add(key);
+      unique.push(item);
+    }
+  }
+  return unique;
+}
 
 // Bulletproof PIN auto-advance (oninput + onkeyup + 6-digit paste handler)
 function handlePinAutoAdvance(num) {
@@ -674,7 +700,7 @@ async function unlockApp() {
       const res = await fetch(cfg.file);
       if(res.ok) {
         masterData = await res.json();
-        localStorage.setItem('sgm_local_data', JSON.stringify(masterData));
+        persistLocal();
       }
     } catch(e) {
       console.warn("data.json not loaded yet", e);
@@ -776,7 +802,6 @@ function getAccountLastPaidDate(acc) {
   return null;
 }
 
-// Compute accurate due dates respecting varying month lengths (28, 29, 30, 31)
 function computeDueDetails(acc) {
   if(!acc || !acc.due_date) return null;
 
@@ -999,10 +1024,12 @@ function openDueDateModal(id) {
     switchCardDueType('one_time');
   }
 
+  isModalOpen = true;
   const m_dueDateModal = document.getElementById('dueDateModal'); if (m_dueDateModal) { m_dueDateModal.classList.add('open'); m_dueDateModal.style.display = 'flex'; }
 }
 
 function closeDueDateModal() {
+  isModalOpen = false;
   const mc_dueDateModal = document.getElementById('dueDateModal'); if (mc_dueDateModal) { mc_dueDateModal.classList.remove('open'); mc_dueDateModal.style.display = 'none'; }
 }
 
@@ -1030,7 +1057,7 @@ async function saveCardDueDate() {
     delete acc.due_custom_days;
   }
 
-  localStorage.setItem('sgm_local_data', JSON.stringify(masterData));
+  persistLocal();
   closeDueDateModal();
   renderGrid();
   renderDueSummary();
@@ -1045,7 +1072,7 @@ async function removeCardDueDate() {
     delete acc.due_type;
     delete acc.due_recur;
     delete acc.due_custom_days;
-    localStorage.setItem('sgm_local_data', JSON.stringify(masterData));
+    persistLocal();
     closeDueDateModal();
     renderGrid();
     renderDueSummary();
@@ -1078,10 +1105,12 @@ function openAddModal() {
   document.getElementById('addDueDate').value = '';
   document.querySelector('input[name="addDueTypeRadio"][value="one_time"]').checked = true;
   switchAddDueType('one_time');
+  isModalOpen = true;
   const m_addModal = document.getElementById('addModal'); if (m_addModal) { m_addModal.classList.add('open'); m_addModal.style.display = 'flex'; }
 }
 
 function closeAddModal() {
+  isModalOpen = false;
   const mc_addModal = document.getElementById('addModal'); if (mc_addModal) { mc_addModal.classList.remove('open'); mc_addModal.style.display = 'none'; }
 }
 
@@ -1118,7 +1147,7 @@ async function saveNewEntry() {
 
   if(!masterData.accounts) masterData.accounts = [];
   masterData.accounts.unshift(newAcc);
-  localStorage.setItem('sgm_local_data', JSON.stringify(masterData));
+  persistLocal();
   
   closeAddModal();
   renderTabs();
@@ -1146,6 +1175,7 @@ function openPayModal(target, id) {
   const notesEl = document.getElementById('payNotes');
   if (notesEl) notesEl.value = '';
   
+  isModalOpen = true;
   const modal = document.getElementById('payModal');
   if (modal) {
     modal.classList.add('open');
@@ -1155,6 +1185,7 @@ function openPayModal(target, id) {
 }
 
 function closePayModal() {
+  isModalOpen = false;
   const modal = document.getElementById('payModal');
   if (modal) {
     modal.classList.remove('open');
@@ -1163,6 +1194,7 @@ function closePayModal() {
 }
 
 async function savePayment() {
+  if (!currentPayTarget) return;
   const amount = document.getElementById('payAmount').value.trim();
   const mode = document.getElementById('payMode').value;
   const notes = document.getElementById('payNotes').value.trim();
@@ -1194,7 +1226,7 @@ async function savePayment() {
     targetAcc.last_paid_amount = amount;
   }
 
-  if(!masterData.payment_history) masterData.payment_history = [];
+  if(!Array.isArray(masterData.payment_history)) masterData.payment_history = [];
   masterData.payment_history.unshift({
     date: new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }),
     target: currentPayTarget.target,
@@ -1204,12 +1236,15 @@ async function savePayment() {
     notes: notes || '-'
   });
 
-  localStorage.setItem('sgm_local_data', JSON.stringify(masterData));
+  // Immediately persist to localStorage and update UI before network push
+  persistLocal();
   closePayModal();
   renderLedger();
   renderGrid();
   renderDueSummary();
   showToast(notes ? "Saved & Remarks Copied!" : "Payment Logged & Next Due Shifted!");
+
+  // Guaranteed cloud push (waits if another sync was active)
   await syncWithGitHub(false, true);
 }
 
@@ -1386,10 +1421,12 @@ function openEditLogModal(index) {
   document.getElementById('editLogAmount').value = l.amount || '';
   document.getElementById('editLogMode').value = l.mode || 'Google Pay (UPI)';
   document.getElementById('editLogNotes').value = l.notes || '';
+  isModalOpen = true;
   const m_editLogModal = document.getElementById('editLogModal'); if (m_editLogModal) { m_editLogModal.classList.add('open'); m_editLogModal.style.display = 'flex'; }
 }
 
 function closeEditLogModal() {
+  isModalOpen = false;
   const mc_editLogModal = document.getElementById('editLogModal'); if (mc_editLogModal) { mc_editLogModal.classList.remove('open'); mc_editLogModal.style.display = 'none'; }
 }
 
@@ -1409,7 +1446,7 @@ async function saveEditedLog() {
   l.mode = document.getElementById('editLogMode').value;
   l.notes = document.getElementById('editLogNotes').value.trim() || '-';
 
-  localStorage.setItem('sgm_local_data', JSON.stringify(masterData));
+  persistLocal();
   closeEditLogModal();
   renderLedger();
   showToast("Record Updated!");
@@ -1419,7 +1456,7 @@ async function saveEditedLog() {
 function clearLedger() {
   if(confirm("Clear all logged payments from local view?")) {
     masterData.payment_history = [];
-    localStorage.setItem('sgm_local_data', JSON.stringify(masterData));
+    persistLocal();
     renderLedger();
   }
 }
@@ -1427,7 +1464,7 @@ function clearLedger() {
 async function deleteEntry(id) {
   if(confirm(`Delete ID: ${id}?`)) {
     masterData.accounts = masterData.accounts.filter(a => a && a.id !== id);
-    localStorage.setItem('sgm_local_data', JSON.stringify(masterData));
+    persistLocal();
     renderGrid();
     renderDueSummary();
     renderTabs();
@@ -1442,10 +1479,12 @@ function openRepoConfig() {
   document.getElementById('cfgRepo').value = cfg.repo;
   document.getElementById('cfgBranch').value = cfg.branch;
   document.getElementById('cfgFile').value = cfg.file;
+  isModalOpen = true;
   const m_configModal = document.getElementById('configModal'); if (m_configModal) { m_configModal.classList.add('open'); m_configModal.style.display = 'flex'; }
 }
 
 function closeRepoConfig() {
+  isModalOpen = false;
   const mc_configModal = document.getElementById('configModal'); if (mc_configModal) { mc_configModal.classList.remove('open'); mc_configModal.style.display = 'none'; }
 }
 
@@ -1463,7 +1502,7 @@ function saveRepoConfig() {
 }
 
 // ============================================================================
-// AUTO-BRANCH DATA SYNC ENGINE (Prevents GitHub Pages Rebuild on Every Sync)
+// AUTO-BRANCH DATA SYNC ENGINE (Zero-Loss History Merge & 409 Auto-Retry)
 // ============================================================================
 async function ensureDataBranch(token, user, repo, branch) {
   const authHeader = `token ${token}`;
@@ -1474,7 +1513,6 @@ async function ensureDataBranch(token, user, repo, branch) {
 
   if (checkRes.ok) return true;
 
-  // Agar target branch exist nahi karti toh main branch ka latest sha nikaal kar create karein
   try {
     const mainRefRes = await fetch(`https://api.github.com/repos/${user}/${repo}/git/ref/heads/main`, {
       headers: { 'Authorization': authHeader, 'Accept': 'application/vnd.github.v3+json' }
@@ -1502,8 +1540,14 @@ async function ensureDataBranch(token, user, repo, branch) {
   }
 }
 
-// Robust GitHub 2-Way Seamless Live Sync Engine
-async function syncWithGitHub(isSilent = false, isPush = false) {
+async function syncWithGitHub(isSilent = false, isPush = false, retryCount = 0) {
+  if (isSyncing) {
+    if (isPush) {
+      pendingPush = true; // Queue push so user's save NEVER drops
+    }
+    return;
+  }
+
   const token = getGitHubToken();
   const cfg = getAutoRepoInfo();
 
@@ -1516,17 +1560,17 @@ async function syncWithGitHub(isSilent = false, isPush = false) {
     return;
   }
 
+  isSyncing = true;
   if(dot) dot.className = 'pulse-dot working';
-  if(txt) txt.innerText = isPush ? 'Pushing...' : 'Live syncing...';
+  if(txt) txt.innerText = isPush ? 'Saving to cloud...' : 'Live syncing...';
 
   try {
     let activeBranch = cfg.branch || 'data';
     
-    // First-time safety: check or auto-create branch from main
     if (activeBranch !== 'main') {
       const branchReady = await ensureDataBranch(token, cfg.user, cfg.repo, activeBranch);
       if (!branchReady) {
-        activeBranch = 'main'; // Fallback to main if creation not supported
+        activeBranch = 'main';
       }
     }
 
@@ -1548,7 +1592,6 @@ async function syncWithGitHub(isSilent = false, isPush = false) {
       sha = fileObj.sha;
       remoteData = JSON.parse(decodeURIComponent(escape(atob(fileObj.content))));
     } else if(getRes.status === 404) {
-      // Agar branch par data.json abhi nahi bana hai toh pehli baar create hone dega
       sha = null;
     } else if(getRes.status === 401) {
       throw new Error(`Invalid GitHub Token (401 Bad Credentials). Please re-check token.`);
@@ -1559,9 +1602,12 @@ async function syncWithGitHub(isSilent = false, isPush = false) {
 
     if(!isPush) {
       if(remoteData && remoteData.accounts) {
-        masterData.accounts = remoteData.accounts;
-        masterData.payment_history = remoteData.payment_history || [];
-        localStorage.setItem('sgm_local_data', JSON.stringify(masterData));
+        // Merge remote history with any unpushed local history so nothing is overwritten
+        masterData.payment_history = mergeHistory(masterData.payment_history, remoteData.payment_history);
+        if (remoteData.accounts.length > 0) {
+          masterData.accounts = remoteData.accounts;
+        }
+        persistLocal();
         renderTabs();
         renderGrid();
         renderDueSummary();
@@ -1571,6 +1617,13 @@ async function syncWithGitHub(isSilent = false, isPush = false) {
         if(!isSilent) showToast("Cloud Data Pulled & Updated!");
       }
       return;
+    }
+
+    // Before pushing, merge remote payment_history so concurrent edits never wipe history
+    if (remoteData && Array.isArray(remoteData.payment_history)) {
+      masterData.payment_history = mergeHistory(masterData.payment_history, remoteData.payment_history);
+      persistLocal();
+      renderLedger();
     }
 
     masterData.last_sync = new Date().toISOString().slice(0, 10);
@@ -1593,30 +1646,38 @@ async function syncWithGitHub(isSilent = false, isPush = false) {
     });
 
     if(putRes.ok) {
-      localStorage.setItem('sgm_local_data', JSON.stringify(masterData));
+      persistLocal();
       if(dot) dot.className = 'pulse-dot';
       if(txt) txt.innerText = `Live (${new Date().toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'})})`;
       if(!isSilent) showToast("Saved & Synced to Cloud!");
     } else {
       const putErr = await putRes.json();
-      if(putRes.status === 409) {
-        throw new Error("Cloud version conflict (409). Click 'Sync' to pull latest changes from other device.");
+      if(putRes.status === 409 && retryCount < 2) {
+        // Auto-retry on SHA conflict after merging
+        isSyncing = false;
+        return await syncWithGitHub(isSilent, true, retryCount + 1);
       }
       throw new Error(putErr.message || `Commit failed (${putRes.status})`);
     }
   } catch(err) {
     if(dot) dot.className = 'pulse-dot err';
-    if(txt) txt.innerText = 'Sync: Disconnected';
+    if(txt) txt.innerText = 'Sync: Saved Locally';
     if(!isSilent) {
-      alert(`Cloud Sync Notice: ${err.message}`);
+      alert(`Cloud Sync Notice: ${err.message}\n(Note: Your entry is safely saved in local history!)`);
+    }
+  } finally {
+    isSyncing = false;
+    if (pendingPush) {
+      pendingPush = false;
+      syncWithGitHub(true, true);
     }
   }
 }
 
-// Seamless Background Live Poll every 30 seconds
+// Seamless Background Live Poll every 30 seconds (pauses when modal is open or pushing)
 setInterval(() => {
   const isAuth = (document.getElementById('mainApp') && document.getElementById('mainApp').style.display !== 'none');
-  if(isAuth) {
+  if(isAuth && !isSyncing && !isModalOpen && !pendingPush) {
     syncWithGitHub(true, false);
   }
 }, 30000);
@@ -1772,6 +1833,7 @@ function openEditAccountModal(id) {
   document.getElementById('editAccName').value = acc.name || '';
   document.getElementById('editAccExtra').value = acc.extra || '';
 
+  isModalOpen = true;
   const modal = document.getElementById('editAccountModal');
   if (modal) {
     modal.classList.add('open');
@@ -1780,6 +1842,7 @@ function openEditAccountModal(id) {
 }
 
 function closeEditAccountModal() {
+  isModalOpen = false;
   const modal = document.getElementById('editAccountModal');
   if (modal) {
     modal.classList.remove('open');
@@ -1814,7 +1877,7 @@ async function saveEditedAccount() {
       });
     }
 
-    localStorage.setItem('sgm_local_data', JSON.stringify(masterData));
+    persistLocal();
     closeEditAccountModal();
     renderTabs();
     renderGrid();

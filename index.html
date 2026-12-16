@@ -226,7 +226,7 @@
     <!-- Customer Cards Grid -->
     <div class="grid" id="cardsGrid"></div>
 
-    <!-- Audit Ledger Section with Bulk WhatsApp Sender -->
+    <!-- Audit Ledger Section with Bulk WhatsApp & A6 Print Sender -->
     <div class="ledger-box">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
         <div>
@@ -243,12 +243,16 @@
       <div class="bulk-bar" id="bulkActionBar">
         <div style="display:flex; align-items:center; gap:8px;">
           <span style="color:var(--accent); font-weight:800; font-size:0.83rem;" id="bulkCountText">0 Bills Selected</span>
-          <span style="color:var(--text-muted); font-size:0.75rem;">(Combined WhatsApp Receipt)</span>
+          <span style="color:var(--text-muted); font-size:0.75rem;">(Combined Receipt)</span>
         </div>
-        <div style="display:flex; gap:6px;">
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
           <button class="btn-accent" style="padding:6px 12px; font-size:0.78rem;" onclick="sendBulkWhatsApp()">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
             Send Selected to WhatsApp
+          </button>
+          <button class="btn-primary" style="padding:6px 12px; font-size:0.78rem;" onclick="printBulkA6()">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            Print Consolidated A6
           </button>
           <button class="btn-ghost" style="padding:6px 10px; font-size:0.75rem;" onclick="clearBulkSelection()">Deselect All</button>
         </div>
@@ -1236,7 +1240,6 @@ async function savePayment() {
     notes: notes || '-'
   });
 
-  // Immediately persist to localStorage and update UI before network push
   persistLocal();
   closePayModal();
   renderLedger();
@@ -1244,12 +1247,11 @@ async function savePayment() {
   renderDueSummary();
   showToast(notes ? "Saved & Remarks Copied!" : "Payment Logged & Next Due Shifted!");
 
-  // Guaranteed cloud push (waits if another sync was active)
   await syncWithGitHub(false, true);
 }
 
 // ============================================================================
-// AUDIT LEDGER WITH CHECKBOXES & MULTI-BILL BULK WHATSAPP SENDER
+// AUDIT LEDGER WITH CHECKBOXES, BULK WHATSAPP & A6 PORTRAIT RECEIPT PRINTING
 // ============================================================================
 function renderLedger() {
   const logs = masterData.payment_history || [];
@@ -1272,10 +1274,14 @@ function renderLedger() {
       <td><span style="background:rgba(16,185,129,0.15); color:#34d399; padding:3px 8px; border-radius:6px; font-size:0.72rem; font-weight:700;">${escapeHtml(l.mode)}</span></td>
       <td style="color:var(--text-muted);">${escapeHtml(l.notes)}</td>
       <td style="text-align:center; white-space:nowrap;">
-        <div style="display:inline-flex; gap:6px; align-items:center;">
-          <button class="btn-ghost" style="padding:4px 9px; font-size:0.72rem; color:#25D366; border-color:rgba(37,211,102,0.35); background:rgba(37,211,102,0.08); font-weight:700;" onclick="shareLogWhatsApp(${idx})" title="Send Single Receipt on WhatsApp">
+        <div style="display:inline-flex; gap:5px; align-items:center;">
+          <button class="btn-ghost" style="padding:4px 8px; font-size:0.72rem; color:#25D366; border-color:rgba(37,211,102,0.35); background:rgba(37,211,102,0.08); font-weight:700;" onclick="shareLogWhatsApp(${idx})" title="Send Receipt on WhatsApp">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
             WhatsApp
+          </button>
+          <button class="btn-ghost" style="padding:4px 8px; font-size:0.72rem; color:#38bdf8; border-color:rgba(56,189,248,0.35); background:rgba(56,189,248,0.08); font-weight:700;" onclick="printSingleA6(${idx})" title="Print A6 Portrait Receipt">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            Print
           </button>
           <button class="btn-ghost" style="padding:4px 8px; font-size:0.72rem;" onclick="openEditLogModal(${idx})">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
@@ -1319,6 +1325,399 @@ function clearBulkSelection() {
   const allCb = document.getElementById('selectAllCheckbox');
   if(allCb) allCb.checked = false;
   updateBulkActionBar();
+}
+
+// ============================================================================
+// A6 PORTRAIT RECEIPT PRINT ENGINE (105mm x 148mm) WITH "Page X of Y"
+// ============================================================================
+function getAccountDetailsById(id) {
+  return (masterData.accounts || []).find(a => a && String(a.id).trim() === String(id).trim()) || {};
+}
+
+function buildA6PrintWindow(items, isConsolidated) {
+  if (!items || !items.length) return;
+
+  // Paginate items so each A6 sheet fits cleanly without overflowing (max 5 items per page for consolidated)
+  const itemsPerPage = isConsolidated ? 5 : 1;
+  const pages = [];
+  for (let i = 0; i < items.length; i += itemsPerPage) {
+    pages.push(items.slice(i, i + itemsPerPage));
+  }
+  const totalPages = pages.length;
+
+  let grandTotal = 0;
+  const clientNames = new Set();
+  items.forEach(item => {
+    grandTotal += Number(item.amount) || 0;
+    if (item.target) clientNames.add(item.target);
+  });
+
+  const receiptNo = `SGM-${Math.floor(1000 + Math.random() * 9000)}`;
+  const printDate = new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' });
+
+  const pagesHtml = pages.map((pageItems, pageIdx) => {
+    const pageNum = pageIdx + 1;
+    const isLastPage = (pageNum === totalPages);
+
+    if (!isConsolidated) {
+      const l = pageItems[0];
+      const acc = getAccountDetailsById(l.id);
+      return `
+        <div class="a6-page">
+          <div class="header">
+            <div class="brand">SGM ONLINE WORKS</div>
+            <div class="sub-brand">OFFICIAL BILL PAYMENT RECEIPT</div>
+          </div>
+
+          <div class="meta-bar">
+            <span><strong>Receipt:</strong> #${receiptNo}</span>
+            <span><strong>Date:</strong> ${escapeHtml(l.date)}</span>
+          </div>
+
+          <div class="details-box">
+            <div class="row">
+              <span class="lbl">Account / Client</span>
+              <span class="val">${escapeHtml(l.target || '-')}</span>
+            </div>
+            ${acc.name ? `
+            <div class="row">
+              <span class="lbl">Bill Holder Name</span>
+              <span class="val">${escapeHtml(acc.name)}</span>
+            </div>` : ''}
+            <div class="row">
+              <span class="lbl">Consumer No / ID</span>
+              <span class="val mono">${escapeHtml(l.id || '-')}</span>
+            </div>
+            ${acc.extra ? `
+            <div class="row">
+              <span class="lbl">Additional Info</span>
+              <span class="val">${escapeHtml(acc.extra)}</span>
+            </div>` : ''}
+            <div class="row">
+              <span class="lbl">Payment Mode</span>
+              <span class="val">${escapeHtml(l.mode || '-')}</span>
+            </div>
+            <div class="row">
+              <span class="lbl">Remarks / Ref</span>
+              <span class="val">${escapeHtml(l.notes && l.notes !== '-' ? l.notes : 'Cleared')}</span>
+            </div>
+          </div>
+
+          <div class="amount-banner">
+            <div class="amt-lbl">TOTAL AMOUNT PAID</div>
+            <div class="amt-val">₹ ${Number(l.amount || 0).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</div>
+            <div class="status-stamp">✔ PAYMENT SUCCESSFULLY DONE</div>
+          </div>
+
+          <div class="footer">
+            <div class="thanks">Thank you for choosing SGM Online Works!</div>
+            <div class="page-num">Page ${pageNum} of ${totalPages}</div>
+          </div>
+        </div>
+      `;
+    } else {
+      // Consolidated Multi-Bill Receipt
+      const startIndex = pageIdx * itemsPerPage;
+      const rowsHtml = pageItems.map((l, idx) => {
+        const serial = startIndex + idx + 1;
+        const acc = getAccountDetailsById(l.id);
+        return `
+          <tr>
+            <td style="text-align:center; font-weight:700;">${serial}</td>
+            <td>
+              <div style="font-weight:700; font-size:8.5pt;">${escapeHtml(l.target || '-')}</div>
+              <div style="font-family:'JetBrains Mono', monospace; font-size:8pt;">ID: ${escapeHtml(l.id || '-')}</div>
+              ${acc.name ? `<div style="font-size:7pt; color:#333;">${escapeHtml(acc.name)}</div>` : ''}
+              <div style="font-size:7pt; color:#444;">${escapeHtml(l.mode || '')}${l.notes && l.notes !== '-' ? ` | ${escapeHtml(l.notes)}` : ''}</div>
+            </td>
+            <td style="text-align:right; font-weight:800; font-size:9pt; white-space:nowrap;">₹${Number(l.amount || 0).toLocaleString('en-IN')}</td>
+          </tr>
+        `;
+      }).join('');
+
+      return `
+        <div class="a6-page">
+          <div class="header">
+            <div class="brand">SGM ONLINE WORKS</div>
+            <div class="sub-brand">CONSOLIDATED PAYMENT RECEIPT</div>
+          </div>
+
+          <div class="meta-bar">
+            <span><strong>Ref:</strong> #${receiptNo}</span>
+            <span><strong>Printed:</strong> ${printDate.split(',')[0]}</span>
+          </div>
+
+          <div style="font-size:7.5pt; margin-bottom:5px; padding:3px 5px; border:1px solid #000; background:#f5f5f5;">
+            <strong>Client(s):</strong> ${escapeHtml(Array.from(clientNames).join(', '))}
+          </div>
+
+          <table class="c-table">
+            <thead>
+              <tr>
+                <th style="width:18px; text-align:center;">#</th>
+                <th>Bill & Consumer Details</th>
+                <th style="text-align:right; width:58px;">Amount</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${rowsHtml}
+            </tbody>
+          </table>
+
+          ${isLastPage ? `
+          <div class="grand-box">
+            <div style="display:flex; justify-content:space-between; font-size:8.5pt; margin-bottom:2px;">
+              <span>Total Bills Cleared: <strong>${items.length}</strong></span>
+              <span>GRAND TOTAL:</span>
+            </div>
+            <div style="text-align:right; font-size:13pt; font-weight:900;">
+              ₹ ${grandTotal.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+            </div>
+            <div style="text-align:center; font-size:7.5pt; font-weight:800; margin-top:3px; border-top:1px dashed #000; padding-top:2px;">
+              ✔ ALL PAYMENTS COMPLETED & RECORDED
+            </div>
+          </div>
+          ` : `
+          <div style="text-align:right; font-size:7.5pt; font-style:italic; margin-top:4px;">
+            Continued on next page...
+          </div>
+          `}
+
+          <div class="footer">
+            <div class="thanks">Thank you for choosing SGM Online Works!</div>
+            <div class="page-num">Page ${pageNum} of ${totalPages}</div>
+          </div>
+        </div>
+      `;
+    }
+  }).join('');
+
+  const printWin = window.open('', '_blank', 'width=450,height=650');
+  if (!printWin) {
+    alert("Pop-up blocked! Please allow pop-ups to open the A6 Receipt Print view.");
+    return;
+  }
+
+  printWin.document.write(`
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <meta charset="UTF-8">
+      <title>SGM Online Works - A6 Receipt</title>
+      <style>
+        @page {
+          size: A6 portrait;
+          margin: 4mm;
+        }
+        * {
+          box-sizing: border-box;
+          margin: 0;
+          padding: 0;
+          font-family: 'Segoe UI', Arial, sans-serif;
+          color: #000;
+        }
+        body {
+          background: #e2e8f0;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          padding: 10px;
+        }
+        .a6-page {
+          width: 97mm;
+          height: 139mm;
+          background: #fff;
+          border: 1.5px solid #000;
+          padding: 4.5mm;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          margin-bottom: 12px;
+          page-break-after: always;
+          position: relative;
+        }
+        .a6-page:last-child {
+          page-break-after: auto;
+          margin-bottom: 0;
+        }
+        .header {
+          text-align: center;
+          border-bottom: 2px solid #000;
+          padding-bottom: 4px;
+          margin-bottom: 5px;
+        }
+        .brand {
+          font-size: 13pt;
+          font-weight: 900;
+          letter-spacing: 0.5px;
+        }
+        .sub-brand {
+          font-size: 7.5pt;
+          font-weight: 700;
+          letter-spacing: 0.8px;
+          margin-top: 1px;
+        }
+        .meta-bar {
+          display: flex;
+          justify-content: space-between;
+          font-size: 7.5pt;
+          border-bottom: 1px dashed #000;
+          padding-bottom: 4px;
+          margin-bottom: 6px;
+        }
+        .details-box {
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+          gap: 5px;
+        }
+        .row {
+          display: flex;
+          flex-direction: column;
+          border-bottom: 1px dotted #999;
+          padding-bottom: 3px;
+        }
+        .lbl {
+          font-size: 6.8pt;
+          text-transform: uppercase;
+          color: #444;
+          font-weight: 700;
+        }
+        .val {
+          font-size: 9pt;
+          font-weight: 700;
+          word-break: break-word;
+        }
+        .mono {
+          font-family: 'Consolas', 'Courier New', monospace;
+          font-size: 10pt;
+          letter-spacing: 0.5px;
+        }
+        .amount-banner {
+          border: 1.5px solid #000;
+          background: #f4f4f4;
+          padding: 6px;
+          text-align: center;
+          margin: 6px 0;
+        }
+        .amt-lbl {
+          font-size: 7pt;
+          font-weight: 800;
+          letter-spacing: 0.5px;
+        }
+        .amt-val {
+          font-size: 14pt;
+          font-weight: 900;
+          margin: 2px 0;
+        }
+        .status-stamp {
+          font-size: 7.5pt;
+          font-weight: 800;
+          border-top: 1px dashed #000;
+          padding-top: 3px;
+          margin-top: 2px;
+        }
+        .c-table {
+          width: 100%;
+          border-collapse: collapse;
+          font-size: 7.8pt;
+          flex: 1;
+        }
+        .c-table th {
+          border-top: 1.5px solid #000;
+          border-bottom: 1.5px solid #000;
+          padding: 3px 2px;
+          text-align: left;
+          font-size: 7.2pt;
+          text-transform: uppercase;
+        }
+        .c-table td {
+          border-bottom: 1px dashed #666;
+          padding: 3.5px 2px;
+          vertical-align: top;
+        }
+        .grand-box {
+          border: 1.5px solid #000;
+          background: #f4f4f4;
+          padding: 5px 6px;
+          margin-top: 5px;
+        }
+        .footer {
+          border-top: 1.5px solid #000;
+          padding-top: 4px;
+          text-align: center;
+          margin-top: auto;
+        }
+        .thanks {
+          font-size: 7.2pt;
+          font-weight: 600;
+        }
+        .page-num {
+          font-size: 7.5pt;
+          font-weight: 800;
+          margin-top: 2px;
+        }
+        .no-print-bar {
+          margin-bottom: 10px;
+          display: flex;
+          gap: 8px;
+        }
+        .no-print-bar button {
+          padding: 8px 16px;
+          background: #0284c7;
+          color: #fff;
+          border: none;
+          border-radius: 6px;
+          font-weight: 700;
+          cursor: pointer;
+        }
+        @media print {
+          body {
+            background: #fff;
+            padding: 0;
+          }
+          .no-print-bar {
+            display: none !important;
+          }
+          .a6-page {
+            margin: 0;
+            border: 1.5px solid #000;
+          }
+        }
+      </style>
+    </head>
+    <body>
+      <div class="no-print-bar">
+        <button onclick="window.print()">🖨️ Print A6 Receipt</button>
+        <button style="background:#475569;" onclick="window.close()">Close</button>
+      </div>
+      ${pagesHtml}
+      <script>
+        window.onload = function() {
+          setTimeout(function() { window.print(); }, 300);
+        };
+      <\/script>
+    </body>
+    </html>
+  `);
+  printWin.document.close();
+}
+
+function printSingleA6(index) {
+  const l = (masterData.payment_history || [])[index];
+  if (!l) return;
+  buildA6PrintWindow([l], false);
+}
+
+function printBulkA6() {
+  const checkedBoxes = Array.from(document.querySelectorAll('.log-select-box:checked'));
+  if (!checkedBoxes.length) {
+    alert("Please select at least one bill to print!");
+    return;
+  }
+  const logs = masterData.payment_history || [];
+  const selectedLogs = checkedBoxes.map(cb => logs[parseInt(cb.value)]).filter(Boolean);
+  buildA6PrintWindow(selectedLogs, selectedLogs.length > 1);
 }
 
 // Generate Single WhatsApp Receipt
@@ -1543,7 +1942,7 @@ async function ensureDataBranch(token, user, repo, branch) {
 async function syncWithGitHub(isSilent = false, isPush = false, retryCount = 0) {
   if (isSyncing) {
     if (isPush) {
-      pendingPush = true; // Queue push so user's save NEVER drops
+      pendingPush = true;
     }
     return;
   }
@@ -1602,7 +2001,6 @@ async function syncWithGitHub(isSilent = false, isPush = false, retryCount = 0) 
 
     if(!isPush) {
       if(remoteData && remoteData.accounts) {
-        // Merge remote history with any unpushed local history so nothing is overwritten
         masterData.payment_history = mergeHistory(masterData.payment_history, remoteData.payment_history);
         if (remoteData.accounts.length > 0) {
           masterData.accounts = remoteData.accounts;
@@ -1619,7 +2017,6 @@ async function syncWithGitHub(isSilent = false, isPush = false, retryCount = 0) 
       return;
     }
 
-    // Before pushing, merge remote payment_history so concurrent edits never wipe history
     if (remoteData && Array.isArray(remoteData.payment_history)) {
       masterData.payment_history = mergeHistory(masterData.payment_history, remoteData.payment_history);
       persistLocal();
@@ -1653,7 +2050,6 @@ async function syncWithGitHub(isSilent = false, isPush = false, retryCount = 0) 
     } else {
       const putErr = await putRes.json();
       if(putRes.status === 409 && retryCount < 2) {
-        // Auto-retry on SHA conflict after merging
         isSyncing = false;
         return await syncWithGitHub(isSilent, true, retryCount + 1);
       }

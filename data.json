@@ -9,7 +9,9 @@
       "name": "SHRI RAMKRISHNA SINGHANIA",
       "extra": "1937",
       "due_date": "",
-      "due_type": "one_time"
+      "due_type": "one_time",
+      "last_paid_date": "2026-12-16",
+      "last_paid_amount": "330"
     },
     {
       "category": "MSEB",
@@ -662,6 +664,14 @@
     }
   ],
   "payment_history": [
+    {
+      "date": "16/12/2026, 5:31:36 pm",
+      "target": "ROUNAK SINGHANIYA BHIYA (MSEB)",
+      "id": "430010076174",
+      "amount": "330",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGANP0AABF0184051909"
+    },
     {
       "date": "16/12/2026, 5:15:04 pm",
       "target": "ASHWIN UNCLE (MSEB)",

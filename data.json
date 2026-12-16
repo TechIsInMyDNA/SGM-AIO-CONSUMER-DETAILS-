@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_sync": "2026-12-15",
+  "last_sync": "2026-12-16",
   "accounts": [
     {
       "category": "MSEB",
@@ -130,8 +130,8 @@
       "due_date": "2026-09-15",
       "due_type": "recurring",
       "due_recur": "monthly",
-      "last_paid_date": "2026-10-17",
-      "last_paid_amount": "870"
+      "last_paid_date": "2026-12-16",
+      "last_paid_amount": "710"
     },
     {
       "category": "MSEB",
@@ -635,6 +635,14 @@
     }
   ],
   "payment_history": [
+    {
+      "date": "16/12/2026, 5:15:04 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430017341264",
+      "amount": "710",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGANP0F67D0183953520"
+    },
     {
       "date": "15/12/2026, 8:57:41 pm",
       "target": "SANJU UNCLE (MSEB)",

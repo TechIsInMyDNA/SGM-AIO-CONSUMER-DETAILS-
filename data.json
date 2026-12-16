@@ -409,8 +409,8 @@
       "id": "430010137718",
       "extra": "BU: 1937",
       "name": "MISS ELEZABATH D BAGHELE",
-      "last_paid_date": "2026-11-16",
-      "last_paid_amount": "430"
+      "last_paid_date": "2026-12-16",
+      "last_paid_amount": "570"
     },
     {
       "category": "MSEB",
@@ -668,6 +668,16 @@
     }
   ],
   "payment_history": [
+    {
+      "_uid": "SGMOW-229_1797430415744",
+      "receipt_no": "SGMOW-229",
+      "date": "16/12/2026, 7:43:35 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010137718",
+      "amount": "570",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP183CB0184968319"
+    },
     {
       "_uid": "SGMOW-228_1797429942550",
       "receipt_no": "SGMOW-228",
@@ -4419,5 +4429,5 @@
       "_uid": "SGMOW-3_430017341264_72_1797423613081"
     }
   ],
-  "receipt_counter": 228
+  "receipt_counter": 229
 }

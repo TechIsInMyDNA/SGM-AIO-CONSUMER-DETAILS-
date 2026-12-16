@@ -382,8 +382,8 @@
       "id": "430011467517",
       "extra": "BU: 1937",
       "name": "HIRA JAWAHAR MISHRA",
-      "last_paid_date": "2026-11-16",
-      "last_paid_amount": "550"
+      "last_paid_date": "2026-12-16",
+      "last_paid_amount": "460"
     },
     {
       "category": "MSEB",
@@ -668,6 +668,16 @@
     }
   ],
   "payment_history": [
+    {
+      "_uid": "SGMOW-226_1797429553631",
+      "receipt_no": "SGMOW-226",
+      "date": "16/12/2026, 7:29:13 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430011467517",
+      "amount": "460",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ0163501928567P2QZW"
+    },
     {
       "_uid": "SGMOW-225_1797429441956",
       "receipt_no": "SGMOW-225",
@@ -4389,5 +4399,5 @@
       "_uid": "SGMOW-3_430017341264_72_1797423613081"
     }
   ],
-  "receipt_counter": 225
+  "receipt_counter": 226
 }

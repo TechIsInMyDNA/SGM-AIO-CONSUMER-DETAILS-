@@ -92,6 +92,7 @@
   .ledger-table th, .ledger-table td { border-bottom: 1px solid var(--border); padding: 9px 8px; text-align: left; vertical-align: middle; }
   .ledger-table th { color: var(--text-muted); font-weight: 600; }
   .row-checkbox { width: 16px; height: 16px; accent-color: var(--accent); cursor: pointer; }
+  .rcpt-pill { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 700; background: rgba(56, 189, 248, 0.12); color: #38bdf8; padding: 2px 6px; border-radius: 5px; border: 1px solid rgba(56, 189, 248, 0.25); white-space: nowrap; }
 
   /* Modal Backdrop */
   .modal-overlay { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; width: 100%; height: 100%; background: rgba(3, 7, 18, 0.85); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); align-items: center; justify-content: center; z-index: 999999 !important; padding: 14px; box-sizing: border-box; }
@@ -263,6 +264,7 @@
           <thead>
             <tr>
               <th style="width:36px; text-align:center;"><input type="checkbox" id="selectAllCheckbox" class="row-checkbox" onclick="toggleSelectAll(this)"></th>
+              <th>Receipt No</th>
               <th>Date & Time</th>
               <th>Account Details</th>
               <th>Consumer ID</th>
@@ -433,10 +435,14 @@
   </div>
 </div>
 
-<!-- Modal 4: Edit Log Row Modal -->
+<!-- Modal 4: Edit Log Row Modal (Includes Editable Sequential Receipt Number) -->
 <div class="modal-overlay" id="editLogModal">
   <div class="modal-card">
     <h3 style="font-size:1.05rem; font-weight:700; margin-bottom:14px; color:#fff;">✏️ Edit Payment Record</h3>
+    <div class="field-group">
+      <label>Receipt No (Editable Sequence)</label>
+      <input type="text" id="editLogReceiptNo" placeholder="e.g. SGMOW-1" style="font-family:'JetBrains Mono'; font-weight:700; color:#38bdf8;">
+    </div>
     <div class="field-group">
       <label>Account</label>
       <input type="text" id="editLogTarget" readonly style="opacity:0.85;">
@@ -490,7 +496,7 @@
       <input type="text" id="cfgRepo">
     </div>
     <div class="field-group">
-      <label>Branch Name (Auto-Separated from Pages Deploy)</label>
+      <label>Branch Name (Dedicated Sync Branch)</label>
       <input type="text" id="cfgBranch" value="data">
     </div>
     <div class="field-group">
@@ -572,7 +578,7 @@ function getGitHubToken() {
 
 /* ========================================================================== */
 
-// Auto-detect GitHub Repo details with Dedicated Data Branch (Stops Pages Auto-Deploy)
+// Auto-detect GitHub Repo details & unify sync branch across all devices
 function getAutoRepoInfo() {
   const host = window.location.hostname;
   const pathParts = window.location.pathname.split('/').filter(Boolean);
@@ -597,15 +603,21 @@ function getAutoRepoInfo() {
     finalRepo = "SGM-AIO-CONSUMER-DETAILS-";
   }
 
+  // Ensure every device points to the exact same 'data' branch so logs sync cleanly everywhere
+  let activeBranch = savedCfg.branch || 'data';
+  if (activeBranch === 'main') {
+    activeBranch = 'data';
+  }
+
   return {
     user: savedCfg.user || user,
     repo: finalRepo,
-    branch: savedCfg.branch || 'data',
+    branch: activeBranch,
     file: savedCfg.file || 'data.json'
   };
 }
 
-let masterData = { accounts: [], payment_history: [] };
+let masterData = { accounts: [], payment_history: [], receipt_counter: 0 };
 let activeCategory = "ALL";
 let currentPayTarget = null;
 let currentDueTargetId = null;
@@ -622,14 +634,58 @@ function persistLocal() {
   }
 }
 
-// Merge remote and local histories safely so local saved entries are NEVER lost
+// ============================================================================
+// SEQUENTIAL RECEIPT NUMBER GENERATOR (SGMOW-1, SGMOW-2, SGMOW-3...)
+// ============================================================================
+function ensureSequentialReceipts() {
+  if (!Array.isArray(masterData.payment_history)) {
+    masterData.payment_history = [];
+    return;
+  }
+
+  let maxNum = Number(masterData.receipt_counter) || 0;
+
+  // Scan existing logs to find highest existing SGMOW-X number
+  masterData.payment_history.forEach(item => {
+    if (item && item.receipt_no) {
+      const match = String(item.receipt_no).match(/SGMOW-(\d+)/i);
+      if (match) {
+        const num = parseInt(match[1], 10);
+        if (num > maxNum) maxNum = num;
+      }
+    }
+  });
+
+  // Backfill older logs in chronological order (oldest -> newest) if missing receipt_no
+  for (let i = masterData.payment_history.length - 1; i >= 0; i--) {
+    const item = masterData.payment_history[i];
+    if (item && !item.receipt_no) {
+      maxNum++;
+      item.receipt_no = `SGMOW-${maxNum}`;
+    }
+    if (item && !item._uid) {
+      item._uid = `${item.receipt_no}_${item.id}_${i}_${Date.now()}`;
+    }
+  }
+
+  masterData.receipt_counter = maxNum;
+}
+
+function getNextReceiptNumber() {
+  ensureSequentialReceipts();
+  const nextNum = (Number(masterData.receipt_counter) || 0) + 1;
+  masterData.receipt_counter = nextNum;
+  return `SGMOW-${nextNum}`;
+}
+
+// Merge remote and local histories using unique ID/Receipt No so edits & logs sync across devices
 function mergeHistory(localHist, remoteHist) {
   const combined = [...(localHist || []), ...(remoteHist || [])];
   const seen = new Set();
   const unique = [];
   for (const item of combined) {
     if (!item) continue;
-    const key = `${item.date}|${item.id}|${item.amount}|${item.notes}`;
+    const key = item._uid || `${item.receipt_no || ''}|${item.date}|${item.id}|${item.amount}|${item.notes}`;
     if (!seen.has(key)) {
       seen.add(key);
       unique.push(item);
@@ -696,7 +752,7 @@ async function unlockApp() {
     try {
       masterData = JSON.parse(cached);
     } catch(e) {
-      masterData = { accounts: [], payment_history: [] };
+      masterData = { accounts: [], payment_history: [], receipt_counter: 0 };
     }
   } else {
     try {
@@ -710,6 +766,9 @@ async function unlockApp() {
       console.warn("data.json not loaded yet", e);
     }
   }
+
+  ensureSequentialReceipts();
+  persistLocal();
 
   document.getElementById('authScreen').style.display = 'none';
   document.getElementById('mainApp').style.display = 'block';
@@ -1230,8 +1289,13 @@ async function savePayment() {
     targetAcc.last_paid_amount = amount;
   }
 
+  const seqReceiptNo = getNextReceiptNumber();
+  const uniqueId = `${seqReceiptNo}_${Date.now()}`;
+
   if(!Array.isArray(masterData.payment_history)) masterData.payment_history = [];
   masterData.payment_history.unshift({
+    _uid: uniqueId,
+    receipt_no: seqReceiptNo,
     date: new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }),
     target: currentPayTarget.target,
     id: currentPayTarget.id,
@@ -1245,20 +1309,21 @@ async function savePayment() {
   renderLedger();
   renderGrid();
   renderDueSummary();
-  showToast(notes ? "Saved & Remarks Copied!" : "Payment Logged & Next Due Shifted!");
+  showToast(notes ? `${seqReceiptNo} Saved & Remarks Copied!` : `${seqReceiptNo} Logged & Next Due Shifted!`);
 
   await syncWithGitHub(false, true);
 }
 
 // ============================================================================
-// AUDIT LEDGER WITH CHECKBOXES, BULK WHATSAPP & A6 PORTRAIT RECEIPT PRINTING
+// AUDIT LEDGER WITH SEQUENTIAL RECEIPT NO, BULK WHATSAPP & A6 PORTRAIT PRINT
 // ============================================================================
 function renderLedger() {
+  ensureSequentialReceipts();
   const logs = masterData.payment_history || [];
   document.getElementById('ledgerCount').innerText = `${logs.length} Payments Logged`;
   const body = document.getElementById('ledgerBody');
   if(!logs.length) {
-    body.innerHTML = `<tr><td colspan="8" style="text-align:center; color:var(--text-muted); padding:18px;">No bill payments logged yet.</td></tr>`;
+    body.innerHTML = `<tr><td colspan="9" style="text-align:center; color:var(--text-muted); padding:18px;">No bill payments logged yet.</td></tr>`;
     updateBulkActionBar();
     return;
   }
@@ -1267,6 +1332,7 @@ function renderLedger() {
     return `
     <tr>
       <td style="text-align:center;"><input type="checkbox" class="row-checkbox log-select-box" value="${idx}" onchange="updateBulkActionBar()"></td>
+      <td><span class="rcpt-pill">${escapeHtml(l.receipt_no || `SGMOW-${logs.length - idx}`)}</span></td>
       <td style="color:var(--text-muted); font-size:0.75rem;">${escapeHtml(l.date)}</td>
       <td><strong>${escapeHtml(l.target)}</strong></td>
       <td style="font-family:'JetBrains Mono'; color:var(--primary); font-weight:700;">${escapeHtml(l.id)}</td>
@@ -1328,7 +1394,7 @@ function clearBulkSelection() {
 }
 
 // ============================================================================
-// A6 PORTRAIT RECEIPT PRINT ENGINE (105mm x 148mm) WITH "Page X of Y"
+// A6 PORTRAIT RECEIPT PRINT ENGINE (105mm x 148mm) WITH SEQUENTIAL RECEIPT NO
 // ============================================================================
 function getAccountDetailsById(id) {
   return (masterData.accounts || []).find(a => a && String(a.id).trim() === String(id).trim()) || {};
@@ -1337,7 +1403,6 @@ function getAccountDetailsById(id) {
 function buildA6PrintWindow(items, isConsolidated) {
   if (!items || !items.length) return;
 
-  // Paginate items so each A6 sheet fits cleanly without overflowing (max 5 items per page for consolidated)
   const itemsPerPage = isConsolidated ? 5 : 1;
   const pages = [];
   for (let i = 0; i < items.length; i += itemsPerPage) {
@@ -1347,12 +1412,16 @@ function buildA6PrintWindow(items, isConsolidated) {
 
   let grandTotal = 0;
   const clientNames = new Set();
+  const receiptNos = [];
   items.forEach(item => {
     grandTotal += Number(item.amount) || 0;
     if (item.target) clientNames.add(item.target);
+    if (item.receipt_no) receiptNos.push(item.receipt_no);
   });
 
-  const receiptNo = `SGM-${Math.floor(1000 + Math.random() * 9000)}`;
+  const displayRef = receiptNos.length === 1 
+    ? receiptNos[0] 
+    : (receiptNos.length > 1 ? `${receiptNos[0]} to ${receiptNos[receiptNos.length - 1]}` : 'SGMOW-1');
   const printDate = new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' });
 
   const pagesHtml = pages.map((pageItems, pageIdx) => {
@@ -1362,6 +1431,7 @@ function buildA6PrintWindow(items, isConsolidated) {
     if (!isConsolidated) {
       const l = pageItems[0];
       const acc = getAccountDetailsById(l.id);
+      const rNo = l.receipt_no || 'SGMOW-1';
       return `
         <div class="a6-page">
           <div class="header">
@@ -1370,7 +1440,7 @@ function buildA6PrintWindow(items, isConsolidated) {
           </div>
 
           <div class="meta-bar">
-            <span><strong>Receipt:</strong> #${receiptNo}</span>
+            <span><strong>Receipt No:</strong> ${escapeHtml(rNo)}</span>
             <span><strong>Date:</strong> ${escapeHtml(l.date)}</span>
           </div>
 
@@ -1416,7 +1486,6 @@ function buildA6PrintWindow(items, isConsolidated) {
         </div>
       `;
     } else {
-      // Consolidated Multi-Bill Receipt
       const startIndex = pageIdx * itemsPerPage;
       const rowsHtml = pageItems.map((l, idx) => {
         const serial = startIndex + idx + 1;
@@ -1425,12 +1494,12 @@ function buildA6PrintWindow(items, isConsolidated) {
           <tr>
             <td style="text-align:center; font-weight:700;">${serial}</td>
             <td>
-              <div style="font-weight:700; font-size:8.5pt;">${escapeHtml(l.target || '-')}</div>
-              <div style="font-family:'JetBrains Mono', monospace; font-size:8pt;">ID: ${escapeHtml(l.id || '-')}</div>
-              ${acc.name ? `<div style="font-size:7pt; color:#333;">${escapeHtml(acc.name)}</div>` : ''}
-              <div style="font-size:7pt; color:#444;">${escapeHtml(l.mode || '')}${l.notes && l.notes !== '-' ? ` | ${escapeHtml(l.notes)}` : ''}</div>
+              <div style="font-weight:700; font-size:8.2pt;">${escapeHtml(l.target || '-')} <span style="font-family:'Consolas',monospace; font-size:7pt;">[${escapeHtml(l.receipt_no || '')}]</span></div>
+              <div style="font-family:'Consolas', monospace; font-size:7.8pt;">ID: ${escapeHtml(l.id || '-')}</div>
+              ${acc.name ? `<div style="font-size:6.8pt; color:#333;">${escapeHtml(acc.name)}</div>` : ''}
+              <div style="font-size:6.8pt; color:#444;">${escapeHtml(l.mode || '')}${l.notes && l.notes !== '-' ? ` | ${escapeHtml(l.notes)}` : ''}</div>
             </td>
-            <td style="text-align:right; font-weight:800; font-size:9pt; white-space:nowrap;">₹${Number(l.amount || 0).toLocaleString('en-IN')}</td>
+            <td style="text-align:right; font-weight:800; font-size:8.8pt; white-space:nowrap;">₹${Number(l.amount || 0).toLocaleString('en-IN')}</td>
           </tr>
         `;
       }).join('');
@@ -1443,8 +1512,8 @@ function buildA6PrintWindow(items, isConsolidated) {
           </div>
 
           <div class="meta-bar">
-            <span><strong>Ref:</strong> #${receiptNo}</span>
-            <span><strong>Printed:</strong> ${printDate.split(',')[0]}</span>
+            <span><strong>Receipt:</strong> ${escapeHtml(displayRef)}</span>
+            <span><strong>Date:</strong> ${printDate.split(',')[0]}</span>
           </div>
 
           <div style="font-size:7.5pt; margin-bottom:5px; padding:3px 5px; border:1px solid #000; background:#f5f5f5;">
@@ -1720,14 +1789,14 @@ function printBulkA6() {
   buildA6PrintWindow(selectedLogs, selectedLogs.length > 1);
 }
 
-// Generate Single WhatsApp Receipt
+// Generate Single WhatsApp Receipt (Includes Receipt No)
 function shareLogWhatsApp(index) {
   const l = (masterData.payment_history || [])[index];
   if(!l) return;
 
   const msgLines = [
     "⚡ *SGM ONLINE WORKS* ⚡",
-    "🧾 *BILL PAYMENT RECEIPT*",
+    `🧾 *BILL PAYMENT RECEIPT (${l.receipt_no || 'SGMOW-1'})*`,
     "━━━━━━━━━━━━━━━━━━━━",
     `👤 *Account:* ${l.target || '-'}`,
     `🔢 *Consumer No / ID:* ${l.id || '-'}`,
@@ -1771,7 +1840,6 @@ function sendBulkWhatsApp() {
   });
 
   const clientName = Array.from(personSet).join(', ');
-
   const numbersEmoji = ['1️⃣','2️⃣','3️⃣','4️⃣','5️⃣','6️⃣','7️⃣','8️⃣','9️⃣','🔟'];
 
   const lines = [
@@ -1786,7 +1854,7 @@ function sendBulkWhatsApp() {
   selectedLogs.forEach((l, i) => {
     const numTag = (i < 10) ? numbersEmoji[i] : `[${i+1}]`;
     lines.push(
-      `${numTag} *${l.target || 'Bill'}*`,
+      `${numTag} *${l.target || 'Bill'}* (${l.receipt_no || ''})`,
       `   🔢 ID: ${l.id || '-'}`,
       `   💰 ₹${Number(l.amount).toLocaleString('en-IN')} | 💳 ${l.mode || '-'}`,
       `   📅 ${l.date || '-'}${l.notes && l.notes !== '-' ? ` | 📝 ${l.notes}` : ''}`,
@@ -1808,12 +1876,13 @@ function sendBulkWhatsApp() {
   window.open(waUrl, '_blank');
 }
 
-// Edit Log Modal Logic
+// Edit Log Modal Logic (Includes Editable Sequential Receipt Number)
 function openEditLogModal(index) {
   currentEditLogIndex = index;
   const l = masterData.payment_history[index];
   if(!l) return;
 
+  document.getElementById('editLogReceiptNo').value = l.receipt_no || `SGMOW-${masterData.payment_history.length - index}`;
   document.getElementById('editLogTarget').value = l.target || '';
   document.getElementById('editLogId').value = l.id || '';
   document.getElementById('editLogDate').value = l.date || '';
@@ -1838,6 +1907,18 @@ async function saveEditedLog() {
   if(!amount || Number(amount) <= 0) {
     alert("Please enter a valid bill amount!");
     return;
+  }
+
+  const newRcpt = document.getElementById('editLogReceiptNo').value.trim().toUpperCase();
+  if (newRcpt) {
+    l.receipt_no = newRcpt;
+    const match = newRcpt.match(/SGMOW-(\d+)/i);
+    if (match) {
+      const parsedNum = parseInt(match[1], 10);
+      if (parsedNum > (Number(masterData.receipt_counter) || 0)) {
+        masterData.receipt_counter = parsedNum;
+      }
+    }
   }
 
   l.date = document.getElementById('editLogDate').value.trim() || l.date;
@@ -1901,19 +1982,21 @@ function saveRepoConfig() {
 }
 
 // ============================================================================
-// AUTO-BRANCH DATA SYNC ENGINE (Zero-Loss History Merge & 409 Auto-Retry)
+// MULTI-DEVICE SYNC ENGINE (Auto-Creates 'data' Branch & Syncs Logs Everywhere)
 // ============================================================================
 async function ensureDataBranch(token, user, repo, branch) {
   const authHeader = `token ${token}`;
-  const checkUrl = `https://api.github.com/repos/${user}/${repo}/branches/${branch}`;
+  const checkUrl = `https://api.github.com/repos/${user}/${repo}/branches/${branch}?_t=${Date.now()}`;
   const checkRes = await fetch(checkUrl, {
+    cache: 'no-store',
     headers: { 'Authorization': authHeader, 'Accept': 'application/vnd.github.v3+json' }
   });
 
   if (checkRes.ok) return true;
 
   try {
-    const mainRefRes = await fetch(`https://api.github.com/repos/${user}/${repo}/git/ref/heads/main`, {
+    const mainRefRes = await fetch(`https://api.github.com/repos/${user}/${repo}/git/ref/heads/main?_t=${Date.now()}`, {
+      cache: 'no-store',
       headers: { 'Authorization': authHeader, 'Accept': 'application/vnd.github.v3+json' }
     });
     if (!mainRefRes.ok) return false;
@@ -1964,13 +2047,12 @@ async function syncWithGitHub(isSilent = false, isPush = false, retryCount = 0) 
   if(txt) txt.innerText = isPush ? 'Saving to cloud...' : 'Live syncing...';
 
   try {
-    let activeBranch = cfg.branch || 'data';
+    const activeBranch = cfg.branch || 'data';
     
-    if (activeBranch !== 'main') {
-      const branchReady = await ensureDataBranch(token, cfg.user, cfg.repo, activeBranch);
-      if (!branchReady) {
-        activeBranch = 'main';
-      }
+    // Ensure 'data' branch exists on GitHub so all devices read/write from the exact same branch
+    const branchReady = await ensureDataBranch(token, cfg.user, cfg.repo, activeBranch);
+    if (!branchReady) {
+      throw new Error(`Could not access or create branch '${activeBranch}'. Check GitHub Token permissions.`);
     }
 
     const url = `https://api.github.com/repos/${cfg.user}/${cfg.repo}/contents/${cfg.file}?ref=${activeBranch}&_t=${Date.now()}`;
@@ -2000,9 +2082,18 @@ async function syncWithGitHub(isSilent = false, isPush = false, retryCount = 0) 
     }
 
     if(!isPush) {
-      if(remoteData && remoteData.accounts) {
-        masterData.payment_history = mergeHistory(masterData.payment_history, remoteData.payment_history);
-        if (remoteData.accounts.length > 0) {
+      if(remoteData) {
+        const localCountBefore = (masterData.payment_history || []).length;
+        const remoteHist = Array.isArray(remoteData.payment_history) ? remoteData.payment_history : [];
+        
+        masterData.payment_history = mergeHistory(masterData.payment_history, remoteHist);
+        
+        if (remoteData.receipt_counter && Number(remoteData.receipt_counter) > (Number(masterData.receipt_counter) || 0)) {
+          masterData.receipt_counter = Number(remoteData.receipt_counter);
+        }
+        ensureSequentialReceipts();
+
+        if (Array.isArray(remoteData.accounts) && remoteData.accounts.length > 0) {
           masterData.accounts = remoteData.accounts;
         }
         persistLocal();
@@ -2010,15 +2101,26 @@ async function syncWithGitHub(isSilent = false, isPush = false, retryCount = 0) 
         renderGrid();
         renderDueSummary();
         renderLedger();
+
         if(dot) dot.className = 'pulse-dot';
         if(txt) txt.innerText = `Live (${new Date().toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'})})`;
-        if(!isSilent) showToast("Cloud Data Pulled & Updated!");
+        if(!isSilent) showToast("Cloud Data & Logs Synced!");
+
+        // If this device had local logs that weren't in cloud yet, auto-push them up so other devices get them!
+        if (masterData.payment_history.length > remoteHist.length || (sha === null && masterData.accounts.length > 0)) {
+          isSyncing = false;
+          return await syncWithGitHub(true, true, 0);
+        }
       }
       return;
     }
 
     if (remoteData && Array.isArray(remoteData.payment_history)) {
       masterData.payment_history = mergeHistory(masterData.payment_history, remoteData.payment_history);
+      if (remoteData.receipt_counter && Number(remoteData.receipt_counter) > (Number(masterData.receipt_counter) || 0)) {
+        masterData.receipt_counter = Number(remoteData.receipt_counter);
+      }
+      ensureSequentialReceipts();
       persistLocal();
       renderLedger();
     }
@@ -2046,7 +2148,7 @@ async function syncWithGitHub(isSilent = false, isPush = false, retryCount = 0) 
       persistLocal();
       if(dot) dot.className = 'pulse-dot';
       if(txt) txt.innerText = `Live (${new Date().toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'})})`;
-      if(!isSilent) showToast("Saved & Synced to Cloud!");
+      if(!isSilent) showToast("Saved & Synced to All Devices!");
     } else {
       const putErr = await putRes.json();
       if(putRes.status === 409 && retryCount < 2) {
@@ -2070,13 +2172,13 @@ async function syncWithGitHub(isSilent = false, isPush = false, retryCount = 0) 
   }
 }
 
-// Seamless Background Live Poll every 30 seconds (pauses when modal is open or pushing)
+// Seamless Background Live Poll every 20 seconds so logs appear fast on other devices
 setInterval(() => {
   const isAuth = (document.getElementById('mainApp') && document.getElementById('mainApp').style.display !== 'none');
   if(isAuth && !isSyncing && !isModalOpen && !pendingPush) {
     syncWithGitHub(true, false);
   }
-}, 30000);
+}, 20000);
 
 // Backup & Export
 function exportBackup() {
@@ -2086,10 +2188,10 @@ function exportBackup() {
 function exportCSV() {
   const logs = masterData.payment_history || [];
   if(!logs.length) return alert("No payment history to export.");
-  let csv = "Date_Time,Account_Title,Consumer_ID,Amount_INR,Paid_Via,Remarks\n";
+  let csv = "Receipt_No,Date_Time,Account_Title,Consumer_ID,Amount_INR,Paid_Via,Remarks\n";
   logs.forEach(l => {
     if(l) {
-      csv += `"${l.date}","${l.target}","${l.id}","${l.amount}","${l.mode}","${l.notes}"\n`;
+      csv += `"${l.receipt_no || ''}","${l.date}","${l.target}","${l.id}","${l.amount}","${l.mode}","${l.notes}"\n`;
     }
   });
   downloadFile(csv, `SGM_Bills_Paid_${new Date().toISOString().slice(0,10)}.csv`, 'text/csv');

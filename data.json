@@ -391,8 +391,8 @@
       "id": "430010041605",
       "extra": "BU: 1937",
       "name": "SHRI PANNALAL DIVEDDIN PATWARI",
-      "last_paid_date": "2026-11-16",
-      "last_paid_amount": "1520"
+      "last_paid_date": "2026-12-16",
+      "last_paid_amount": "850"
     },
     {
       "category": "MSEB",
@@ -668,6 +668,16 @@
     }
   ],
   "payment_history": [
+    {
+      "_uid": "SGMOW-227_1797429737188",
+      "receipt_no": "SGMOW-227",
+      "date": "16/12/2026, 7:32:17 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010041605",
+      "amount": "850",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP023800184889527"
+    },
     {
       "_uid": "SGMOW-226_1797429553631",
       "receipt_no": "SGMOW-226",
@@ -4399,5 +4409,5 @@
       "_uid": "SGMOW-3_430017341264_72_1797423613081"
     }
   ],
-  "receipt_counter": 226
+  "receipt_counter": 227
 }

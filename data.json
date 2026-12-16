@@ -67,8 +67,8 @@
       "due_date": "2026-10-17",
       "due_type": "recurring",
       "due_recur": "monthly",
-      "last_paid_date": "2026-11-16",
-      "last_paid_amount": "7030"
+      "last_paid_date": "2026-12-16",
+      "last_paid_amount": "7010"
     },
     {
       "category": "MSEB",
@@ -668,6 +668,16 @@
     }
   ],
   "payment_history": [
+    {
+      "_uid": "SGMOW-225_1797429441956",
+      "receipt_no": "SGMOW-225",
+      "date": "16/12/2026, 7:27:21 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010087893",
+      "amount": "7010",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ016350192545Nqr5Ps"
+    },
     {
       "_uid": "SGMOW-224_1797426736060",
       "receipt_no": "SGMOW-224",
@@ -4379,5 +4389,5 @@
       "_uid": "SGMOW-3_430017341264_72_1797423613081"
     }
   ],
-  "receipt_counter": 224
+  "receipt_counter": 225
 }

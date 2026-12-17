@@ -277,8 +277,8 @@
       "due_date": "2026-09-21",
       "due_type": "recurring",
       "due_recur": "monthly",
-      "last_paid_date": "2026-11-20",
-      "last_paid_amount": "370"
+      "last_paid_date": "2026-12-17",
+      "last_paid_amount": "130"
     },
     {
       "category": "MSEB",
@@ -668,6 +668,16 @@
     }
   ],
   "payment_history": [
+    {
+      "_uid": "SGMOW-234_1797507765958",
+      "receipt_no": "SGMOW-234",
+      "date": "17/12/2026, 5:12:45 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010010122",
+      "amount": "130",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP0E9D10190294679"
+    },
     {
       "_uid": "SGMOW-233_1797507704388",
       "receipt_no": "SGMOW-233",
@@ -4469,5 +4479,5 @@
       "_uid": "SGMOW-1_430014490838_73_1797423437019"
     }
   ],
-  "receipt_counter": 233
+  "receipt_counter": 234
 }

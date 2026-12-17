@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_sync": "2026-12-16",
+  "last_sync": "2026-12-17",
   "accounts": [
     {
       "category": "MSEB",
@@ -175,8 +175,8 @@
       "due_date": "2026-09-17",
       "due_type": "recurring",
       "due_recur": "monthly",
-      "last_paid_date": "2026-11-17",
-      "last_paid_amount": "4130"
+      "last_paid_date": "2026-12-17",
+      "last_paid_amount": "3780"
     },
     {
       "category": "MSEB",
@@ -669,6 +669,16 @@
   ],
   "payment_history": [
     {
+      "_uid": "SGMOW-230_1797507138640",
+      "receipt_no": "SGMOW-230",
+      "date": "17/12/2026, 5:02:18 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010202111",
+      "amount": "3780",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP0E2D50190235742"
+    },
+    {
       "_uid": "SGMOW-229_1797430415744",
       "receipt_no": "SGMOW-229",
       "date": "16/12/2026, 7:43:35 pm",
@@ -737,1486 +747,6 @@
       "amount": "920",
       "mode": "Credit Card",
       "notes": "AMZN/CC/AZ016350183933RVr5ah"
-    },
-    {
-      "date": "16/12/2026, 5:31:36 pm",
-      "target": "ROUNAK SINGHANIYA BHIYA (MSEB)",
-      "id": "430010076174",
-      "amount": "330",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGANP0AABF0184051909",
-      "receipt_no": "SGMOW-74",
-      "_uid": "SGMOW-74_430010076174_0_1797423437019"
-    },
-    {
-      "date": "16/12/2026, 5:15:04 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430017341264",
-      "amount": "710",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGANP0F67D0183953520",
-      "receipt_no": "SGMOW-73",
-      "_uid": "SGMOW-73_430017341264_1_1797423437019"
-    },
-    {
-      "date": "15/12/2026, 8:57:41 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010145648",
-      "amount": "1660",
-      "mode": "Credit Card",
-      "notes": "AXIS/CC/HGANP0C96A0178924636",
-      "receipt_no": "SGMOW-72",
-      "_uid": "SGMOW-72_430010145648_2_1797423437019"
-    },
-    {
-      "date": "15/12/2026, 8:55:53 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430014490838",
-      "amount": "720",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGANP100250178915489",
-      "receipt_no": "SGMOW-71",
-      "_uid": "SGMOW-71_430014490838_3_1797423437019"
-    },
-    {
-      "date": "8/12/2026, 8:08:17 pm",
-      "target": "VIJAY MUNDRA (MSEB)",
-      "id": "430010202889",
-      "amount": "680",
-      "mode": "Credit Card",
-      "notes": "SBM ONE CARD/2065685577910453850",
-      "receipt_no": "SGMOW-70",
-      "_uid": "SGMOW-70_430010202889_4_1797423437019"
-    },
-    {
-      "date": "7/12/2026, 6:26:58 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010002715",
-      "amount": "9510",
-      "mode": "Credit Card",
-      "notes": "HGANP0CA150124741302",
-      "receipt_no": "SGMOW-69",
-      "_uid": "SGMOW-69_430010002715_5_1797423437019"
-    },
-    {
-      "date": "7/12/2026, 6:23:21 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010149121",
-      "amount": "3620",
-      "mode": "Credit Card",
-      "notes": "AZ016341182255YQ5zbM",
-      "receipt_no": "SGMOW-68",
-      "_uid": "SGMOW-68_430010149121_6_1797423437019"
-    },
-    {
-      "date": "7/12/2026, 6:13:33 pm",
-      "target": "PAYAL JEWELLERS (MSEB)",
-      "id": "430011429372",
-      "amount": "2540",
-      "mode": "Credit Card",
-      "notes": "HGANP0E2810124640527",
-      "receipt_no": "SGMOW-67",
-      "_uid": "SGMOW-67_430011429372_7_1797423437019"
-    },
-    {
-      "date": "26/11/2026, 4:21:22 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010420321",
-      "amount": "1880",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGANP1811B0051584289",
-      "receipt_no": "SGMOW-66",
-      "_uid": "SGMOW-66_430010420321_8_1797423437019"
-    },
-    {
-      "date": "26/11/2026, 4:18:57 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010276980",
-      "amount": "330",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGANP005820051579997",
-      "receipt_no": "SGMOW-65",
-      "_uid": "SGMOW-65_430010276980_9_1797423437019"
-    },
-    {
-      "date": "26/11/2026, 4:17:40 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010126058",
-      "amount": "430",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGANP1845D0051573148",
-      "receipt_no": "SGMOW-64",
-      "_uid": "SGMOW-64_430010126058_10_1797423437019"
-    },
-    {
-      "date": "23/11/2026, 8:16:32 pm",
-      "target": "LUCKY KHANDELWAL (MSEB)",
-      "id": "430013169793",
-      "amount": "1200",
-      "mode": "Credit Card",
-      "notes": "RBL CC 2060/HGANP0B6880035162351",
-      "receipt_no": "SGMOW-63",
-      "_uid": "SGMOW-63_430013169793_11_1797423437019"
-    },
-    {
-      "date": "21/11/2026, 7:44:09 pm",
-      "target": "LUCKY BHIYA (MSEB)",
-      "id": "430010421505",
-      "amount": "2950",
-      "mode": "Credit Card",
-      "notes": "RBL CC 2060/HGANP0F8B00023219228",
-      "receipt_no": "SGMOW-62",
-      "_uid": "SGMOW-62_430010421505_12_1797423437019"
-    },
-    {
-      "date": "21/11/2026, 3:17:57 pm",
-      "target": "MYSELF (MSEB)",
-      "id": "430010145699",
-      "amount": "2920",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1662/HGANP1437A0021688936",
-      "receipt_no": "SGMOW-61",
-      "_uid": "SGMOW-61_430010145699_13_1797423437019"
-    },
-    {
-      "date": "21/11/2026, 3:17:08 pm",
-      "target": "MYSELF (MSEB)",
-      "id": "430010243640",
-      "amount": "3690",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1662/HGANP127550021684132",
-      "receipt_no": "SGMOW-60",
-      "_uid": "SGMOW-60_430010243640_14_1797423437019"
-    },
-    {
-      "date": "20/11/2026, 4:22:50 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430017373409",
-      "amount": "670",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508/HGANP1615B0016004252",
-      "receipt_no": "SGMOW-59",
-      "_uid": "SGMOW-59_430017373409_15_1797423437019"
-    },
-    {
-      "date": "20/11/2026, 4:20:29 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010010122",
-      "amount": "370",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508/HGANP0A26B0015993107",
-      "receipt_no": "SGMOW-58",
-      "_uid": "SGMOW-58_430010010122_16_1797423437019"
-    },
-    {
-      "date": "20/11/2026, 4:18:26 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010258914",
-      "amount": "2310",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508/HGANP14D700015981833",
-      "receipt_no": "SGMOW-57",
-      "_uid": "SGMOW-57_430010258914_17_1797423437019"
-    },
-    {
-      "date": "19/11/2026, 5:56:11 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430014490838",
-      "amount": "980",
-      "mode": "Credit Card",
-      "notes": "Rbl cc 1508/HGANP0C4020010525436",
-      "receipt_no": "SGMOW-56",
-      "_uid": "SGMOW-56_430014490838_18_1797423437019"
-    },
-    {
-      "date": "19/11/2026, 5:53:53 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010145648",
-      "amount": "2090",
-      "mode": "Credit Card",
-      "notes": "Rbl cc 1508/HGANP15BAB0010513879",
-      "receipt_no": "SGMOW-55",
-      "_uid": "SGMOW-55_430010145648_19_1797423437019"
-    },
-    {
-      "date": "17/11/2026, 6:09:32 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010161597",
-      "amount": "5910",
-      "mode": "Credit Card",
-      "notes": "AMZN/CC/AZ016321180900BzjV0F",
-      "receipt_no": "SGMOW-54",
-      "_uid": "SGMOW-54_430010161597_20_1797423437019"
-    },
-    {
-      "date": "17/11/2026, 6:05:55 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010202111",
-      "amount": "4130",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/8427192124017",
-      "receipt_no": "SGMOW-53",
-      "_uid": "SGMOW-53_430010202111_21_1797423437019"
-    },
-    {
-      "date": "16/11/2026, 6:07:12 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010087893",
-      "amount": "7030",
-      "mode": "Credit Card",
-      "notes": "AMZN/CC/AZ016320180653apQ7v",
-      "receipt_no": "SGMOW-52",
-      "_uid": "SGMOW-52_430010087893_22_1797423437019"
-    },
-    {
-      "date": "16/11/2026, 5:53:42 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010041605",
-      "amount": "1520",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/9060180035056",
-      "receipt_no": "SGMOW-51",
-      "_uid": "SGMOW-51_430010041605_23_1797423437019"
-    },
-    {
-      "date": "16/11/2026, 5:45:18 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010137718",
-      "amount": "430",
-      "mode": "Credit Card",
-      "notes": "AMZN/CC/AZ016320174504ceXyyu",
-      "receipt_no": "SGMOW-50",
-      "_uid": "SGMOW-50_430010137718_24_1797423437019"
-    },
-    {
-      "date": "16/11/2026, 5:42:41 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430011467517",
-      "amount": "550",
-      "mode": "Credit Card",
-      "notes": "AMZN/CC/AZ0163201742118dfkfT",
-      "receipt_no": "SGMOW-49",
-      "_uid": "SGMOW-49_430011467517_25_1797423437019"
-    },
-    {
-      "date": "16/11/2026, 5:38:32 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430011467525",
-      "amount": "700",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/9206981018427",
-      "receipt_no": "SGMOW-48",
-      "_uid": "SGMOW-48_430011467525_26_1797423437019"
-    },
-    {
-      "date": "16/11/2026, 5:32:59 pm",
-      "target": "SUMIT MISHRA (WATER BILL)",
-      "id": "102605632",
-      "amount": "500",
-      "mode": "Paytm (UPI)",
-      "notes": "PYTM/AU/319316997767",
-      "receipt_no": "SGMOW-47",
-      "_uid": "SGMOW-47_102605632_27_1797423437019"
-    },
-    {
-      "date": "11/11/2026, 12:17:00 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010149121",
-      "amount": "3410",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP0F5380673725730",
-      "receipt_no": "SGMOW-46",
-      "_uid": "SGMOW-46_430010149121_28_1797423437019"
-    },
-    {
-      "date": "11/11/2026, 12:14:10 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010002715",
-      "amount": "9170",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP13E520673713746",
-      "receipt_no": "SGMOW-45",
-      "_uid": "SGMOW-45_430010002715_29_1797423437019"
-    },
-    {
-      "date": "8/11/2026, 1:09:34 pm",
-      "target": "MYSELF (MSEB)",
-      "id": "430010243640",
-      "amount": "4900",
-      "mode": "Credit Card",
-      "notes": "Hdfc 7277/HGAMP030140653981814",
-      "receipt_no": "SGMOW-44",
-      "_uid": "SGMOW-44_430010243640_30_1797423437019"
-    },
-    {
-      "date": "26/10/2026, 5:37:00 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010276980",
-      "amount": "380",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP17BFF0570239275",
-      "receipt_no": "SGMOW-43",
-      "_uid": "SGMOW-43_430010276980_31_1797423437019"
-    },
-    {
-      "date": "26/10/2026, 5:35:45 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010126058",
-      "amount": "340",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP1278E0570231284",
-      "receipt_no": "SGMOW-42",
-      "_uid": "SGMOW-42_430010126058_32_1797423437019"
-    },
-    {
-      "date": "26/10/2026, 5:31:45 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010420321",
-      "amount": "970",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP150330570209509",
-      "receipt_no": "SGMOW-41",
-      "_uid": "SGMOW-41_430010420321_33_1797423437019"
-    },
-    {
-      "date": "26/10/2026, 5:22:04 pm",
-      "target": "PANPALIYA (MSEB)",
-      "id": "430010200479",
-      "amount": "870",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP13D320570158227",
-      "receipt_no": "SGMOW-40",
-      "_uid": "SGMOW-40_430010200479_34_1797423437019"
-    },
-    {
-      "date": "25/10/2026, 8:00:43 pm",
-      "target": "PAYAL JEWELLERS (MSEB)",
-      "id": "430011429372",
-      "amount": "6640",
-      "mode": "Credit Card",
-      "notes": "Hdfc 7277/HGAMP0888F0565200732",
-      "receipt_no": "SGMOW-39",
-      "_uid": "SGMOW-39_430011429372_35_1797423437019"
-    },
-    {
-      "date": "20/10/2026, 5:23:06 pm",
-      "target": "MYSELF (WATER BILL)",
-      "id": "102612581",
-      "amount": "900",
-      "mode": "Paytm (UPI)",
-      "notes": "PYTM/UPI/UICA/218545440034",
-      "receipt_no": "SGMOW-38",
-      "_uid": "SGMOW-38_102612581_36_1797423437019"
-    },
-    {
-      "date": "19/10/2026, 3:43:53 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010161597",
-      "amount": "5260",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508/RB066292BAMAAAACLRN8",
-      "receipt_no": "SGMOW-37",
-      "_uid": "SGMOW-37_430010161597_37_1797423437019"
-    },
-    {
-      "date": "19/10/2026, 3:42:03 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010202111",
-      "amount": "3490",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508/RB066292BAMAAAACLRNU",
-      "receipt_no": "SGMOW-36",
-      "_uid": "SGMOW-36_430010202111_38_1797423437019"
-    },
-    {
-      "date": "17/10/2026, 8:35:05 pm",
-      "target": "VIJAY MUNDRA (MSEB)",
-      "id": "430010202889",
-      "amount": "1280",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/Tea98681b573844668942537c29407edb",
-      "receipt_no": "SGMOW-35",
-      "_uid": "SGMOW-35_430010202889_39_1797423437019"
-    },
-    {
-      "date": "17/10/2026, 7:20:50 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430017341264",
-      "amount": "870",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/6455234459327",
-      "receipt_no": "SGMOW-34",
-      "_uid": "SGMOW-34_430017341264_40_1797423437019"
-    },
-    {
-      "date": "17/10/2026, 9:45:27 am",
-      "target": "MYSELF (MSEB)",
-      "id": "430010145699",
-      "amount": "2490",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/4569635773139",
-      "receipt_no": "SGMOW-33",
-      "_uid": "SGMOW-33_430010145699_41_1797423437019"
-    },
-    {
-      "date": "16/10/2026, 5:22:14 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010087893",
-      "amount": "6940",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/1792150552Cm/161026",
-      "receipt_no": "SGMOW-32",
-      "_uid": "SGMOW-32_430010087893_42_1797423437019"
-    },
-    {
-      "date": "16/10/2026, 5:19:50 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010137718",
-      "amount": "240",
-      "mode": "Credit Card",
-      "notes": "AMZN/CC/AZ016289171906DKCfZc",
-      "receipt_no": "SGMOW-31",
-      "_uid": "SGMOW-31_430010137718_43_1797423437019"
-    },
-    {
-      "date": "16/10/2026, 5:15:39 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430011467525",
-      "amount": "1060",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/0664988137323",
-      "receipt_no": "SGMOW-30",
-      "_uid": "SGMOW-30_430011467525_44_1797423437019"
-    },
-    {
-      "date": "16/10/2026, 5:09:39 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010041605",
-      "amount": "1320",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP03B330512151829",
-      "receipt_no": "SGMOW-29",
-      "_uid": "SGMOW-29_430010041605_45_1797423437019"
-    },
-    {
-      "date": "16/10/2026, 5:08:34 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430011467517",
-      "amount": "550",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/MAHA/1792150638vZ/161026",
-      "receipt_no": "SGMOW-28",
-      "_uid": "SGMOW-28_430011467517_46_1797423437019"
-    },
-    {
-      "date": "16/10/2026, 1:44:16 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010258914",
-      "amount": "2780",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP0E4D20511082869",
-      "receipt_no": "SGMOW-27",
-      "_uid": "SGMOW-27_430010258914_47_1797423437019"
-    },
-    {
-      "date": "16/10/2026, 1:38:55 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430017373409",
-      "amount": "1560",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP14B6E0511053127",
-      "receipt_no": "SGMOW-26",
-      "_uid": "SGMOW-26_430017373409_48_1797423437019"
-    },
-    {
-      "date": "16/10/2026, 1:28:10 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010010122",
-      "amount": "430",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP0F0F40510992689",
-      "receipt_no": "SGMOW-25",
-      "_uid": "SGMOW-25_430010010122_49_1797423437019"
-    },
-    {
-      "date": "13/10/2026, 2:42:42 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430014490838",
-      "amount": "910",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP011C50492395693",
-      "receipt_no": "SGMOW-24",
-      "_uid": "SGMOW-24_430014490838_50_1797423437019"
-    },
-    {
-      "date": "13/10/2026, 2:25:54 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010145648",
-      "amount": "1920",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP071040492303180",
-      "receipt_no": "SGMOW-23",
-      "_uid": "SGMOW-23_430010145648_51_1797423437019"
-    },
-    {
-      "date": "9/10/2026, 8:40:54 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010149121",
-      "amount": "5440",
-      "mode": "Credit Card",
-      "notes": "Hdfc biz 7277/HD016282BAMAAAEN740E",
-      "receipt_no": "SGMOW-22",
-      "_uid": "SGMOW-22_430010149121_52_1797423437019"
-    },
-    {
-      "date": "9/10/2026, 8:39:21 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010002715",
-      "amount": "5440",
-      "mode": "Credit Card",
-      "notes": "Hdfc biz 7277/HGAMP071A60469183981",
-      "receipt_no": "SGMOW-21",
-      "_uid": "SGMOW-21_430010002715_53_1797423437019"
-    },
-    {
-      "date": "29/9/2026, 2:28:17 pm",
-      "target": "PANPALIYA (MSEB)",
-      "id": "430010200479",
-      "amount": "920",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP08BEC0400576090",
-      "receipt_no": "SGMOW-20",
-      "_uid": "SGMOW-20_430010200479_54_1797423437019"
-    },
-    {
-      "date": "26/9/2026, 10:18:38 am",
-      "target": "SUSHIL UNCLE (LANDLINE)",
-      "id": "07182233939",
-      "amount": "010",
-      "mode": "Credit Card",
-      "notes": "No bill generated amt no amt paid",
-      "receipt_no": "SGMOW-19",
-      "_uid": "SGMOW-19_07182233939_55_1797423437019"
-    },
-    {
-      "date": "26/9/2026, 10:17:31 am",
-      "target": "SUSHIL UNCLE (LANDLINE)",
-      "id": "07182231199",
-      "amount": "8",
-      "mode": "Credit Card",
-      "notes": "Hdfc 7277/HGAMP08BD20380940405",
-      "receipt_no": "SGMOW-18",
-      "_uid": "SGMOW-18_07182231199_56_1797423437019"
-    },
-    {
-      "date": "26/9/2026, 10:13:05 am",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010276980",
-      "amount": "440",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP13EE70380901536",
-      "receipt_no": "SGMOW-17",
-      "_uid": "SGMOW-17_430010276980_57_1797423437019"
-    },
-    {
-      "date": "26/9/2026, 10:07:01 am",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010420321",
-      "amount": "1090",
-      "mode": "Credit Card",
-      "notes": "HDFC BIZ GROW 7277/HGAMP17B180380873261",
-      "receipt_no": "SGMOW-16",
-      "_uid": "SGMOW-16_430010420321_58_1797423437019"
-    },
-    {
-      "date": "26/9/2026, 10:05:40 am",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010126058",
-      "amount": "370",
-      "mode": "Credit Card",
-      "notes": "HDFC BIZ GROW 7277/HGAMP109110380862069",
-      "receipt_no": "SGMOW-15",
-      "_uid": "SGMOW-15_430010126058_59_1797423437019"
-    },
-    {
-      "date": "26/9/2026, 9:58:12 am",
-      "target": "MYSELF (MSEB)",
-      "id": "430010243640",
-      "amount": "2870",
-      "mode": "Credit Card",
-      "notes": "Hdfc biz groww 7277/HGAMP15CFB0380811131",
-      "receipt_no": "SGMOW-14",
-      "_uid": "SGMOW-14_430010243640_60_1797423437019"
-    },
-    {
-      "date": "24/9/2026, 3:23:50 pm",
-      "target": "AMREE VI (MOBILE RCS)",
-      "id": "9823111323",
-      "amount": "199",
-      "mode": "Google Pay (UPI)",
-      "notes": "AMREE CENTRAL BANK",
-      "receipt_no": "SGMOW-13",
-      "_uid": "SGMOW-13_9823111323_61_1797423437019"
-    },
-    {
-      "date": "23/9/2026, 3:01:19 pm",
-      "target": "AMREE JIO (MOBILE RCS)",
-      "id": "8668839510",
-      "amount": "299",
-      "mode": "PhonePe (UPI)",
-      "notes": "AMREE CENTRAL BANK",
-      "receipt_no": "SGMOW-12",
-      "_uid": "SGMOW-12_8668839510_62_1797423437019"
-    },
-    {
-      "date": "21/9/2026, 3:07:26 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010258914",
-      "amount": "5220",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508",
-      "receipt_no": "SGMOW-11",
-      "_uid": "SGMOW-11_430010258914_63_1797423437019"
-    },
-    {
-      "date": "21/9/2026, 3:05:48 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010010122",
-      "amount": "400",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508",
-      "receipt_no": "SGMOW-10",
-      "_uid": "SGMOW-10_430010010122_64_1797423437019"
-    },
-    {
-      "date": "21/9/2026, 3:03:09 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430017373409",
-      "amount": "550",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508",
-      "receipt_no": "SGMOW-9",
-      "_uid": "SGMOW-9_430017373409_65_1797423437019"
-    },
-    {
-      "date": "21/9/2026, 2:02:54 am",
-      "target": "MYSELF (LIC)",
-      "id": "978447141",
-      "amount": "4900",
-      "mode": "Credit Card",
-      "notes": "Idfc app",
-      "receipt_no": "SGMOW-8",
-      "_uid": "SGMOW-8_978447141_66_1797423437019"
-    },
-    {
-      "date": "19/9/2026, 7:38:45 pm",
-      "target": "VIJAY MUNDRA (WATER BILL)",
-      "id": "102612075",
-      "amount": "430",
-      "mode": "Paytm (UPI)",
-      "notes": "UJJIVAN",
-      "receipt_no": "SGMOW-7",
-      "_uid": "SGMOW-7_102612075_67_1797423437019"
-    },
-    {
-      "date": "17/9/2026, 5:40:40 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010161597",
-      "amount": "5530",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP156010328180387",
-      "receipt_no": "SGMOW-6",
-      "_uid": "SGMOW-6_430010161597_68_1797423437019"
-    },
-    {
-      "date": "17/9/2026, 5:27:21 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010202111",
-      "amount": "3750",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP077B60328101591",
-      "receipt_no": "SGMOW-5",
-      "_uid": "SGMOW-5_430010202111_69_1797423437019"
-    },
-    {
-      "date": "16/9/2026, 11:52:30 pm",
-      "target": "MYSELF (MSEB)",
-      "id": "430010145699",
-      "amount": "2740",
-      "mode": "Credit Card",
-      "notes": "Axis CC",
-      "receipt_no": "SGMOW-4",
-      "_uid": "SGMOW-4_430010145699_70_1797423437019"
-    },
-    {
-      "date": "16/9/2026, 4:00:43 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430017341264",
-      "amount": "720",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP071E00321050302",
-      "receipt_no": "SGMOW-3",
-      "_uid": "SGMOW-3_430017341264_71_1797423437019"
-    },
-    {
-      "date": "16/9/2026, 2:53:31 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010145648",
-      "amount": "2020",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP166CF0320690251",
-      "receipt_no": "SGMOW-2",
-      "_uid": "SGMOW-2_430010145648_72_1797423437019"
-    },
-    {
-      "date": "16/9/2026, 2:50:16 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430014490838",
-      "amount": "880",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP0B04E0320670412",
-      "receipt_no": "SGMOW-1",
-      "_uid": "SGMOW-1_430014490838_73_1797423437019"
-    },
-    {
-      "date": "16/12/2026, 5:31:36 pm",
-      "target": "ROUNAK SINGHANIYA BHIYA (MSEB)",
-      "id": "430010076174",
-      "amount": "330",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGANP0AABF0184051909",
-      "receipt_no": "SGMOW-148",
-      "_uid": "SGMOW-148_430010076174_74_1797423438554"
-    },
-    {
-      "date": "16/12/2026, 5:15:04 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430017341264",
-      "amount": "710",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGANP0F67D0183953520",
-      "receipt_no": "SGMOW-147",
-      "_uid": "SGMOW-147_430017341264_75_1797423438554"
-    },
-    {
-      "date": "15/12/2026, 8:57:41 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010145648",
-      "amount": "1660",
-      "mode": "Credit Card",
-      "notes": "AXIS/CC/HGANP0C96A0178924636",
-      "receipt_no": "SGMOW-146",
-      "_uid": "SGMOW-146_430010145648_76_1797423438554"
-    },
-    {
-      "date": "15/12/2026, 8:55:53 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430014490838",
-      "amount": "720",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGANP100250178915489",
-      "receipt_no": "SGMOW-145",
-      "_uid": "SGMOW-145_430014490838_77_1797423438554"
-    },
-    {
-      "date": "8/12/2026, 8:08:17 pm",
-      "target": "VIJAY MUNDRA (MSEB)",
-      "id": "430010202889",
-      "amount": "680",
-      "mode": "Credit Card",
-      "notes": "SBM ONE CARD/2065685577910453850",
-      "receipt_no": "SGMOW-144",
-      "_uid": "SGMOW-144_430010202889_78_1797423438554"
-    },
-    {
-      "date": "7/12/2026, 6:26:58 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010002715",
-      "amount": "9510",
-      "mode": "Credit Card",
-      "notes": "HGANP0CA150124741302",
-      "receipt_no": "SGMOW-143",
-      "_uid": "SGMOW-143_430010002715_79_1797423438554"
-    },
-    {
-      "date": "7/12/2026, 6:23:21 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010149121",
-      "amount": "3620",
-      "mode": "Credit Card",
-      "notes": "AZ016341182255YQ5zbM",
-      "receipt_no": "SGMOW-142",
-      "_uid": "SGMOW-142_430010149121_80_1797423438554"
-    },
-    {
-      "date": "7/12/2026, 6:13:33 pm",
-      "target": "PAYAL JEWELLERS (MSEB)",
-      "id": "430011429372",
-      "amount": "2540",
-      "mode": "Credit Card",
-      "notes": "HGANP0E2810124640527",
-      "receipt_no": "SGMOW-141",
-      "_uid": "SGMOW-141_430011429372_81_1797423438554"
-    },
-    {
-      "date": "26/11/2026, 4:21:22 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010420321",
-      "amount": "1880",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGANP1811B0051584289",
-      "receipt_no": "SGMOW-140",
-      "_uid": "SGMOW-140_430010420321_82_1797423438554"
-    },
-    {
-      "date": "26/11/2026, 4:18:57 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010276980",
-      "amount": "330",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGANP005820051579997",
-      "receipt_no": "SGMOW-139",
-      "_uid": "SGMOW-139_430010276980_83_1797423438554"
-    },
-    {
-      "date": "26/11/2026, 4:17:40 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010126058",
-      "amount": "430",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGANP1845D0051573148",
-      "receipt_no": "SGMOW-138",
-      "_uid": "SGMOW-138_430010126058_84_1797423438554"
-    },
-    {
-      "date": "23/11/2026, 8:16:32 pm",
-      "target": "LUCKY KHANDELWAL (MSEB)",
-      "id": "430013169793",
-      "amount": "1200",
-      "mode": "Credit Card",
-      "notes": "RBL CC 2060/HGANP0B6880035162351",
-      "receipt_no": "SGMOW-137",
-      "_uid": "SGMOW-137_430013169793_85_1797423438554"
-    },
-    {
-      "date": "21/11/2026, 7:44:09 pm",
-      "target": "LUCKY BHIYA (MSEB)",
-      "id": "430010421505",
-      "amount": "2950",
-      "mode": "Credit Card",
-      "notes": "RBL CC 2060/HGANP0F8B00023219228",
-      "receipt_no": "SGMOW-136",
-      "_uid": "SGMOW-136_430010421505_86_1797423438554"
-    },
-    {
-      "date": "21/11/2026, 3:17:57 pm",
-      "target": "MYSELF (MSEB)",
-      "id": "430010145699",
-      "amount": "2920",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1662/HGANP1437A0021688936",
-      "receipt_no": "SGMOW-135",
-      "_uid": "SGMOW-135_430010145699_87_1797423438554"
-    },
-    {
-      "date": "21/11/2026, 3:17:08 pm",
-      "target": "MYSELF (MSEB)",
-      "id": "430010243640",
-      "amount": "3690",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1662/HGANP127550021684132",
-      "receipt_no": "SGMOW-134",
-      "_uid": "SGMOW-134_430010243640_88_1797423438554"
-    },
-    {
-      "date": "20/11/2026, 4:22:50 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430017373409",
-      "amount": "670",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508/HGANP1615B0016004252",
-      "receipt_no": "SGMOW-133",
-      "_uid": "SGMOW-133_430017373409_89_1797423438554"
-    },
-    {
-      "date": "20/11/2026, 4:20:29 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010010122",
-      "amount": "370",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508/HGANP0A26B0015993107",
-      "receipt_no": "SGMOW-132",
-      "_uid": "SGMOW-132_430010010122_90_1797423438554"
-    },
-    {
-      "date": "20/11/2026, 4:18:26 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010258914",
-      "amount": "2310",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508/HGANP14D700015981833",
-      "receipt_no": "SGMOW-131",
-      "_uid": "SGMOW-131_430010258914_91_1797423438554"
-    },
-    {
-      "date": "19/11/2026, 5:56:11 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430014490838",
-      "amount": "980",
-      "mode": "Credit Card",
-      "notes": "Rbl cc 1508/HGANP0C4020010525436",
-      "receipt_no": "SGMOW-130",
-      "_uid": "SGMOW-130_430014490838_92_1797423438554"
-    },
-    {
-      "date": "19/11/2026, 5:53:53 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010145648",
-      "amount": "2090",
-      "mode": "Credit Card",
-      "notes": "Rbl cc 1508/HGANP15BAB0010513879",
-      "receipt_no": "SGMOW-129",
-      "_uid": "SGMOW-129_430010145648_93_1797423438554"
-    },
-    {
-      "date": "17/11/2026, 6:09:32 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010161597",
-      "amount": "5910",
-      "mode": "Credit Card",
-      "notes": "AMZN/CC/AZ016321180900BzjV0F",
-      "receipt_no": "SGMOW-128",
-      "_uid": "SGMOW-128_430010161597_94_1797423438554"
-    },
-    {
-      "date": "17/11/2026, 6:05:55 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010202111",
-      "amount": "4130",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/8427192124017",
-      "receipt_no": "SGMOW-127",
-      "_uid": "SGMOW-127_430010202111_95_1797423438554"
-    },
-    {
-      "date": "16/11/2026, 6:07:12 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010087893",
-      "amount": "7030",
-      "mode": "Credit Card",
-      "notes": "AMZN/CC/AZ016320180653apQ7v",
-      "receipt_no": "SGMOW-126",
-      "_uid": "SGMOW-126_430010087893_96_1797423438554"
-    },
-    {
-      "date": "16/11/2026, 5:53:42 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010041605",
-      "amount": "1520",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/9060180035056",
-      "receipt_no": "SGMOW-125",
-      "_uid": "SGMOW-125_430010041605_97_1797423438554"
-    },
-    {
-      "date": "16/11/2026, 5:45:18 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010137718",
-      "amount": "430",
-      "mode": "Credit Card",
-      "notes": "AMZN/CC/AZ016320174504ceXyyu",
-      "receipt_no": "SGMOW-124",
-      "_uid": "SGMOW-124_430010137718_98_1797423438554"
-    },
-    {
-      "date": "16/11/2026, 5:42:41 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430011467517",
-      "amount": "550",
-      "mode": "Credit Card",
-      "notes": "AMZN/CC/AZ0163201742118dfkfT",
-      "receipt_no": "SGMOW-123",
-      "_uid": "SGMOW-123_430011467517_99_1797423438554"
-    },
-    {
-      "date": "16/11/2026, 5:38:32 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430011467525",
-      "amount": "700",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/9206981018427",
-      "receipt_no": "SGMOW-122",
-      "_uid": "SGMOW-122_430011467525_100_1797423438554"
-    },
-    {
-      "date": "16/11/2026, 5:32:59 pm",
-      "target": "SUMIT MISHRA (WATER BILL)",
-      "id": "102605632",
-      "amount": "500",
-      "mode": "Paytm (UPI)",
-      "notes": "PYTM/AU/319316997767",
-      "receipt_no": "SGMOW-121",
-      "_uid": "SGMOW-121_102605632_101_1797423438554"
-    },
-    {
-      "date": "11/11/2026, 12:17:00 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010149121",
-      "amount": "3410",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP0F5380673725730",
-      "receipt_no": "SGMOW-120",
-      "_uid": "SGMOW-120_430010149121_102_1797423438554"
-    },
-    {
-      "date": "11/11/2026, 12:14:10 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010002715",
-      "amount": "9170",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP13E520673713746",
-      "receipt_no": "SGMOW-119",
-      "_uid": "SGMOW-119_430010002715_103_1797423438554"
-    },
-    {
-      "date": "8/11/2026, 1:09:34 pm",
-      "target": "MYSELF (MSEB)",
-      "id": "430010243640",
-      "amount": "4900",
-      "mode": "Credit Card",
-      "notes": "Hdfc 7277/HGAMP030140653981814",
-      "receipt_no": "SGMOW-118",
-      "_uid": "SGMOW-118_430010243640_104_1797423438554"
-    },
-    {
-      "date": "26/10/2026, 5:37:00 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010276980",
-      "amount": "380",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP17BFF0570239275",
-      "receipt_no": "SGMOW-117",
-      "_uid": "SGMOW-117_430010276980_105_1797423438554"
-    },
-    {
-      "date": "26/10/2026, 5:35:45 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010126058",
-      "amount": "340",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP1278E0570231284",
-      "receipt_no": "SGMOW-116",
-      "_uid": "SGMOW-116_430010126058_106_1797423438554"
-    },
-    {
-      "date": "26/10/2026, 5:31:45 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010420321",
-      "amount": "970",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP150330570209509",
-      "receipt_no": "SGMOW-115",
-      "_uid": "SGMOW-115_430010420321_107_1797423438554"
-    },
-    {
-      "date": "26/10/2026, 5:22:04 pm",
-      "target": "PANPALIYA (MSEB)",
-      "id": "430010200479",
-      "amount": "870",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP13D320570158227",
-      "receipt_no": "SGMOW-114",
-      "_uid": "SGMOW-114_430010200479_108_1797423438554"
-    },
-    {
-      "date": "25/10/2026, 8:00:43 pm",
-      "target": "PAYAL JEWELLERS (MSEB)",
-      "id": "430011429372",
-      "amount": "6640",
-      "mode": "Credit Card",
-      "notes": "Hdfc 7277/HGAMP0888F0565200732",
-      "receipt_no": "SGMOW-113",
-      "_uid": "SGMOW-113_430011429372_109_1797423438554"
-    },
-    {
-      "date": "20/10/2026, 5:23:06 pm",
-      "target": "MYSELF (WATER BILL)",
-      "id": "102612581",
-      "amount": "900",
-      "mode": "Paytm (UPI)",
-      "notes": "PYTM/UPI/UICA/218545440034",
-      "receipt_no": "SGMOW-112",
-      "_uid": "SGMOW-112_102612581_110_1797423438554"
-    },
-    {
-      "date": "19/10/2026, 3:43:53 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010161597",
-      "amount": "5260",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508/RB066292BAMAAAACLRN8",
-      "receipt_no": "SGMOW-111",
-      "_uid": "SGMOW-111_430010161597_111_1797423438554"
-    },
-    {
-      "date": "19/10/2026, 3:42:03 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010202111",
-      "amount": "3490",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508/RB066292BAMAAAACLRNU",
-      "receipt_no": "SGMOW-110",
-      "_uid": "SGMOW-110_430010202111_112_1797423438554"
-    },
-    {
-      "date": "17/10/2026, 8:35:05 pm",
-      "target": "VIJAY MUNDRA (MSEB)",
-      "id": "430010202889",
-      "amount": "1280",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/Tea98681b573844668942537c29407edb",
-      "receipt_no": "SGMOW-109",
-      "_uid": "SGMOW-109_430010202889_113_1797423438554"
-    },
-    {
-      "date": "17/10/2026, 7:20:50 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430017341264",
-      "amount": "870",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/6455234459327",
-      "receipt_no": "SGMOW-108",
-      "_uid": "SGMOW-108_430017341264_114_1797423438554"
-    },
-    {
-      "date": "17/10/2026, 9:45:27 am",
-      "target": "MYSELF (MSEB)",
-      "id": "430010145699",
-      "amount": "2490",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/4569635773139",
-      "receipt_no": "SGMOW-107",
-      "_uid": "SGMOW-107_430010145699_115_1797423438554"
-    },
-    {
-      "date": "16/10/2026, 5:22:14 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010087893",
-      "amount": "6940",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/1792150552Cm/161026",
-      "receipt_no": "SGMOW-106",
-      "_uid": "SGMOW-106_430010087893_116_1797423438554"
-    },
-    {
-      "date": "16/10/2026, 5:19:50 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010137718",
-      "amount": "240",
-      "mode": "Credit Card",
-      "notes": "AMZN/CC/AZ016289171906DKCfZc",
-      "receipt_no": "SGMOW-105",
-      "_uid": "SGMOW-105_430010137718_117_1797423438554"
-    },
-    {
-      "date": "16/10/2026, 5:15:39 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430011467525",
-      "amount": "1060",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/0664988137323",
-      "receipt_no": "SGMOW-104",
-      "_uid": "SGMOW-104_430011467525_118_1797423438554"
-    },
-    {
-      "date": "16/10/2026, 5:09:39 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010041605",
-      "amount": "1320",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP03B330512151829",
-      "receipt_no": "SGMOW-103",
-      "_uid": "SGMOW-103_430010041605_119_1797423438554"
-    },
-    {
-      "date": "16/10/2026, 5:08:34 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430011467517",
-      "amount": "550",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/MAHA/1792150638vZ/161026",
-      "receipt_no": "SGMOW-102",
-      "_uid": "SGMOW-102_430011467517_120_1797423438554"
-    },
-    {
-      "date": "16/10/2026, 1:44:16 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010258914",
-      "amount": "2780",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP0E4D20511082869",
-      "receipt_no": "SGMOW-101",
-      "_uid": "SGMOW-101_430010258914_121_1797423438554"
-    },
-    {
-      "date": "16/10/2026, 1:38:55 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430017373409",
-      "amount": "1560",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP14B6E0511053127",
-      "receipt_no": "SGMOW-100",
-      "_uid": "SGMOW-100_430017373409_122_1797423438554"
-    },
-    {
-      "date": "16/10/2026, 1:28:10 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010010122",
-      "amount": "430",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP0F0F40510992689",
-      "receipt_no": "SGMOW-99",
-      "_uid": "SGMOW-99_430010010122_123_1797423438554"
-    },
-    {
-      "date": "13/10/2026, 2:42:42 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430014490838",
-      "amount": "910",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP011C50492395693",
-      "receipt_no": "SGMOW-98",
-      "_uid": "SGMOW-98_430014490838_124_1797423438554"
-    },
-    {
-      "date": "13/10/2026, 2:25:54 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010145648",
-      "amount": "1920",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP071040492303180",
-      "receipt_no": "SGMOW-97",
-      "_uid": "SGMOW-97_430010145648_125_1797423438554"
-    },
-    {
-      "date": "9/10/2026, 8:40:54 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010149121",
-      "amount": "5440",
-      "mode": "Credit Card",
-      "notes": "Hdfc biz 7277/HD016282BAMAAAEN740E",
-      "receipt_no": "SGMOW-96",
-      "_uid": "SGMOW-96_430010149121_126_1797423438554"
-    },
-    {
-      "date": "9/10/2026, 8:39:21 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010002715",
-      "amount": "5440",
-      "mode": "Credit Card",
-      "notes": "Hdfc biz 7277/HGAMP071A60469183981",
-      "receipt_no": "SGMOW-95",
-      "_uid": "SGMOW-95_430010002715_127_1797423438554"
-    },
-    {
-      "date": "29/9/2026, 2:28:17 pm",
-      "target": "PANPALIYA (MSEB)",
-      "id": "430010200479",
-      "amount": "920",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP08BEC0400576090",
-      "receipt_no": "SGMOW-94",
-      "_uid": "SGMOW-94_430010200479_128_1797423438554"
-    },
-    {
-      "date": "26/9/2026, 10:18:38 am",
-      "target": "SUSHIL UNCLE (LANDLINE)",
-      "id": "07182233939",
-      "amount": "010",
-      "mode": "Credit Card",
-      "notes": "No bill generated amt no amt paid",
-      "receipt_no": "SGMOW-93",
-      "_uid": "SGMOW-93_07182233939_129_1797423438554"
-    },
-    {
-      "date": "26/9/2026, 10:17:31 am",
-      "target": "SUSHIL UNCLE (LANDLINE)",
-      "id": "07182231199",
-      "amount": "8",
-      "mode": "Credit Card",
-      "notes": "Hdfc 7277/HGAMP08BD20380940405",
-      "receipt_no": "SGMOW-92",
-      "_uid": "SGMOW-92_07182231199_130_1797423438554"
-    },
-    {
-      "date": "26/9/2026, 10:13:05 am",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010276980",
-      "amount": "440",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP13EE70380901536",
-      "receipt_no": "SGMOW-91",
-      "_uid": "SGMOW-91_430010276980_131_1797423438554"
-    },
-    {
-      "date": "26/9/2026, 10:07:01 am",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010420321",
-      "amount": "1090",
-      "mode": "Credit Card",
-      "notes": "HDFC BIZ GROW 7277/HGAMP17B180380873261",
-      "receipt_no": "SGMOW-90",
-      "_uid": "SGMOW-90_430010420321_132_1797423438554"
-    },
-    {
-      "date": "26/9/2026, 10:05:40 am",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010126058",
-      "amount": "370",
-      "mode": "Credit Card",
-      "notes": "HDFC BIZ GROW 7277/HGAMP109110380862069",
-      "receipt_no": "SGMOW-89",
-      "_uid": "SGMOW-89_430010126058_133_1797423438554"
-    },
-    {
-      "date": "26/9/2026, 9:58:12 am",
-      "target": "MYSELF (MSEB)",
-      "id": "430010243640",
-      "amount": "2870",
-      "mode": "Credit Card",
-      "notes": "Hdfc biz groww 7277/HGAMP15CFB0380811131",
-      "receipt_no": "SGMOW-88",
-      "_uid": "SGMOW-88_430010243640_134_1797423438554"
-    },
-    {
-      "date": "24/9/2026, 3:23:50 pm",
-      "target": "AMREE VI (MOBILE RCS)",
-      "id": "9823111323",
-      "amount": "199",
-      "mode": "Google Pay (UPI)",
-      "notes": "AMREE CENTRAL BANK",
-      "receipt_no": "SGMOW-87",
-      "_uid": "SGMOW-87_9823111323_135_1797423438554"
-    },
-    {
-      "date": "23/9/2026, 3:01:19 pm",
-      "target": "AMREE JIO (MOBILE RCS)",
-      "id": "8668839510",
-      "amount": "299",
-      "mode": "PhonePe (UPI)",
-      "notes": "AMREE CENTRAL BANK",
-      "receipt_no": "SGMOW-86",
-      "_uid": "SGMOW-86_8668839510_136_1797423438554"
-    },
-    {
-      "date": "21/9/2026, 3:07:26 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010258914",
-      "amount": "5220",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508",
-      "receipt_no": "SGMOW-85",
-      "_uid": "SGMOW-85_430010258914_137_1797423438554"
-    },
-    {
-      "date": "21/9/2026, 3:05:48 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010010122",
-      "amount": "400",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508",
-      "receipt_no": "SGMOW-84",
-      "_uid": "SGMOW-84_430010010122_138_1797423438554"
-    },
-    {
-      "date": "21/9/2026, 3:03:09 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430017373409",
-      "amount": "550",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508",
-      "receipt_no": "SGMOW-83",
-      "_uid": "SGMOW-83_430017373409_139_1797423438554"
-    },
-    {
-      "date": "21/9/2026, 2:02:54 am",
-      "target": "MYSELF (LIC)",
-      "id": "978447141",
-      "amount": "4900",
-      "mode": "Credit Card",
-      "notes": "Idfc app",
-      "receipt_no": "SGMOW-82",
-      "_uid": "SGMOW-82_978447141_140_1797423438554"
-    },
-    {
-      "date": "19/9/2026, 7:38:45 pm",
-      "target": "VIJAY MUNDRA (WATER BILL)",
-      "id": "102612075",
-      "amount": "430",
-      "mode": "Paytm (UPI)",
-      "notes": "UJJIVAN",
-      "receipt_no": "SGMOW-81",
-      "_uid": "SGMOW-81_102612075_141_1797423438554"
-    },
-    {
-      "date": "17/9/2026, 5:40:40 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010161597",
-      "amount": "5530",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP156010328180387",
-      "receipt_no": "SGMOW-80",
-      "_uid": "SGMOW-80_430010161597_142_1797423438554"
-    },
-    {
-      "date": "17/9/2026, 5:27:21 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010202111",
-      "amount": "3750",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP077B60328101591",
-      "receipt_no": "SGMOW-79",
-      "_uid": "SGMOW-79_430010202111_143_1797423438554"
-    },
-    {
-      "date": "16/9/2026, 11:52:30 pm",
-      "target": "MYSELF (MSEB)",
-      "id": "430010145699",
-      "amount": "2740",
-      "mode": "Credit Card",
-      "notes": "Axis CC",
-      "receipt_no": "SGMOW-78",
-      "_uid": "SGMOW-78_430010145699_144_1797423438554"
-    },
-    {
-      "date": "16/9/2026, 4:00:43 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430017341264",
-      "amount": "720",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP071E00321050302",
-      "receipt_no": "SGMOW-77",
-      "_uid": "SGMOW-77_430017341264_145_1797423438554"
-    },
-    {
-      "date": "16/9/2026, 2:53:31 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010145648",
-      "amount": "2020",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP166CF0320690251",
-      "receipt_no": "SGMOW-76",
-      "_uid": "SGMOW-76_430010145648_146_1797423438554"
-    },
-    {
-      "date": "16/9/2026, 2:50:16 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430014490838",
-      "amount": "880",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP0B04E0320670412",
-      "receipt_no": "SGMOW-75",
-      "_uid": "SGMOW-75_430014490838_147_1797423438554"
     },
     {
       "date": "16/12/2026, 5:31:36 pm",
@@ -2959,6 +1489,766 @@
       "_uid": "SGMOW-149_430014490838_221_1797423440531"
     },
     {
+      "date": "16/12/2026, 5:31:36 pm",
+      "target": "ROUNAK SINGHANIYA BHIYA (MSEB)",
+      "id": "430010076174",
+      "amount": "330",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGANP0AABF0184051909",
+      "receipt_no": "SGMOW-148",
+      "_uid": "SGMOW-148_430010076174_74_1797423438554"
+    },
+    {
+      "date": "16/12/2026, 5:15:04 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430017341264",
+      "amount": "710",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGANP0F67D0183953520",
+      "receipt_no": "SGMOW-147",
+      "_uid": "SGMOW-147_430017341264_75_1797423438554"
+    },
+    {
+      "date": "15/12/2026, 8:57:41 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010145648",
+      "amount": "1660",
+      "mode": "Credit Card",
+      "notes": "AXIS/CC/HGANP0C96A0178924636",
+      "receipt_no": "SGMOW-146",
+      "_uid": "SGMOW-146_430010145648_76_1797423438554"
+    },
+    {
+      "date": "15/12/2026, 8:55:53 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430014490838",
+      "amount": "720",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGANP100250178915489",
+      "receipt_no": "SGMOW-145",
+      "_uid": "SGMOW-145_430014490838_77_1797423438554"
+    },
+    {
+      "date": "8/12/2026, 8:08:17 pm",
+      "target": "VIJAY MUNDRA (MSEB)",
+      "id": "430010202889",
+      "amount": "680",
+      "mode": "Credit Card",
+      "notes": "SBM ONE CARD/2065685577910453850",
+      "receipt_no": "SGMOW-144",
+      "_uid": "SGMOW-144_430010202889_78_1797423438554"
+    },
+    {
+      "date": "7/12/2026, 6:26:58 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010002715",
+      "amount": "9510",
+      "mode": "Credit Card",
+      "notes": "HGANP0CA150124741302",
+      "receipt_no": "SGMOW-143",
+      "_uid": "SGMOW-143_430010002715_79_1797423438554"
+    },
+    {
+      "date": "7/12/2026, 6:23:21 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010149121",
+      "amount": "3620",
+      "mode": "Credit Card",
+      "notes": "AZ016341182255YQ5zbM",
+      "receipt_no": "SGMOW-142",
+      "_uid": "SGMOW-142_430010149121_80_1797423438554"
+    },
+    {
+      "date": "7/12/2026, 6:13:33 pm",
+      "target": "PAYAL JEWELLERS (MSEB)",
+      "id": "430011429372",
+      "amount": "2540",
+      "mode": "Credit Card",
+      "notes": "HGANP0E2810124640527",
+      "receipt_no": "SGMOW-141",
+      "_uid": "SGMOW-141_430011429372_81_1797423438554"
+    },
+    {
+      "date": "26/11/2026, 4:21:22 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010420321",
+      "amount": "1880",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGANP1811B0051584289",
+      "receipt_no": "SGMOW-140",
+      "_uid": "SGMOW-140_430010420321_82_1797423438554"
+    },
+    {
+      "date": "26/11/2026, 4:18:57 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010276980",
+      "amount": "330",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGANP005820051579997",
+      "receipt_no": "SGMOW-139",
+      "_uid": "SGMOW-139_430010276980_83_1797423438554"
+    },
+    {
+      "date": "26/11/2026, 4:17:40 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010126058",
+      "amount": "430",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGANP1845D0051573148",
+      "receipt_no": "SGMOW-138",
+      "_uid": "SGMOW-138_430010126058_84_1797423438554"
+    },
+    {
+      "date": "23/11/2026, 8:16:32 pm",
+      "target": "LUCKY KHANDELWAL (MSEB)",
+      "id": "430013169793",
+      "amount": "1200",
+      "mode": "Credit Card",
+      "notes": "RBL CC 2060/HGANP0B6880035162351",
+      "receipt_no": "SGMOW-137",
+      "_uid": "SGMOW-137_430013169793_85_1797423438554"
+    },
+    {
+      "date": "21/11/2026, 7:44:09 pm",
+      "target": "LUCKY BHIYA (MSEB)",
+      "id": "430010421505",
+      "amount": "2950",
+      "mode": "Credit Card",
+      "notes": "RBL CC 2060/HGANP0F8B00023219228",
+      "receipt_no": "SGMOW-136",
+      "_uid": "SGMOW-136_430010421505_86_1797423438554"
+    },
+    {
+      "date": "21/11/2026, 3:17:57 pm",
+      "target": "MYSELF (MSEB)",
+      "id": "430010145699",
+      "amount": "2920",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1662/HGANP1437A0021688936",
+      "receipt_no": "SGMOW-135",
+      "_uid": "SGMOW-135_430010145699_87_1797423438554"
+    },
+    {
+      "date": "21/11/2026, 3:17:08 pm",
+      "target": "MYSELF (MSEB)",
+      "id": "430010243640",
+      "amount": "3690",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1662/HGANP127550021684132",
+      "receipt_no": "SGMOW-134",
+      "_uid": "SGMOW-134_430010243640_88_1797423438554"
+    },
+    {
+      "date": "20/11/2026, 4:22:50 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430017373409",
+      "amount": "670",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508/HGANP1615B0016004252",
+      "receipt_no": "SGMOW-133",
+      "_uid": "SGMOW-133_430017373409_89_1797423438554"
+    },
+    {
+      "date": "20/11/2026, 4:20:29 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010010122",
+      "amount": "370",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508/HGANP0A26B0015993107",
+      "receipt_no": "SGMOW-132",
+      "_uid": "SGMOW-132_430010010122_90_1797423438554"
+    },
+    {
+      "date": "20/11/2026, 4:18:26 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010258914",
+      "amount": "2310",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508/HGANP14D700015981833",
+      "receipt_no": "SGMOW-131",
+      "_uid": "SGMOW-131_430010258914_91_1797423438554"
+    },
+    {
+      "date": "19/11/2026, 5:56:11 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430014490838",
+      "amount": "980",
+      "mode": "Credit Card",
+      "notes": "Rbl cc 1508/HGANP0C4020010525436",
+      "receipt_no": "SGMOW-130",
+      "_uid": "SGMOW-130_430014490838_92_1797423438554"
+    },
+    {
+      "date": "19/11/2026, 5:53:53 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010145648",
+      "amount": "2090",
+      "mode": "Credit Card",
+      "notes": "Rbl cc 1508/HGANP15BAB0010513879",
+      "receipt_no": "SGMOW-129",
+      "_uid": "SGMOW-129_430010145648_93_1797423438554"
+    },
+    {
+      "date": "17/11/2026, 6:09:32 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010161597",
+      "amount": "5910",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ016321180900BzjV0F",
+      "receipt_no": "SGMOW-128",
+      "_uid": "SGMOW-128_430010161597_94_1797423438554"
+    },
+    {
+      "date": "17/11/2026, 6:05:55 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010202111",
+      "amount": "4130",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/8427192124017",
+      "receipt_no": "SGMOW-127",
+      "_uid": "SGMOW-127_430010202111_95_1797423438554"
+    },
+    {
+      "date": "16/11/2026, 6:07:12 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010087893",
+      "amount": "7030",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ016320180653apQ7v",
+      "receipt_no": "SGMOW-126",
+      "_uid": "SGMOW-126_430010087893_96_1797423438554"
+    },
+    {
+      "date": "16/11/2026, 5:53:42 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010041605",
+      "amount": "1520",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/9060180035056",
+      "receipt_no": "SGMOW-125",
+      "_uid": "SGMOW-125_430010041605_97_1797423438554"
+    },
+    {
+      "date": "16/11/2026, 5:45:18 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010137718",
+      "amount": "430",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ016320174504ceXyyu",
+      "receipt_no": "SGMOW-124",
+      "_uid": "SGMOW-124_430010137718_98_1797423438554"
+    },
+    {
+      "date": "16/11/2026, 5:42:41 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430011467517",
+      "amount": "550",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ0163201742118dfkfT",
+      "receipt_no": "SGMOW-123",
+      "_uid": "SGMOW-123_430011467517_99_1797423438554"
+    },
+    {
+      "date": "16/11/2026, 5:38:32 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430011467525",
+      "amount": "700",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/9206981018427",
+      "receipt_no": "SGMOW-122",
+      "_uid": "SGMOW-122_430011467525_100_1797423438554"
+    },
+    {
+      "date": "16/11/2026, 5:32:59 pm",
+      "target": "SUMIT MISHRA (WATER BILL)",
+      "id": "102605632",
+      "amount": "500",
+      "mode": "Paytm (UPI)",
+      "notes": "PYTM/AU/319316997767",
+      "receipt_no": "SGMOW-121",
+      "_uid": "SGMOW-121_102605632_101_1797423438554"
+    },
+    {
+      "date": "11/11/2026, 12:17:00 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010149121",
+      "amount": "3410",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP0F5380673725730",
+      "receipt_no": "SGMOW-120",
+      "_uid": "SGMOW-120_430010149121_102_1797423438554"
+    },
+    {
+      "date": "11/11/2026, 12:14:10 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010002715",
+      "amount": "9170",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP13E520673713746",
+      "receipt_no": "SGMOW-119",
+      "_uid": "SGMOW-119_430010002715_103_1797423438554"
+    },
+    {
+      "date": "8/11/2026, 1:09:34 pm",
+      "target": "MYSELF (MSEB)",
+      "id": "430010243640",
+      "amount": "4900",
+      "mode": "Credit Card",
+      "notes": "Hdfc 7277/HGAMP030140653981814",
+      "receipt_no": "SGMOW-118",
+      "_uid": "SGMOW-118_430010243640_104_1797423438554"
+    },
+    {
+      "date": "26/10/2026, 5:37:00 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010276980",
+      "amount": "380",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP17BFF0570239275",
+      "receipt_no": "SGMOW-117",
+      "_uid": "SGMOW-117_430010276980_105_1797423438554"
+    },
+    {
+      "date": "26/10/2026, 5:35:45 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010126058",
+      "amount": "340",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP1278E0570231284",
+      "receipt_no": "SGMOW-116",
+      "_uid": "SGMOW-116_430010126058_106_1797423438554"
+    },
+    {
+      "date": "26/10/2026, 5:31:45 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010420321",
+      "amount": "970",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP150330570209509",
+      "receipt_no": "SGMOW-115",
+      "_uid": "SGMOW-115_430010420321_107_1797423438554"
+    },
+    {
+      "date": "26/10/2026, 5:22:04 pm",
+      "target": "PANPALIYA (MSEB)",
+      "id": "430010200479",
+      "amount": "870",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP13D320570158227",
+      "receipt_no": "SGMOW-114",
+      "_uid": "SGMOW-114_430010200479_108_1797423438554"
+    },
+    {
+      "date": "25/10/2026, 8:00:43 pm",
+      "target": "PAYAL JEWELLERS (MSEB)",
+      "id": "430011429372",
+      "amount": "6640",
+      "mode": "Credit Card",
+      "notes": "Hdfc 7277/HGAMP0888F0565200732",
+      "receipt_no": "SGMOW-113",
+      "_uid": "SGMOW-113_430011429372_109_1797423438554"
+    },
+    {
+      "date": "20/10/2026, 5:23:06 pm",
+      "target": "MYSELF (WATER BILL)",
+      "id": "102612581",
+      "amount": "900",
+      "mode": "Paytm (UPI)",
+      "notes": "PYTM/UPI/UICA/218545440034",
+      "receipt_no": "SGMOW-112",
+      "_uid": "SGMOW-112_102612581_110_1797423438554"
+    },
+    {
+      "date": "19/10/2026, 3:43:53 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010161597",
+      "amount": "5260",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508/RB066292BAMAAAACLRN8",
+      "receipt_no": "SGMOW-111",
+      "_uid": "SGMOW-111_430010161597_111_1797423438554"
+    },
+    {
+      "date": "19/10/2026, 3:42:03 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010202111",
+      "amount": "3490",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508/RB066292BAMAAAACLRNU",
+      "receipt_no": "SGMOW-110",
+      "_uid": "SGMOW-110_430010202111_112_1797423438554"
+    },
+    {
+      "date": "17/10/2026, 8:35:05 pm",
+      "target": "VIJAY MUNDRA (MSEB)",
+      "id": "430010202889",
+      "amount": "1280",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/Tea98681b573844668942537c29407edb",
+      "receipt_no": "SGMOW-109",
+      "_uid": "SGMOW-109_430010202889_113_1797423438554"
+    },
+    {
+      "date": "17/10/2026, 7:20:50 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430017341264",
+      "amount": "870",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/6455234459327",
+      "receipt_no": "SGMOW-108",
+      "_uid": "SGMOW-108_430017341264_114_1797423438554"
+    },
+    {
+      "date": "17/10/2026, 9:45:27 am",
+      "target": "MYSELF (MSEB)",
+      "id": "430010145699",
+      "amount": "2490",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/4569635773139",
+      "receipt_no": "SGMOW-107",
+      "_uid": "SGMOW-107_430010145699_115_1797423438554"
+    },
+    {
+      "date": "16/10/2026, 5:22:14 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010087893",
+      "amount": "6940",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/1792150552Cm/161026",
+      "receipt_no": "SGMOW-106",
+      "_uid": "SGMOW-106_430010087893_116_1797423438554"
+    },
+    {
+      "date": "16/10/2026, 5:19:50 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010137718",
+      "amount": "240",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ016289171906DKCfZc",
+      "receipt_no": "SGMOW-105",
+      "_uid": "SGMOW-105_430010137718_117_1797423438554"
+    },
+    {
+      "date": "16/10/2026, 5:15:39 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430011467525",
+      "amount": "1060",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/0664988137323",
+      "receipt_no": "SGMOW-104",
+      "_uid": "SGMOW-104_430011467525_118_1797423438554"
+    },
+    {
+      "date": "16/10/2026, 5:09:39 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010041605",
+      "amount": "1320",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP03B330512151829",
+      "receipt_no": "SGMOW-103",
+      "_uid": "SGMOW-103_430010041605_119_1797423438554"
+    },
+    {
+      "date": "16/10/2026, 5:08:34 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430011467517",
+      "amount": "550",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/MAHA/1792150638vZ/161026",
+      "receipt_no": "SGMOW-102",
+      "_uid": "SGMOW-102_430011467517_120_1797423438554"
+    },
+    {
+      "date": "16/10/2026, 1:44:16 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010258914",
+      "amount": "2780",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP0E4D20511082869",
+      "receipt_no": "SGMOW-101",
+      "_uid": "SGMOW-101_430010258914_121_1797423438554"
+    },
+    {
+      "date": "16/10/2026, 1:38:55 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430017373409",
+      "amount": "1560",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP14B6E0511053127",
+      "receipt_no": "SGMOW-100",
+      "_uid": "SGMOW-100_430017373409_122_1797423438554"
+    },
+    {
+      "date": "16/10/2026, 1:28:10 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010010122",
+      "amount": "430",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP0F0F40510992689",
+      "receipt_no": "SGMOW-99",
+      "_uid": "SGMOW-99_430010010122_123_1797423438554"
+    },
+    {
+      "date": "13/10/2026, 2:42:42 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430014490838",
+      "amount": "910",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP011C50492395693",
+      "receipt_no": "SGMOW-98",
+      "_uid": "SGMOW-98_430014490838_124_1797423438554"
+    },
+    {
+      "date": "13/10/2026, 2:25:54 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010145648",
+      "amount": "1920",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP071040492303180",
+      "receipt_no": "SGMOW-97",
+      "_uid": "SGMOW-97_430010145648_125_1797423438554"
+    },
+    {
+      "date": "9/10/2026, 8:40:54 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010149121",
+      "amount": "5440",
+      "mode": "Credit Card",
+      "notes": "Hdfc biz 7277/HD016282BAMAAAEN740E",
+      "receipt_no": "SGMOW-96",
+      "_uid": "SGMOW-96_430010149121_126_1797423438554"
+    },
+    {
+      "date": "9/10/2026, 8:39:21 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010002715",
+      "amount": "5440",
+      "mode": "Credit Card",
+      "notes": "Hdfc biz 7277/HGAMP071A60469183981",
+      "receipt_no": "SGMOW-95",
+      "_uid": "SGMOW-95_430010002715_127_1797423438554"
+    },
+    {
+      "date": "29/9/2026, 2:28:17 pm",
+      "target": "PANPALIYA (MSEB)",
+      "id": "430010200479",
+      "amount": "920",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP08BEC0400576090",
+      "receipt_no": "SGMOW-94",
+      "_uid": "SGMOW-94_430010200479_128_1797423438554"
+    },
+    {
+      "date": "26/9/2026, 10:18:38 am",
+      "target": "SUSHIL UNCLE (LANDLINE)",
+      "id": "07182233939",
+      "amount": "010",
+      "mode": "Credit Card",
+      "notes": "No bill generated amt no amt paid",
+      "receipt_no": "SGMOW-93",
+      "_uid": "SGMOW-93_07182233939_129_1797423438554"
+    },
+    {
+      "date": "26/9/2026, 10:17:31 am",
+      "target": "SUSHIL UNCLE (LANDLINE)",
+      "id": "07182231199",
+      "amount": "8",
+      "mode": "Credit Card",
+      "notes": "Hdfc 7277/HGAMP08BD20380940405",
+      "receipt_no": "SGMOW-92",
+      "_uid": "SGMOW-92_07182231199_130_1797423438554"
+    },
+    {
+      "date": "26/9/2026, 10:13:05 am",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010276980",
+      "amount": "440",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP13EE70380901536",
+      "receipt_no": "SGMOW-91",
+      "_uid": "SGMOW-91_430010276980_131_1797423438554"
+    },
+    {
+      "date": "26/9/2026, 10:07:01 am",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010420321",
+      "amount": "1090",
+      "mode": "Credit Card",
+      "notes": "HDFC BIZ GROW 7277/HGAMP17B180380873261",
+      "receipt_no": "SGMOW-90",
+      "_uid": "SGMOW-90_430010420321_132_1797423438554"
+    },
+    {
+      "date": "26/9/2026, 10:05:40 am",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010126058",
+      "amount": "370",
+      "mode": "Credit Card",
+      "notes": "HDFC BIZ GROW 7277/HGAMP109110380862069",
+      "receipt_no": "SGMOW-89",
+      "_uid": "SGMOW-89_430010126058_133_1797423438554"
+    },
+    {
+      "date": "26/9/2026, 9:58:12 am",
+      "target": "MYSELF (MSEB)",
+      "id": "430010243640",
+      "amount": "2870",
+      "mode": "Credit Card",
+      "notes": "Hdfc biz groww 7277/HGAMP15CFB0380811131",
+      "receipt_no": "SGMOW-88",
+      "_uid": "SGMOW-88_430010243640_134_1797423438554"
+    },
+    {
+      "date": "24/9/2026, 3:23:50 pm",
+      "target": "AMREE VI (MOBILE RCS)",
+      "id": "9823111323",
+      "amount": "199",
+      "mode": "Google Pay (UPI)",
+      "notes": "AMREE CENTRAL BANK",
+      "receipt_no": "SGMOW-87",
+      "_uid": "SGMOW-87_9823111323_135_1797423438554"
+    },
+    {
+      "date": "23/9/2026, 3:01:19 pm",
+      "target": "AMREE JIO (MOBILE RCS)",
+      "id": "8668839510",
+      "amount": "299",
+      "mode": "PhonePe (UPI)",
+      "notes": "AMREE CENTRAL BANK",
+      "receipt_no": "SGMOW-86",
+      "_uid": "SGMOW-86_8668839510_136_1797423438554"
+    },
+    {
+      "date": "21/9/2026, 3:07:26 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010258914",
+      "amount": "5220",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508",
+      "receipt_no": "SGMOW-85",
+      "_uid": "SGMOW-85_430010258914_137_1797423438554"
+    },
+    {
+      "date": "21/9/2026, 3:05:48 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010010122",
+      "amount": "400",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508",
+      "receipt_no": "SGMOW-84",
+      "_uid": "SGMOW-84_430010010122_138_1797423438554"
+    },
+    {
+      "date": "21/9/2026, 3:03:09 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430017373409",
+      "amount": "550",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508",
+      "receipt_no": "SGMOW-83",
+      "_uid": "SGMOW-83_430017373409_139_1797423438554"
+    },
+    {
+      "date": "21/9/2026, 2:02:54 am",
+      "target": "MYSELF (LIC)",
+      "id": "978447141",
+      "amount": "4900",
+      "mode": "Credit Card",
+      "notes": "Idfc app",
+      "receipt_no": "SGMOW-82",
+      "_uid": "SGMOW-82_978447141_140_1797423438554"
+    },
+    {
+      "date": "19/9/2026, 7:38:45 pm",
+      "target": "VIJAY MUNDRA (WATER BILL)",
+      "id": "102612075",
+      "amount": "430",
+      "mode": "Paytm (UPI)",
+      "notes": "UJJIVAN",
+      "receipt_no": "SGMOW-81",
+      "_uid": "SGMOW-81_102612075_141_1797423438554"
+    },
+    {
+      "date": "17/9/2026, 5:40:40 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010161597",
+      "amount": "5530",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP156010328180387",
+      "receipt_no": "SGMOW-80",
+      "_uid": "SGMOW-80_430010161597_142_1797423438554"
+    },
+    {
+      "date": "17/9/2026, 5:27:21 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010202111",
+      "amount": "3750",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP077B60328101591",
+      "receipt_no": "SGMOW-79",
+      "_uid": "SGMOW-79_430010202111_143_1797423438554"
+    },
+    {
+      "date": "16/9/2026, 11:52:30 pm",
+      "target": "MYSELF (MSEB)",
+      "id": "430010145699",
+      "amount": "2740",
+      "mode": "Credit Card",
+      "notes": "Axis CC",
+      "receipt_no": "SGMOW-78",
+      "_uid": "SGMOW-78_430010145699_144_1797423438554"
+    },
+    {
+      "date": "16/9/2026, 4:00:43 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430017341264",
+      "amount": "720",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP071E00321050302",
+      "receipt_no": "SGMOW-77",
+      "_uid": "SGMOW-77_430017341264_145_1797423438554"
+    },
+    {
+      "date": "16/9/2026, 2:53:31 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010145648",
+      "amount": "2020",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP166CF0320690251",
+      "receipt_no": "SGMOW-76",
+      "_uid": "SGMOW-76_430010145648_146_1797423438554"
+    },
+    {
+      "date": "16/9/2026, 2:50:16 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430014490838",
+      "amount": "880",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP0B04E0320670412",
+      "receipt_no": "SGMOW-75",
+      "_uid": "SGMOW-75_430014490838_147_1797423438554"
+    },
+    {
+      "date": "15/12/2026, 8:57:41 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010145648",
+      "amount": "1660",
+      "mode": "Credit Card",
+      "notes": "AXIS/CC/HGANP0C96A0178924636",
+      "receipt_no": "SGMOW-75",
+      "_uid": "SGMOW-75_430010145648_0_1797423613081"
+    },
+    {
+      "date": "16/12/2026, 5:31:36 pm",
+      "target": "ROUNAK SINGHANIYA BHIYA (MSEB)",
+      "id": "430010076174",
+      "amount": "330",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGANP0AABF0184051909",
+      "receipt_no": "SGMOW-74",
+      "_uid": "SGMOW-74_430010076174_0_1797423437019"
+    },
+    {
       "date": "15/12/2026, 8:57:41 pm",
       "target": "SANJU UNCLE (MSEB)",
       "id": "430010145648",
@@ -2967,6 +2257,26 @@
       "notes": "AXIS/CC/HGANP0C96A0178924636",
       "receipt_no": "SGMOW-74",
       "_uid": "SGMOW-74_430010145648_0_1797423538301"
+    },
+    {
+      "date": "15/12/2026, 8:55:53 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430014490838",
+      "amount": "720",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGANP100250178915489",
+      "receipt_no": "SGMOW-74",
+      "_uid": "SGMOW-74_430014490838_1_1797423613081"
+    },
+    {
+      "date": "16/12/2026, 5:15:04 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430017341264",
+      "amount": "710",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGANP0F67D0183953520",
+      "receipt_no": "SGMOW-73",
+      "_uid": "SGMOW-73_430017341264_1_1797423437019"
     },
     {
       "date": "15/12/2026, 8:55:53 pm",
@@ -2985,8 +2295,48 @@
       "amount": "680",
       "mode": "Credit Card",
       "notes": "SBM ONE CARD/2065685577910453850",
+      "receipt_no": "SGMOW-73",
+      "_uid": "SGMOW-73_430010202889_2_1797423613081"
+    },
+    {
+      "date": "15/12/2026, 8:57:41 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010145648",
+      "amount": "1660",
+      "mode": "Credit Card",
+      "notes": "AXIS/CC/HGANP0C96A0178924636",
+      "receipt_no": "SGMOW-72",
+      "_uid": "SGMOW-72_430010145648_2_1797423437019"
+    },
+    {
+      "date": "8/12/2026, 8:08:17 pm",
+      "target": "VIJAY MUNDRA (MSEB)",
+      "id": "430010202889",
+      "amount": "680",
+      "mode": "Credit Card",
+      "notes": "SBM ONE CARD/2065685577910453850",
       "receipt_no": "SGMOW-72",
       "_uid": "SGMOW-72_430010202889_2_1797423538301"
+    },
+    {
+      "date": "7/12/2026, 6:26:58 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010002715",
+      "amount": "9510",
+      "mode": "Credit Card",
+      "notes": "HGANP0CA150124741302",
+      "receipt_no": "SGMOW-72",
+      "_uid": "SGMOW-72_430010002715_3_1797423613081"
+    },
+    {
+      "date": "15/12/2026, 8:55:53 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430014490838",
+      "amount": "720",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGANP100250178915489",
+      "receipt_no": "SGMOW-71",
+      "_uid": "SGMOW-71_430014490838_3_1797423437019"
     },
     {
       "date": "7/12/2026, 6:26:58 pm",
@@ -3005,8 +2355,48 @@
       "amount": "3620",
       "mode": "Credit Card",
       "notes": "AZ016341182255YQ5zbM",
+      "receipt_no": "SGMOW-71",
+      "_uid": "SGMOW-71_430010149121_4_1797423613081"
+    },
+    {
+      "date": "8/12/2026, 8:08:17 pm",
+      "target": "VIJAY MUNDRA (MSEB)",
+      "id": "430010202889",
+      "amount": "680",
+      "mode": "Credit Card",
+      "notes": "SBM ONE CARD/2065685577910453850",
+      "receipt_no": "SGMOW-70",
+      "_uid": "SGMOW-70_430010202889_4_1797423437019"
+    },
+    {
+      "date": "7/12/2026, 6:23:21 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010149121",
+      "amount": "3620",
+      "mode": "Credit Card",
+      "notes": "AZ016341182255YQ5zbM",
       "receipt_no": "SGMOW-70",
       "_uid": "SGMOW-70_430010149121_4_1797423538301"
+    },
+    {
+      "date": "7/12/2026, 6:13:33 pm",
+      "target": "PAYAL JEWELLERS (MSEB)",
+      "id": "430011429372",
+      "amount": "2540",
+      "mode": "Credit Card",
+      "notes": "HGANP0E2810124640527",
+      "receipt_no": "SGMOW-70",
+      "_uid": "SGMOW-70_430011429372_5_1797423613081"
+    },
+    {
+      "date": "7/12/2026, 6:26:58 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010002715",
+      "amount": "9510",
+      "mode": "Credit Card",
+      "notes": "HGANP0CA150124741302",
+      "receipt_no": "SGMOW-69",
+      "_uid": "SGMOW-69_430010002715_5_1797423437019"
     },
     {
       "date": "7/12/2026, 6:13:33 pm",
@@ -3025,8 +2415,48 @@
       "amount": "1880",
       "mode": "Credit Card",
       "notes": "HDFC 7277/HGANP1811B0051584289",
+      "receipt_no": "SGMOW-69",
+      "_uid": "SGMOW-69_430010420321_6_1797423613081"
+    },
+    {
+      "date": "7/12/2026, 6:23:21 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010149121",
+      "amount": "3620",
+      "mode": "Credit Card",
+      "notes": "AZ016341182255YQ5zbM",
+      "receipt_no": "SGMOW-68",
+      "_uid": "SGMOW-68_430010149121_6_1797423437019"
+    },
+    {
+      "date": "26/11/2026, 4:21:22 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010420321",
+      "amount": "1880",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGANP1811B0051584289",
       "receipt_no": "SGMOW-68",
       "_uid": "SGMOW-68_430010420321_6_1797423538301"
+    },
+    {
+      "date": "26/11/2026, 4:18:57 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010276980",
+      "amount": "330",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGANP005820051579997",
+      "receipt_no": "SGMOW-68",
+      "_uid": "SGMOW-68_430010276980_7_1797423613081"
+    },
+    {
+      "date": "7/12/2026, 6:13:33 pm",
+      "target": "PAYAL JEWELLERS (MSEB)",
+      "id": "430011429372",
+      "amount": "2540",
+      "mode": "Credit Card",
+      "notes": "HGANP0E2810124640527",
+      "receipt_no": "SGMOW-67",
+      "_uid": "SGMOW-67_430011429372_7_1797423437019"
     },
     {
       "date": "26/11/2026, 4:18:57 pm",
@@ -3045,8 +2475,48 @@
       "amount": "430",
       "mode": "Credit Card",
       "notes": "HDFC 7277/HGANP1845D0051573148",
+      "receipt_no": "SGMOW-67",
+      "_uid": "SGMOW-67_430010126058_8_1797423613081"
+    },
+    {
+      "date": "26/11/2026, 4:21:22 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010420321",
+      "amount": "1880",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGANP1811B0051584289",
+      "receipt_no": "SGMOW-66",
+      "_uid": "SGMOW-66_430010420321_8_1797423437019"
+    },
+    {
+      "date": "26/11/2026, 4:17:40 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010126058",
+      "amount": "430",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGANP1845D0051573148",
       "receipt_no": "SGMOW-66",
       "_uid": "SGMOW-66_430010126058_8_1797423538301"
+    },
+    {
+      "date": "23/11/2026, 8:16:32 pm",
+      "target": "LUCKY KHANDELWAL (MSEB)",
+      "id": "430013169793",
+      "amount": "1200",
+      "mode": "Credit Card",
+      "notes": "RBL CC 2060/HGANP0B6880035162351",
+      "receipt_no": "SGMOW-66",
+      "_uid": "SGMOW-66_430013169793_9_1797423613081"
+    },
+    {
+      "date": "26/11/2026, 4:18:57 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010276980",
+      "amount": "330",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGANP005820051579997",
+      "receipt_no": "SGMOW-65",
+      "_uid": "SGMOW-65_430010276980_9_1797423437019"
     },
     {
       "date": "23/11/2026, 8:16:32 pm",
@@ -3065,8 +2535,48 @@
       "amount": "2950",
       "mode": "Credit Card",
       "notes": "RBL CC 2060/HGANP0F8B00023219228",
+      "receipt_no": "SGMOW-65",
+      "_uid": "SGMOW-65_430010421505_10_1797423613081"
+    },
+    {
+      "date": "26/11/2026, 4:17:40 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010126058",
+      "amount": "430",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGANP1845D0051573148",
+      "receipt_no": "SGMOW-64",
+      "_uid": "SGMOW-64_430010126058_10_1797423437019"
+    },
+    {
+      "date": "21/11/2026, 7:44:09 pm",
+      "target": "LUCKY BHIYA (MSEB)",
+      "id": "430010421505",
+      "amount": "2950",
+      "mode": "Credit Card",
+      "notes": "RBL CC 2060/HGANP0F8B00023219228",
       "receipt_no": "SGMOW-64",
       "_uid": "SGMOW-64_430010421505_10_1797423538301"
+    },
+    {
+      "date": "21/11/2026, 3:17:57 pm",
+      "target": "MYSELF (MSEB)",
+      "id": "430010145699",
+      "amount": "2920",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1662/HGANP1437A0021688936",
+      "receipt_no": "SGMOW-64",
+      "_uid": "SGMOW-64_430010145699_11_1797423613081"
+    },
+    {
+      "date": "23/11/2026, 8:16:32 pm",
+      "target": "LUCKY KHANDELWAL (MSEB)",
+      "id": "430013169793",
+      "amount": "1200",
+      "mode": "Credit Card",
+      "notes": "RBL CC 2060/HGANP0B6880035162351",
+      "receipt_no": "SGMOW-63",
+      "_uid": "SGMOW-63_430013169793_11_1797423437019"
     },
     {
       "date": "21/11/2026, 3:17:57 pm",
@@ -3085,8 +2595,48 @@
       "amount": "3690",
       "mode": "Credit Card",
       "notes": "RBL CC 1662/HGANP127550021684132",
+      "receipt_no": "SGMOW-63",
+      "_uid": "SGMOW-63_430010243640_12_1797423613081"
+    },
+    {
+      "date": "21/11/2026, 7:44:09 pm",
+      "target": "LUCKY BHIYA (MSEB)",
+      "id": "430010421505",
+      "amount": "2950",
+      "mode": "Credit Card",
+      "notes": "RBL CC 2060/HGANP0F8B00023219228",
+      "receipt_no": "SGMOW-62",
+      "_uid": "SGMOW-62_430010421505_12_1797423437019"
+    },
+    {
+      "date": "21/11/2026, 3:17:08 pm",
+      "target": "MYSELF (MSEB)",
+      "id": "430010243640",
+      "amount": "3690",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1662/HGANP127550021684132",
       "receipt_no": "SGMOW-62",
       "_uid": "SGMOW-62_430010243640_12_1797423538301"
+    },
+    {
+      "date": "20/11/2026, 4:22:50 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430017373409",
+      "amount": "670",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508/HGANP1615B0016004252",
+      "receipt_no": "SGMOW-62",
+      "_uid": "SGMOW-62_430017373409_13_1797423613081"
+    },
+    {
+      "date": "21/11/2026, 3:17:57 pm",
+      "target": "MYSELF (MSEB)",
+      "id": "430010145699",
+      "amount": "2920",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1662/HGANP1437A0021688936",
+      "receipt_no": "SGMOW-61",
+      "_uid": "SGMOW-61_430010145699_13_1797423437019"
     },
     {
       "date": "20/11/2026, 4:22:50 pm",
@@ -3105,8 +2655,48 @@
       "amount": "370",
       "mode": "Credit Card",
       "notes": "RBL CC 1508/HGANP0A26B0015993107",
+      "receipt_no": "SGMOW-61",
+      "_uid": "SGMOW-61_430010010122_14_1797423613081"
+    },
+    {
+      "date": "21/11/2026, 3:17:08 pm",
+      "target": "MYSELF (MSEB)",
+      "id": "430010243640",
+      "amount": "3690",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1662/HGANP127550021684132",
+      "receipt_no": "SGMOW-60",
+      "_uid": "SGMOW-60_430010243640_14_1797423437019"
+    },
+    {
+      "date": "20/11/2026, 4:20:29 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010010122",
+      "amount": "370",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508/HGANP0A26B0015993107",
       "receipt_no": "SGMOW-60",
       "_uid": "SGMOW-60_430010010122_14_1797423538301"
+    },
+    {
+      "date": "20/11/2026, 4:18:26 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010258914",
+      "amount": "2310",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508/HGANP14D700015981833",
+      "receipt_no": "SGMOW-60",
+      "_uid": "SGMOW-60_430010258914_15_1797423613081"
+    },
+    {
+      "date": "20/11/2026, 4:22:50 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430017373409",
+      "amount": "670",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508/HGANP1615B0016004252",
+      "receipt_no": "SGMOW-59",
+      "_uid": "SGMOW-59_430017373409_15_1797423437019"
     },
     {
       "date": "20/11/2026, 4:18:26 pm",
@@ -3125,8 +2715,48 @@
       "amount": "980",
       "mode": "Credit Card",
       "notes": "Rbl cc 1508/HGANP0C4020010525436",
+      "receipt_no": "SGMOW-59",
+      "_uid": "SGMOW-59_430014490838_16_1797423613081"
+    },
+    {
+      "date": "20/11/2026, 4:20:29 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010010122",
+      "amount": "370",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508/HGANP0A26B0015993107",
+      "receipt_no": "SGMOW-58",
+      "_uid": "SGMOW-58_430010010122_16_1797423437019"
+    },
+    {
+      "date": "19/11/2026, 5:56:11 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430014490838",
+      "amount": "980",
+      "mode": "Credit Card",
+      "notes": "Rbl cc 1508/HGANP0C4020010525436",
       "receipt_no": "SGMOW-58",
       "_uid": "SGMOW-58_430014490838_16_1797423538301"
+    },
+    {
+      "date": "19/11/2026, 5:53:53 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010145648",
+      "amount": "2090",
+      "mode": "Credit Card",
+      "notes": "Rbl cc 1508/HGANP15BAB0010513879",
+      "receipt_no": "SGMOW-58",
+      "_uid": "SGMOW-58_430010145648_17_1797423613081"
+    },
+    {
+      "date": "20/11/2026, 4:18:26 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010258914",
+      "amount": "2310",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508/HGANP14D700015981833",
+      "receipt_no": "SGMOW-57",
+      "_uid": "SGMOW-57_430010258914_17_1797423437019"
     },
     {
       "date": "19/11/2026, 5:53:53 pm",
@@ -3145,8 +2775,48 @@
       "amount": "5910",
       "mode": "Credit Card",
       "notes": "AMZN/CC/AZ016321180900BzjV0F",
+      "receipt_no": "SGMOW-57",
+      "_uid": "SGMOW-57_430010161597_18_1797423613081"
+    },
+    {
+      "date": "19/11/2026, 5:56:11 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430014490838",
+      "amount": "980",
+      "mode": "Credit Card",
+      "notes": "Rbl cc 1508/HGANP0C4020010525436",
+      "receipt_no": "SGMOW-56",
+      "_uid": "SGMOW-56_430014490838_18_1797423437019"
+    },
+    {
+      "date": "17/11/2026, 6:09:32 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010161597",
+      "amount": "5910",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ016321180900BzjV0F",
       "receipt_no": "SGMOW-56",
       "_uid": "SGMOW-56_430010161597_18_1797423538301"
+    },
+    {
+      "date": "17/11/2026, 6:05:55 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010202111",
+      "amount": "4130",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/8427192124017",
+      "receipt_no": "SGMOW-56",
+      "_uid": "SGMOW-56_430010202111_19_1797423613081"
+    },
+    {
+      "date": "19/11/2026, 5:53:53 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010145648",
+      "amount": "2090",
+      "mode": "Credit Card",
+      "notes": "Rbl cc 1508/HGANP15BAB0010513879",
+      "receipt_no": "SGMOW-55",
+      "_uid": "SGMOW-55_430010145648_19_1797423437019"
     },
     {
       "date": "17/11/2026, 6:05:55 pm",
@@ -3165,8 +2835,48 @@
       "amount": "7030",
       "mode": "Credit Card",
       "notes": "AMZN/CC/AZ016320180653apQ7v",
+      "receipt_no": "SGMOW-55",
+      "_uid": "SGMOW-55_430010087893_20_1797423613081"
+    },
+    {
+      "date": "17/11/2026, 6:09:32 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010161597",
+      "amount": "5910",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ016321180900BzjV0F",
+      "receipt_no": "SGMOW-54",
+      "_uid": "SGMOW-54_430010161597_20_1797423437019"
+    },
+    {
+      "date": "16/11/2026, 6:07:12 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010087893",
+      "amount": "7030",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ016320180653apQ7v",
       "receipt_no": "SGMOW-54",
       "_uid": "SGMOW-54_430010087893_20_1797423538301"
+    },
+    {
+      "date": "16/11/2026, 5:53:42 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010041605",
+      "amount": "1520",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/9060180035056",
+      "receipt_no": "SGMOW-54",
+      "_uid": "SGMOW-54_430010041605_21_1797423613081"
+    },
+    {
+      "date": "17/11/2026, 6:05:55 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010202111",
+      "amount": "4130",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/8427192124017",
+      "receipt_no": "SGMOW-53",
+      "_uid": "SGMOW-53_430010202111_21_1797423437019"
     },
     {
       "date": "16/11/2026, 5:53:42 pm",
@@ -3185,8 +2895,48 @@
       "amount": "430",
       "mode": "Credit Card",
       "notes": "AMZN/CC/AZ016320174504ceXyyu",
+      "receipt_no": "SGMOW-53",
+      "_uid": "SGMOW-53_430010137718_22_1797423613081"
+    },
+    {
+      "date": "16/11/2026, 6:07:12 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010087893",
+      "amount": "7030",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ016320180653apQ7v",
+      "receipt_no": "SGMOW-52",
+      "_uid": "SGMOW-52_430010087893_22_1797423437019"
+    },
+    {
+      "date": "16/11/2026, 5:45:18 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010137718",
+      "amount": "430",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ016320174504ceXyyu",
       "receipt_no": "SGMOW-52",
       "_uid": "SGMOW-52_430010137718_22_1797423538301"
+    },
+    {
+      "date": "16/11/2026, 5:42:41 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430011467517",
+      "amount": "550",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ0163201742118dfkfT",
+      "receipt_no": "SGMOW-52",
+      "_uid": "SGMOW-52_430011467517_23_1797423613081"
+    },
+    {
+      "date": "16/11/2026, 5:53:42 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010041605",
+      "amount": "1520",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/9060180035056",
+      "receipt_no": "SGMOW-51",
+      "_uid": "SGMOW-51_430010041605_23_1797423437019"
     },
     {
       "date": "16/11/2026, 5:42:41 pm",
@@ -3205,8 +2955,48 @@
       "amount": "700",
       "mode": "Credit Card",
       "notes": "BOB UNI/CC/MAHA/9206981018427",
+      "receipt_no": "SGMOW-51",
+      "_uid": "SGMOW-51_430011467525_24_1797423613081"
+    },
+    {
+      "date": "16/11/2026, 5:45:18 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010137718",
+      "amount": "430",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ016320174504ceXyyu",
+      "receipt_no": "SGMOW-50",
+      "_uid": "SGMOW-50_430010137718_24_1797423437019"
+    },
+    {
+      "date": "16/11/2026, 5:38:32 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430011467525",
+      "amount": "700",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/9206981018427",
       "receipt_no": "SGMOW-50",
       "_uid": "SGMOW-50_430011467525_24_1797423538301"
+    },
+    {
+      "date": "16/11/2026, 5:32:59 pm",
+      "target": "SUMIT MISHRA (WATER BILL)",
+      "id": "102605632",
+      "amount": "500",
+      "mode": "Paytm (UPI)",
+      "notes": "PYTM/AU/319316997767",
+      "receipt_no": "SGMOW-50",
+      "_uid": "SGMOW-50_102605632_25_1797423613081"
+    },
+    {
+      "date": "16/11/2026, 5:42:41 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430011467517",
+      "amount": "550",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ0163201742118dfkfT",
+      "receipt_no": "SGMOW-49",
+      "_uid": "SGMOW-49_430011467517_25_1797423437019"
     },
     {
       "date": "16/11/2026, 5:32:59 pm",
@@ -3225,8 +3015,48 @@
       "amount": "3410",
       "mode": "Credit Card",
       "notes": "HDFC 7277/HGAMP0F5380673725730",
+      "receipt_no": "SGMOW-49",
+      "_uid": "SGMOW-49_430010149121_26_1797423613081"
+    },
+    {
+      "date": "16/11/2026, 5:38:32 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430011467525",
+      "amount": "700",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/9206981018427",
+      "receipt_no": "SGMOW-48",
+      "_uid": "SGMOW-48_430011467525_26_1797423437019"
+    },
+    {
+      "date": "11/11/2026, 12:17:00 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010149121",
+      "amount": "3410",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP0F5380673725730",
       "receipt_no": "SGMOW-48",
       "_uid": "SGMOW-48_430010149121_26_1797423538301"
+    },
+    {
+      "date": "11/11/2026, 12:14:10 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010002715",
+      "amount": "9170",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP13E520673713746",
+      "receipt_no": "SGMOW-48",
+      "_uid": "SGMOW-48_430010002715_27_1797423613081"
+    },
+    {
+      "date": "16/11/2026, 5:32:59 pm",
+      "target": "SUMIT MISHRA (WATER BILL)",
+      "id": "102605632",
+      "amount": "500",
+      "mode": "Paytm (UPI)",
+      "notes": "PYTM/AU/319316997767",
+      "receipt_no": "SGMOW-47",
+      "_uid": "SGMOW-47_102605632_27_1797423437019"
     },
     {
       "date": "11/11/2026, 12:14:10 pm",
@@ -3245,8 +3075,48 @@
       "amount": "4900",
       "mode": "Credit Card",
       "notes": "Hdfc 7277/HGAMP030140653981814",
+      "receipt_no": "SGMOW-47",
+      "_uid": "SGMOW-47_430010243640_28_1797423613081"
+    },
+    {
+      "date": "11/11/2026, 12:17:00 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010149121",
+      "amount": "3410",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP0F5380673725730",
+      "receipt_no": "SGMOW-46",
+      "_uid": "SGMOW-46_430010149121_28_1797423437019"
+    },
+    {
+      "date": "8/11/2026, 1:09:34 pm",
+      "target": "MYSELF (MSEB)",
+      "id": "430010243640",
+      "amount": "4900",
+      "mode": "Credit Card",
+      "notes": "Hdfc 7277/HGAMP030140653981814",
       "receipt_no": "SGMOW-46",
       "_uid": "SGMOW-46_430010243640_28_1797423538301"
+    },
+    {
+      "date": "26/10/2026, 5:37:00 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010276980",
+      "amount": "380",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP17BFF0570239275",
+      "receipt_no": "SGMOW-46",
+      "_uid": "SGMOW-46_430010276980_29_1797423613081"
+    },
+    {
+      "date": "11/11/2026, 12:14:10 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010002715",
+      "amount": "9170",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP13E520673713746",
+      "receipt_no": "SGMOW-45",
+      "_uid": "SGMOW-45_430010002715_29_1797423437019"
     },
     {
       "date": "26/10/2026, 5:37:00 pm",
@@ -3265,8 +3135,48 @@
       "amount": "340",
       "mode": "Credit Card",
       "notes": "HDFC 7277/HGAMP1278E0570231284",
+      "receipt_no": "SGMOW-45",
+      "_uid": "SGMOW-45_430010126058_30_1797423613081"
+    },
+    {
+      "date": "8/11/2026, 1:09:34 pm",
+      "target": "MYSELF (MSEB)",
+      "id": "430010243640",
+      "amount": "4900",
+      "mode": "Credit Card",
+      "notes": "Hdfc 7277/HGAMP030140653981814",
+      "receipt_no": "SGMOW-44",
+      "_uid": "SGMOW-44_430010243640_30_1797423437019"
+    },
+    {
+      "date": "26/10/2026, 5:35:45 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010126058",
+      "amount": "340",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP1278E0570231284",
       "receipt_no": "SGMOW-44",
       "_uid": "SGMOW-44_430010126058_30_1797423538301"
+    },
+    {
+      "date": "26/10/2026, 5:31:45 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010420321",
+      "amount": "970",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP150330570209509",
+      "receipt_no": "SGMOW-44",
+      "_uid": "SGMOW-44_430010420321_31_1797423613081"
+    },
+    {
+      "date": "26/10/2026, 5:37:00 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010276980",
+      "amount": "380",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP17BFF0570239275",
+      "receipt_no": "SGMOW-43",
+      "_uid": "SGMOW-43_430010276980_31_1797423437019"
     },
     {
       "date": "26/10/2026, 5:31:45 pm",
@@ -3285,8 +3195,48 @@
       "amount": "870",
       "mode": "Credit Card",
       "notes": "HDFC 7277/HGAMP13D320570158227",
+      "receipt_no": "SGMOW-43",
+      "_uid": "SGMOW-43_430010200479_32_1797423613081"
+    },
+    {
+      "date": "26/10/2026, 5:35:45 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010126058",
+      "amount": "340",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP1278E0570231284",
+      "receipt_no": "SGMOW-42",
+      "_uid": "SGMOW-42_430010126058_32_1797423437019"
+    },
+    {
+      "date": "26/10/2026, 5:22:04 pm",
+      "target": "PANPALIYA (MSEB)",
+      "id": "430010200479",
+      "amount": "870",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP13D320570158227",
       "receipt_no": "SGMOW-42",
       "_uid": "SGMOW-42_430010200479_32_1797423538301"
+    },
+    {
+      "date": "25/10/2026, 8:00:43 pm",
+      "target": "PAYAL JEWELLERS (MSEB)",
+      "id": "430011429372",
+      "amount": "6640",
+      "mode": "Credit Card",
+      "notes": "Hdfc 7277/HGAMP0888F0565200732",
+      "receipt_no": "SGMOW-42",
+      "_uid": "SGMOW-42_430011429372_33_1797423613081"
+    },
+    {
+      "date": "26/10/2026, 5:31:45 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010420321",
+      "amount": "970",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP150330570209509",
+      "receipt_no": "SGMOW-41",
+      "_uid": "SGMOW-41_430010420321_33_1797423437019"
     },
     {
       "date": "25/10/2026, 8:00:43 pm",
@@ -3305,8 +3255,48 @@
       "amount": "900",
       "mode": "Paytm (UPI)",
       "notes": "PYTM/UPI/UICA/218545440034",
+      "receipt_no": "SGMOW-41",
+      "_uid": "SGMOW-41_102612581_34_1797423613081"
+    },
+    {
+      "date": "26/10/2026, 5:22:04 pm",
+      "target": "PANPALIYA (MSEB)",
+      "id": "430010200479",
+      "amount": "870",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP13D320570158227",
+      "receipt_no": "SGMOW-40",
+      "_uid": "SGMOW-40_430010200479_34_1797423437019"
+    },
+    {
+      "date": "20/10/2026, 5:23:06 pm",
+      "target": "MYSELF (WATER BILL)",
+      "id": "102612581",
+      "amount": "900",
+      "mode": "Paytm (UPI)",
+      "notes": "PYTM/UPI/UICA/218545440034",
       "receipt_no": "SGMOW-40",
       "_uid": "SGMOW-40_102612581_34_1797423538301"
+    },
+    {
+      "date": "19/10/2026, 3:43:53 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010161597",
+      "amount": "5260",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508/RB066292BAMAAAACLRN8",
+      "receipt_no": "SGMOW-40",
+      "_uid": "SGMOW-40_430010161597_35_1797423613081"
+    },
+    {
+      "date": "25/10/2026, 8:00:43 pm",
+      "target": "PAYAL JEWELLERS (MSEB)",
+      "id": "430011429372",
+      "amount": "6640",
+      "mode": "Credit Card",
+      "notes": "Hdfc 7277/HGAMP0888F0565200732",
+      "receipt_no": "SGMOW-39",
+      "_uid": "SGMOW-39_430011429372_35_1797423437019"
     },
     {
       "date": "19/10/2026, 3:43:53 pm",
@@ -3325,8 +3315,48 @@
       "amount": "3490",
       "mode": "Credit Card",
       "notes": "RBL CC 1508/RB066292BAMAAAACLRNU",
+      "receipt_no": "SGMOW-39",
+      "_uid": "SGMOW-39_430010202111_36_1797423613081"
+    },
+    {
+      "date": "20/10/2026, 5:23:06 pm",
+      "target": "MYSELF (WATER BILL)",
+      "id": "102612581",
+      "amount": "900",
+      "mode": "Paytm (UPI)",
+      "notes": "PYTM/UPI/UICA/218545440034",
+      "receipt_no": "SGMOW-38",
+      "_uid": "SGMOW-38_102612581_36_1797423437019"
+    },
+    {
+      "date": "19/10/2026, 3:42:03 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010202111",
+      "amount": "3490",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508/RB066292BAMAAAACLRNU",
       "receipt_no": "SGMOW-38",
       "_uid": "SGMOW-38_430010202111_36_1797423538301"
+    },
+    {
+      "date": "17/10/2026, 8:35:05 pm",
+      "target": "VIJAY MUNDRA (MSEB)",
+      "id": "430010202889",
+      "amount": "1280",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/Tea98681b573844668942537c29407edb",
+      "receipt_no": "SGMOW-38",
+      "_uid": "SGMOW-38_430010202889_37_1797423613081"
+    },
+    {
+      "date": "19/10/2026, 3:43:53 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010161597",
+      "amount": "5260",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508/RB066292BAMAAAACLRN8",
+      "receipt_no": "SGMOW-37",
+      "_uid": "SGMOW-37_430010161597_37_1797423437019"
     },
     {
       "date": "17/10/2026, 8:35:05 pm",
@@ -3345,8 +3375,48 @@
       "amount": "870",
       "mode": "Credit Card",
       "notes": "BOB UNI/CC/MAHA/6455234459327",
+      "receipt_no": "SGMOW-37",
+      "_uid": "SGMOW-37_430017341264_38_1797423613081"
+    },
+    {
+      "date": "19/10/2026, 3:42:03 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010202111",
+      "amount": "3490",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508/RB066292BAMAAAACLRNU",
+      "receipt_no": "SGMOW-36",
+      "_uid": "SGMOW-36_430010202111_38_1797423437019"
+    },
+    {
+      "date": "17/10/2026, 7:20:50 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430017341264",
+      "amount": "870",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/6455234459327",
       "receipt_no": "SGMOW-36",
       "_uid": "SGMOW-36_430017341264_38_1797423538301"
+    },
+    {
+      "date": "17/10/2026, 9:45:27 am",
+      "target": "MYSELF (MSEB)",
+      "id": "430010145699",
+      "amount": "2490",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/4569635773139",
+      "receipt_no": "SGMOW-36",
+      "_uid": "SGMOW-36_430010145699_39_1797423613081"
+    },
+    {
+      "date": "17/10/2026, 8:35:05 pm",
+      "target": "VIJAY MUNDRA (MSEB)",
+      "id": "430010202889",
+      "amount": "1280",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/Tea98681b573844668942537c29407edb",
+      "receipt_no": "SGMOW-35",
+      "_uid": "SGMOW-35_430010202889_39_1797423437019"
     },
     {
       "date": "17/10/2026, 9:45:27 am",
@@ -3365,8 +3435,48 @@
       "amount": "6940",
       "mode": "Credit Card",
       "notes": "AXIS CC/1792150552Cm/161026",
+      "receipt_no": "SGMOW-35",
+      "_uid": "SGMOW-35_430010087893_40_1797423613081"
+    },
+    {
+      "date": "17/10/2026, 7:20:50 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430017341264",
+      "amount": "870",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/6455234459327",
+      "receipt_no": "SGMOW-34",
+      "_uid": "SGMOW-34_430017341264_40_1797423437019"
+    },
+    {
+      "date": "16/10/2026, 5:22:14 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010087893",
+      "amount": "6940",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/1792150552Cm/161026",
       "receipt_no": "SGMOW-34",
       "_uid": "SGMOW-34_430010087893_40_1797423538301"
+    },
+    {
+      "date": "16/10/2026, 5:19:50 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010137718",
+      "amount": "240",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ016289171906DKCfZc",
+      "receipt_no": "SGMOW-34",
+      "_uid": "SGMOW-34_430010137718_41_1797423613081"
+    },
+    {
+      "date": "17/10/2026, 9:45:27 am",
+      "target": "MYSELF (MSEB)",
+      "id": "430010145699",
+      "amount": "2490",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/4569635773139",
+      "receipt_no": "SGMOW-33",
+      "_uid": "SGMOW-33_430010145699_41_1797423437019"
     },
     {
       "date": "16/10/2026, 5:19:50 pm",
@@ -3385,8 +3495,48 @@
       "amount": "1060",
       "mode": "Credit Card",
       "notes": "BOB UNI/CC/MAHA/0664988137323",
+      "receipt_no": "SGMOW-33",
+      "_uid": "SGMOW-33_430011467525_42_1797423613081"
+    },
+    {
+      "date": "16/10/2026, 5:22:14 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010087893",
+      "amount": "6940",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/1792150552Cm/161026",
+      "receipt_no": "SGMOW-32",
+      "_uid": "SGMOW-32_430010087893_42_1797423437019"
+    },
+    {
+      "date": "16/10/2026, 5:15:39 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430011467525",
+      "amount": "1060",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/0664988137323",
       "receipt_no": "SGMOW-32",
       "_uid": "SGMOW-32_430011467525_42_1797423538301"
+    },
+    {
+      "date": "16/10/2026, 5:09:39 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010041605",
+      "amount": "1320",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP03B330512151829",
+      "receipt_no": "SGMOW-32",
+      "_uid": "SGMOW-32_430010041605_43_1797423613081"
+    },
+    {
+      "date": "16/10/2026, 5:19:50 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010137718",
+      "amount": "240",
+      "mode": "Credit Card",
+      "notes": "AMZN/CC/AZ016289171906DKCfZc",
+      "receipt_no": "SGMOW-31",
+      "_uid": "SGMOW-31_430010137718_43_1797423437019"
     },
     {
       "date": "16/10/2026, 5:09:39 pm",
@@ -3405,8 +3555,48 @@
       "amount": "550",
       "mode": "Credit Card",
       "notes": "AXIS CC/MAHA/1792150638vZ/161026",
+      "receipt_no": "SGMOW-31",
+      "_uid": "SGMOW-31_430011467517_44_1797423613081"
+    },
+    {
+      "date": "16/10/2026, 5:15:39 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430011467525",
+      "amount": "1060",
+      "mode": "Credit Card",
+      "notes": "BOB UNI/CC/MAHA/0664988137323",
+      "receipt_no": "SGMOW-30",
+      "_uid": "SGMOW-30_430011467525_44_1797423437019"
+    },
+    {
+      "date": "16/10/2026, 5:08:34 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430011467517",
+      "amount": "550",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/MAHA/1792150638vZ/161026",
       "receipt_no": "SGMOW-30",
       "_uid": "SGMOW-30_430011467517_44_1797423538301"
+    },
+    {
+      "date": "16/10/2026, 1:44:16 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010258914",
+      "amount": "2780",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP0E4D20511082869",
+      "receipt_no": "SGMOW-30",
+      "_uid": "SGMOW-30_430010258914_45_1797423613081"
+    },
+    {
+      "date": "16/10/2026, 5:09:39 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430010041605",
+      "amount": "1320",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP03B330512151829",
+      "receipt_no": "SGMOW-29",
+      "_uid": "SGMOW-29_430010041605_45_1797423437019"
     },
     {
       "date": "16/10/2026, 1:44:16 pm",
@@ -3425,8 +3615,48 @@
       "amount": "1560",
       "mode": "Credit Card",
       "notes": "AXIS CC/HGAMP14B6E0511053127",
+      "receipt_no": "SGMOW-29",
+      "_uid": "SGMOW-29_430017373409_46_1797423613081"
+    },
+    {
+      "date": "16/10/2026, 5:08:34 pm",
+      "target": "SUMIT MISHRA (MSEB)",
+      "id": "430011467517",
+      "amount": "550",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/MAHA/1792150638vZ/161026",
+      "receipt_no": "SGMOW-28",
+      "_uid": "SGMOW-28_430011467517_46_1797423437019"
+    },
+    {
+      "date": "16/10/2026, 1:38:55 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430017373409",
+      "amount": "1560",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP14B6E0511053127",
       "receipt_no": "SGMOW-28",
       "_uid": "SGMOW-28_430017373409_46_1797423538301"
+    },
+    {
+      "date": "16/10/2026, 1:28:10 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010010122",
+      "amount": "430",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP0F0F40510992689",
+      "receipt_no": "SGMOW-28",
+      "_uid": "SGMOW-28_430010010122_47_1797423613081"
+    },
+    {
+      "date": "16/10/2026, 1:44:16 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010258914",
+      "amount": "2780",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP0E4D20511082869",
+      "receipt_no": "SGMOW-27",
+      "_uid": "SGMOW-27_430010258914_47_1797423437019"
     },
     {
       "date": "16/10/2026, 1:28:10 pm",
@@ -3445,8 +3675,48 @@
       "amount": "910",
       "mode": "Credit Card",
       "notes": "AXIS CC/HGAMP011C50492395693",
+      "receipt_no": "SGMOW-27",
+      "_uid": "SGMOW-27_430014490838_48_1797423613081"
+    },
+    {
+      "date": "16/10/2026, 1:38:55 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430017373409",
+      "amount": "1560",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP14B6E0511053127",
+      "receipt_no": "SGMOW-26",
+      "_uid": "SGMOW-26_430017373409_48_1797423437019"
+    },
+    {
+      "date": "13/10/2026, 2:42:42 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430014490838",
+      "amount": "910",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP011C50492395693",
       "receipt_no": "SGMOW-26",
       "_uid": "SGMOW-26_430014490838_48_1797423538301"
+    },
+    {
+      "date": "13/10/2026, 2:25:54 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010145648",
+      "amount": "1920",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP071040492303180",
+      "receipt_no": "SGMOW-26",
+      "_uid": "SGMOW-26_430010145648_49_1797423613081"
+    },
+    {
+      "date": "16/10/2026, 1:28:10 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010010122",
+      "amount": "430",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP0F0F40510992689",
+      "receipt_no": "SGMOW-25",
+      "_uid": "SGMOW-25_430010010122_49_1797423437019"
     },
     {
       "date": "13/10/2026, 2:25:54 pm",
@@ -3465,8 +3735,48 @@
       "amount": "5440",
       "mode": "Credit Card",
       "notes": "Hdfc biz 7277/HD016282BAMAAAEN740E",
+      "receipt_no": "SGMOW-25",
+      "_uid": "SGMOW-25_430010149121_50_1797423613081"
+    },
+    {
+      "date": "13/10/2026, 2:42:42 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430014490838",
+      "amount": "910",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP011C50492395693",
+      "receipt_no": "SGMOW-24",
+      "_uid": "SGMOW-24_430014490838_50_1797423437019"
+    },
+    {
+      "date": "9/10/2026, 8:40:54 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010149121",
+      "amount": "5440",
+      "mode": "Credit Card",
+      "notes": "Hdfc biz 7277/HD016282BAMAAAEN740E",
       "receipt_no": "SGMOW-24",
       "_uid": "SGMOW-24_430010149121_50_1797423538301"
+    },
+    {
+      "date": "9/10/2026, 8:39:21 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010002715",
+      "amount": "5440",
+      "mode": "Credit Card",
+      "notes": "Hdfc biz 7277/HGAMP071A60469183981",
+      "receipt_no": "SGMOW-24",
+      "_uid": "SGMOW-24_430010002715_51_1797423613081"
+    },
+    {
+      "date": "13/10/2026, 2:25:54 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010145648",
+      "amount": "1920",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP071040492303180",
+      "receipt_no": "SGMOW-23",
+      "_uid": "SGMOW-23_430010145648_51_1797423437019"
     },
     {
       "date": "9/10/2026, 8:39:21 pm",
@@ -3485,8 +3795,48 @@
       "amount": "920",
       "mode": "Credit Card",
       "notes": "HDFC 7277/HGAMP08BEC0400576090",
+      "receipt_no": "SGMOW-23",
+      "_uid": "SGMOW-23_430010200479_52_1797423613081"
+    },
+    {
+      "date": "9/10/2026, 8:40:54 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010149121",
+      "amount": "5440",
+      "mode": "Credit Card",
+      "notes": "Hdfc biz 7277/HD016282BAMAAAEN740E",
+      "receipt_no": "SGMOW-22",
+      "_uid": "SGMOW-22_430010149121_52_1797423437019"
+    },
+    {
+      "date": "29/9/2026, 2:28:17 pm",
+      "target": "PANPALIYA (MSEB)",
+      "id": "430010200479",
+      "amount": "920",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP08BEC0400576090",
       "receipt_no": "SGMOW-22",
       "_uid": "SGMOW-22_430010200479_52_1797423538301"
+    },
+    {
+      "date": "26/9/2026, 10:18:38 am",
+      "target": "SUSHIL UNCLE (LANDLINE)",
+      "id": "07182233939",
+      "amount": "010",
+      "mode": "Credit Card",
+      "notes": "No bill generated amt no amt paid",
+      "receipt_no": "SGMOW-22",
+      "_uid": "SGMOW-22_07182233939_53_1797423613081"
+    },
+    {
+      "date": "9/10/2026, 8:39:21 pm",
+      "target": "PAPPU CHHITARKA (MSEB)",
+      "id": "430010002715",
+      "amount": "5440",
+      "mode": "Credit Card",
+      "notes": "Hdfc biz 7277/HGAMP071A60469183981",
+      "receipt_no": "SGMOW-21",
+      "_uid": "SGMOW-21_430010002715_53_1797423437019"
     },
     {
       "date": "26/9/2026, 10:18:38 am",
@@ -3505,8 +3855,48 @@
       "amount": "8",
       "mode": "Credit Card",
       "notes": "Hdfc 7277/HGAMP08BD20380940405",
+      "receipt_no": "SGMOW-21",
+      "_uid": "SGMOW-21_07182231199_54_1797423613081"
+    },
+    {
+      "date": "29/9/2026, 2:28:17 pm",
+      "target": "PANPALIYA (MSEB)",
+      "id": "430010200479",
+      "amount": "920",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP08BEC0400576090",
+      "receipt_no": "SGMOW-20",
+      "_uid": "SGMOW-20_430010200479_54_1797423437019"
+    },
+    {
+      "date": "26/9/2026, 10:17:31 am",
+      "target": "SUSHIL UNCLE (LANDLINE)",
+      "id": "07182231199",
+      "amount": "8",
+      "mode": "Credit Card",
+      "notes": "Hdfc 7277/HGAMP08BD20380940405",
       "receipt_no": "SGMOW-20",
       "_uid": "SGMOW-20_07182231199_54_1797423538301"
+    },
+    {
+      "date": "26/9/2026, 10:13:05 am",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010276980",
+      "amount": "440",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP13EE70380901536",
+      "receipt_no": "SGMOW-20",
+      "_uid": "SGMOW-20_430010276980_55_1797423613081"
+    },
+    {
+      "date": "26/9/2026, 10:18:38 am",
+      "target": "SUSHIL UNCLE (LANDLINE)",
+      "id": "07182233939",
+      "amount": "010",
+      "mode": "Credit Card",
+      "notes": "No bill generated amt no amt paid",
+      "receipt_no": "SGMOW-19",
+      "_uid": "SGMOW-19_07182233939_55_1797423437019"
     },
     {
       "date": "26/9/2026, 10:13:05 am",
@@ -3525,8 +3915,48 @@
       "amount": "1090",
       "mode": "Credit Card",
       "notes": "HDFC BIZ GROW 7277/HGAMP17B180380873261",
+      "receipt_no": "SGMOW-19",
+      "_uid": "SGMOW-19_430010420321_56_1797423613081"
+    },
+    {
+      "date": "26/9/2026, 10:17:31 am",
+      "target": "SUSHIL UNCLE (LANDLINE)",
+      "id": "07182231199",
+      "amount": "8",
+      "mode": "Credit Card",
+      "notes": "Hdfc 7277/HGAMP08BD20380940405",
+      "receipt_no": "SGMOW-18",
+      "_uid": "SGMOW-18_07182231199_56_1797423437019"
+    },
+    {
+      "date": "26/9/2026, 10:07:01 am",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010420321",
+      "amount": "1090",
+      "mode": "Credit Card",
+      "notes": "HDFC BIZ GROW 7277/HGAMP17B180380873261",
       "receipt_no": "SGMOW-18",
       "_uid": "SGMOW-18_430010420321_56_1797423538301"
+    },
+    {
+      "date": "26/9/2026, 10:05:40 am",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010126058",
+      "amount": "370",
+      "mode": "Credit Card",
+      "notes": "HDFC BIZ GROW 7277/HGAMP109110380862069",
+      "receipt_no": "SGMOW-18",
+      "_uid": "SGMOW-18_430010126058_57_1797423613081"
+    },
+    {
+      "date": "26/9/2026, 10:13:05 am",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010276980",
+      "amount": "440",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGAMP13EE70380901536",
+      "receipt_no": "SGMOW-17",
+      "_uid": "SGMOW-17_430010276980_57_1797423437019"
     },
     {
       "date": "26/9/2026, 10:05:40 am",
@@ -3545,8 +3975,48 @@
       "amount": "2870",
       "mode": "Credit Card",
       "notes": "Hdfc biz groww 7277/HGAMP15CFB0380811131",
+      "receipt_no": "SGMOW-17",
+      "_uid": "SGMOW-17_430010243640_58_1797423613081"
+    },
+    {
+      "date": "26/9/2026, 10:07:01 am",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010420321",
+      "amount": "1090",
+      "mode": "Credit Card",
+      "notes": "HDFC BIZ GROW 7277/HGAMP17B180380873261",
+      "receipt_no": "SGMOW-16",
+      "_uid": "SGMOW-16_430010420321_58_1797423437019"
+    },
+    {
+      "date": "26/9/2026, 9:58:12 am",
+      "target": "MYSELF (MSEB)",
+      "id": "430010243640",
+      "amount": "2870",
+      "mode": "Credit Card",
+      "notes": "Hdfc biz groww 7277/HGAMP15CFB0380811131",
       "receipt_no": "SGMOW-16",
       "_uid": "SGMOW-16_430010243640_58_1797423538301"
+    },
+    {
+      "date": "24/9/2026, 3:23:50 pm",
+      "target": "AMREE VI (MOBILE RCS)",
+      "id": "9823111323",
+      "amount": "199",
+      "mode": "Google Pay (UPI)",
+      "notes": "AMREE CENTRAL BANK",
+      "receipt_no": "SGMOW-16",
+      "_uid": "SGMOW-16_9823111323_59_1797423613081"
+    },
+    {
+      "date": "26/9/2026, 10:05:40 am",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010126058",
+      "amount": "370",
+      "mode": "Credit Card",
+      "notes": "HDFC BIZ GROW 7277/HGAMP109110380862069",
+      "receipt_no": "SGMOW-15",
+      "_uid": "SGMOW-15_430010126058_59_1797423437019"
     },
     {
       "date": "24/9/2026, 3:23:50 pm",
@@ -3565,8 +4035,48 @@
       "amount": "299",
       "mode": "PhonePe (UPI)",
       "notes": "AMREE CENTRAL BANK",
+      "receipt_no": "SGMOW-15",
+      "_uid": "SGMOW-15_8668839510_60_1797423613081"
+    },
+    {
+      "date": "26/9/2026, 9:58:12 am",
+      "target": "MYSELF (MSEB)",
+      "id": "430010243640",
+      "amount": "2870",
+      "mode": "Credit Card",
+      "notes": "Hdfc biz groww 7277/HGAMP15CFB0380811131",
+      "receipt_no": "SGMOW-14",
+      "_uid": "SGMOW-14_430010243640_60_1797423437019"
+    },
+    {
+      "date": "23/9/2026, 3:01:19 pm",
+      "target": "AMREE JIO (MOBILE RCS)",
+      "id": "8668839510",
+      "amount": "299",
+      "mode": "PhonePe (UPI)",
+      "notes": "AMREE CENTRAL BANK",
       "receipt_no": "SGMOW-14",
       "_uid": "SGMOW-14_8668839510_60_1797423538301"
+    },
+    {
+      "date": "21/9/2026, 3:07:26 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010258914",
+      "amount": "5220",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508",
+      "receipt_no": "SGMOW-14",
+      "_uid": "SGMOW-14_430010258914_61_1797423613081"
+    },
+    {
+      "date": "24/9/2026, 3:23:50 pm",
+      "target": "AMREE VI (MOBILE RCS)",
+      "id": "9823111323",
+      "amount": "199",
+      "mode": "Google Pay (UPI)",
+      "notes": "AMREE CENTRAL BANK",
+      "receipt_no": "SGMOW-13",
+      "_uid": "SGMOW-13_9823111323_61_1797423437019"
     },
     {
       "date": "21/9/2026, 3:07:26 pm",
@@ -3585,8 +4095,48 @@
       "amount": "400",
       "mode": "Credit Card",
       "notes": "RBL CC 1508",
+      "receipt_no": "SGMOW-13",
+      "_uid": "SGMOW-13_430010010122_62_1797423613081"
+    },
+    {
+      "date": "23/9/2026, 3:01:19 pm",
+      "target": "AMREE JIO (MOBILE RCS)",
+      "id": "8668839510",
+      "amount": "299",
+      "mode": "PhonePe (UPI)",
+      "notes": "AMREE CENTRAL BANK",
+      "receipt_no": "SGMOW-12",
+      "_uid": "SGMOW-12_8668839510_62_1797423437019"
+    },
+    {
+      "date": "21/9/2026, 3:05:48 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010010122",
+      "amount": "400",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508",
       "receipt_no": "SGMOW-12",
       "_uid": "SGMOW-12_430010010122_62_1797423538301"
+    },
+    {
+      "date": "21/9/2026, 3:03:09 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430017373409",
+      "amount": "550",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508",
+      "receipt_no": "SGMOW-12",
+      "_uid": "SGMOW-12_430017373409_63_1797423613081"
+    },
+    {
+      "date": "21/9/2026, 3:07:26 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010258914",
+      "amount": "5220",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508",
+      "receipt_no": "SGMOW-11",
+      "_uid": "SGMOW-11_430010258914_63_1797423437019"
     },
     {
       "date": "21/9/2026, 3:03:09 pm",
@@ -3605,8 +4155,48 @@
       "amount": "4900",
       "mode": "Credit Card",
       "notes": "Idfc app",
+      "receipt_no": "SGMOW-11",
+      "_uid": "SGMOW-11_978447141_64_1797423613081"
+    },
+    {
+      "date": "21/9/2026, 3:05:48 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010010122",
+      "amount": "400",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508",
+      "receipt_no": "SGMOW-10",
+      "_uid": "SGMOW-10_430010010122_64_1797423437019"
+    },
+    {
+      "date": "21/9/2026, 2:02:54 am",
+      "target": "MYSELF (LIC)",
+      "id": "978447141",
+      "amount": "4900",
+      "mode": "Credit Card",
+      "notes": "Idfc app",
       "receipt_no": "SGMOW-10",
       "_uid": "SGMOW-10_978447141_64_1797423538301"
+    },
+    {
+      "date": "19/9/2026, 7:38:45 pm",
+      "target": "VIJAY MUNDRA (WATER BILL)",
+      "id": "102612075",
+      "amount": "430",
+      "mode": "Paytm (UPI)",
+      "notes": "UJJIVAN",
+      "receipt_no": "SGMOW-10",
+      "_uid": "SGMOW-10_102612075_65_1797423613081"
+    },
+    {
+      "date": "21/9/2026, 3:03:09 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430017373409",
+      "amount": "550",
+      "mode": "Credit Card",
+      "notes": "RBL CC 1508",
+      "receipt_no": "SGMOW-9",
+      "_uid": "SGMOW-9_430017373409_65_1797423437019"
     },
     {
       "date": "19/9/2026, 7:38:45 pm",
@@ -3625,8 +4215,48 @@
       "amount": "5530",
       "mode": "Credit Card",
       "notes": "AXIS CC/HGAMP156010328180387",
+      "receipt_no": "SGMOW-9",
+      "_uid": "SGMOW-9_430010161597_66_1797423613081"
+    },
+    {
+      "date": "21/9/2026, 2:02:54 am",
+      "target": "MYSELF (LIC)",
+      "id": "978447141",
+      "amount": "4900",
+      "mode": "Credit Card",
+      "notes": "Idfc app",
+      "receipt_no": "SGMOW-8",
+      "_uid": "SGMOW-8_978447141_66_1797423437019"
+    },
+    {
+      "date": "17/9/2026, 5:40:40 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010161597",
+      "amount": "5530",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP156010328180387",
       "receipt_no": "SGMOW-8",
       "_uid": "SGMOW-8_430010161597_66_1797423538301"
+    },
+    {
+      "date": "17/9/2026, 5:27:21 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010202111",
+      "amount": "3750",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP077B60328101591",
+      "receipt_no": "SGMOW-8",
+      "_uid": "SGMOW-8_430010202111_67_1797423613081"
+    },
+    {
+      "date": "19/9/2026, 7:38:45 pm",
+      "target": "VIJAY MUNDRA (WATER BILL)",
+      "id": "102612075",
+      "amount": "430",
+      "mode": "Paytm (UPI)",
+      "notes": "UJJIVAN",
+      "receipt_no": "SGMOW-7",
+      "_uid": "SGMOW-7_102612075_67_1797423437019"
     },
     {
       "date": "17/9/2026, 5:27:21 pm",
@@ -3645,8 +4275,48 @@
       "amount": "2740",
       "mode": "Credit Card",
       "notes": "Axis CC",
+      "receipt_no": "SGMOW-7",
+      "_uid": "SGMOW-7_430010145699_68_1797423613081"
+    },
+    {
+      "date": "17/9/2026, 5:40:40 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010161597",
+      "amount": "5530",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP156010328180387",
+      "receipt_no": "SGMOW-6",
+      "_uid": "SGMOW-6_430010161597_68_1797423437019"
+    },
+    {
+      "date": "16/9/2026, 11:52:30 pm",
+      "target": "MYSELF (MSEB)",
+      "id": "430010145699",
+      "amount": "2740",
+      "mode": "Credit Card",
+      "notes": "Axis CC",
       "receipt_no": "SGMOW-6",
       "_uid": "SGMOW-6_430010145699_68_1797423538301"
+    },
+    {
+      "date": "16/9/2026, 4:00:43 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430017341264",
+      "amount": "720",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP071E00321050302",
+      "receipt_no": "SGMOW-6",
+      "_uid": "SGMOW-6_430017341264_69_1797423613081"
+    },
+    {
+      "date": "17/9/2026, 5:27:21 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430010202111",
+      "amount": "3750",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP077B60328101591",
+      "receipt_no": "SGMOW-5",
+      "_uid": "SGMOW-5_430010202111_69_1797423437019"
     },
     {
       "date": "16/9/2026, 4:00:43 pm",
@@ -3665,718 +4335,8 @@
       "amount": "2020",
       "mode": "Credit Card",
       "notes": "AXIS CC/HGAMP166CF0320690251",
-      "receipt_no": "SGMOW-4",
-      "_uid": "SGMOW-4_430010145648_70_1797423538301"
-    },
-    {
-      "date": "16/9/2026, 2:50:16 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430014490838",
-      "amount": "880",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP0B04E0320670412",
-      "receipt_no": "SGMOW-3",
-      "_uid": "SGMOW-3_430014490838_71_1797423538301"
-    },
-    {
-      "date": "16/12/2026, 5:31:36 pm",
-      "target": "ROUNAK SINGHANIYA BHIYA (MSEB)",
-      "id": "430010076174",
-      "amount": "330",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGANP0AABF0184051909",
-      "receipt_no": "SGMOW-2",
-      "_uid": "SGMOW-2_430010076174_72_1797423538301"
-    },
-    {
-      "date": "16/12/2026, 5:15:04 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430017341264",
-      "amount": "710",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGANP0F67D0183953520",
-      "receipt_no": "SGMOW-1",
-      "_uid": "SGMOW-1_430017341264_73_1797423538301"
-    },
-    {
-      "date": "15/12/2026, 8:57:41 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010145648",
-      "amount": "1660",
-      "mode": "Credit Card",
-      "notes": "AXIS/CC/HGANP0C96A0178924636",
-      "receipt_no": "SGMOW-75",
-      "_uid": "SGMOW-75_430010145648_0_1797423613081"
-    },
-    {
-      "date": "15/12/2026, 8:55:53 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430014490838",
-      "amount": "720",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGANP100250178915489",
-      "receipt_no": "SGMOW-74",
-      "_uid": "SGMOW-74_430014490838_1_1797423613081"
-    },
-    {
-      "date": "8/12/2026, 8:08:17 pm",
-      "target": "VIJAY MUNDRA (MSEB)",
-      "id": "430010202889",
-      "amount": "680",
-      "mode": "Credit Card",
-      "notes": "SBM ONE CARD/2065685577910453850",
-      "receipt_no": "SGMOW-73",
-      "_uid": "SGMOW-73_430010202889_2_1797423613081"
-    },
-    {
-      "date": "7/12/2026, 6:26:58 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010002715",
-      "amount": "9510",
-      "mode": "Credit Card",
-      "notes": "HGANP0CA150124741302",
-      "receipt_no": "SGMOW-72",
-      "_uid": "SGMOW-72_430010002715_3_1797423613081"
-    },
-    {
-      "date": "7/12/2026, 6:23:21 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010149121",
-      "amount": "3620",
-      "mode": "Credit Card",
-      "notes": "AZ016341182255YQ5zbM",
-      "receipt_no": "SGMOW-71",
-      "_uid": "SGMOW-71_430010149121_4_1797423613081"
-    },
-    {
-      "date": "7/12/2026, 6:13:33 pm",
-      "target": "PAYAL JEWELLERS (MSEB)",
-      "id": "430011429372",
-      "amount": "2540",
-      "mode": "Credit Card",
-      "notes": "HGANP0E2810124640527",
-      "receipt_no": "SGMOW-70",
-      "_uid": "SGMOW-70_430011429372_5_1797423613081"
-    },
-    {
-      "date": "26/11/2026, 4:21:22 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010420321",
-      "amount": "1880",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGANP1811B0051584289",
-      "receipt_no": "SGMOW-69",
-      "_uid": "SGMOW-69_430010420321_6_1797423613081"
-    },
-    {
-      "date": "26/11/2026, 4:18:57 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010276980",
-      "amount": "330",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGANP005820051579997",
-      "receipt_no": "SGMOW-68",
-      "_uid": "SGMOW-68_430010276980_7_1797423613081"
-    },
-    {
-      "date": "26/11/2026, 4:17:40 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010126058",
-      "amount": "430",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGANP1845D0051573148",
-      "receipt_no": "SGMOW-67",
-      "_uid": "SGMOW-67_430010126058_8_1797423613081"
-    },
-    {
-      "date": "23/11/2026, 8:16:32 pm",
-      "target": "LUCKY KHANDELWAL (MSEB)",
-      "id": "430013169793",
-      "amount": "1200",
-      "mode": "Credit Card",
-      "notes": "RBL CC 2060/HGANP0B6880035162351",
-      "receipt_no": "SGMOW-66",
-      "_uid": "SGMOW-66_430013169793_9_1797423613081"
-    },
-    {
-      "date": "21/11/2026, 7:44:09 pm",
-      "target": "LUCKY BHIYA (MSEB)",
-      "id": "430010421505",
-      "amount": "2950",
-      "mode": "Credit Card",
-      "notes": "RBL CC 2060/HGANP0F8B00023219228",
-      "receipt_no": "SGMOW-65",
-      "_uid": "SGMOW-65_430010421505_10_1797423613081"
-    },
-    {
-      "date": "21/11/2026, 3:17:57 pm",
-      "target": "MYSELF (MSEB)",
-      "id": "430010145699",
-      "amount": "2920",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1662/HGANP1437A0021688936",
-      "receipt_no": "SGMOW-64",
-      "_uid": "SGMOW-64_430010145699_11_1797423613081"
-    },
-    {
-      "date": "21/11/2026, 3:17:08 pm",
-      "target": "MYSELF (MSEB)",
-      "id": "430010243640",
-      "amount": "3690",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1662/HGANP127550021684132",
-      "receipt_no": "SGMOW-63",
-      "_uid": "SGMOW-63_430010243640_12_1797423613081"
-    },
-    {
-      "date": "20/11/2026, 4:22:50 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430017373409",
-      "amount": "670",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508/HGANP1615B0016004252",
-      "receipt_no": "SGMOW-62",
-      "_uid": "SGMOW-62_430017373409_13_1797423613081"
-    },
-    {
-      "date": "20/11/2026, 4:20:29 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010010122",
-      "amount": "370",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508/HGANP0A26B0015993107",
-      "receipt_no": "SGMOW-61",
-      "_uid": "SGMOW-61_430010010122_14_1797423613081"
-    },
-    {
-      "date": "20/11/2026, 4:18:26 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010258914",
-      "amount": "2310",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508/HGANP14D700015981833",
-      "receipt_no": "SGMOW-60",
-      "_uid": "SGMOW-60_430010258914_15_1797423613081"
-    },
-    {
-      "date": "19/11/2026, 5:56:11 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430014490838",
-      "amount": "980",
-      "mode": "Credit Card",
-      "notes": "Rbl cc 1508/HGANP0C4020010525436",
-      "receipt_no": "SGMOW-59",
-      "_uid": "SGMOW-59_430014490838_16_1797423613081"
-    },
-    {
-      "date": "19/11/2026, 5:53:53 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010145648",
-      "amount": "2090",
-      "mode": "Credit Card",
-      "notes": "Rbl cc 1508/HGANP15BAB0010513879",
-      "receipt_no": "SGMOW-58",
-      "_uid": "SGMOW-58_430010145648_17_1797423613081"
-    },
-    {
-      "date": "17/11/2026, 6:09:32 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010161597",
-      "amount": "5910",
-      "mode": "Credit Card",
-      "notes": "AMZN/CC/AZ016321180900BzjV0F",
-      "receipt_no": "SGMOW-57",
-      "_uid": "SGMOW-57_430010161597_18_1797423613081"
-    },
-    {
-      "date": "17/11/2026, 6:05:55 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010202111",
-      "amount": "4130",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/8427192124017",
-      "receipt_no": "SGMOW-56",
-      "_uid": "SGMOW-56_430010202111_19_1797423613081"
-    },
-    {
-      "date": "16/11/2026, 6:07:12 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010087893",
-      "amount": "7030",
-      "mode": "Credit Card",
-      "notes": "AMZN/CC/AZ016320180653apQ7v",
-      "receipt_no": "SGMOW-55",
-      "_uid": "SGMOW-55_430010087893_20_1797423613081"
-    },
-    {
-      "date": "16/11/2026, 5:53:42 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010041605",
-      "amount": "1520",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/9060180035056",
-      "receipt_no": "SGMOW-54",
-      "_uid": "SGMOW-54_430010041605_21_1797423613081"
-    },
-    {
-      "date": "16/11/2026, 5:45:18 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010137718",
-      "amount": "430",
-      "mode": "Credit Card",
-      "notes": "AMZN/CC/AZ016320174504ceXyyu",
-      "receipt_no": "SGMOW-53",
-      "_uid": "SGMOW-53_430010137718_22_1797423613081"
-    },
-    {
-      "date": "16/11/2026, 5:42:41 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430011467517",
-      "amount": "550",
-      "mode": "Credit Card",
-      "notes": "AMZN/CC/AZ0163201742118dfkfT",
-      "receipt_no": "SGMOW-52",
-      "_uid": "SGMOW-52_430011467517_23_1797423613081"
-    },
-    {
-      "date": "16/11/2026, 5:38:32 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430011467525",
-      "amount": "700",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/9206981018427",
-      "receipt_no": "SGMOW-51",
-      "_uid": "SGMOW-51_430011467525_24_1797423613081"
-    },
-    {
-      "date": "16/11/2026, 5:32:59 pm",
-      "target": "SUMIT MISHRA (WATER BILL)",
-      "id": "102605632",
-      "amount": "500",
-      "mode": "Paytm (UPI)",
-      "notes": "PYTM/AU/319316997767",
-      "receipt_no": "SGMOW-50",
-      "_uid": "SGMOW-50_102605632_25_1797423613081"
-    },
-    {
-      "date": "11/11/2026, 12:17:00 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010149121",
-      "amount": "3410",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP0F5380673725730",
-      "receipt_no": "SGMOW-49",
-      "_uid": "SGMOW-49_430010149121_26_1797423613081"
-    },
-    {
-      "date": "11/11/2026, 12:14:10 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010002715",
-      "amount": "9170",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP13E520673713746",
-      "receipt_no": "SGMOW-48",
-      "_uid": "SGMOW-48_430010002715_27_1797423613081"
-    },
-    {
-      "date": "8/11/2026, 1:09:34 pm",
-      "target": "MYSELF (MSEB)",
-      "id": "430010243640",
-      "amount": "4900",
-      "mode": "Credit Card",
-      "notes": "Hdfc 7277/HGAMP030140653981814",
-      "receipt_no": "SGMOW-47",
-      "_uid": "SGMOW-47_430010243640_28_1797423613081"
-    },
-    {
-      "date": "26/10/2026, 5:37:00 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010276980",
-      "amount": "380",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP17BFF0570239275",
-      "receipt_no": "SGMOW-46",
-      "_uid": "SGMOW-46_430010276980_29_1797423613081"
-    },
-    {
-      "date": "26/10/2026, 5:35:45 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010126058",
-      "amount": "340",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP1278E0570231284",
-      "receipt_no": "SGMOW-45",
-      "_uid": "SGMOW-45_430010126058_30_1797423613081"
-    },
-    {
-      "date": "26/10/2026, 5:31:45 pm",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010420321",
-      "amount": "970",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP150330570209509",
-      "receipt_no": "SGMOW-44",
-      "_uid": "SGMOW-44_430010420321_31_1797423613081"
-    },
-    {
-      "date": "26/10/2026, 5:22:04 pm",
-      "target": "PANPALIYA (MSEB)",
-      "id": "430010200479",
-      "amount": "870",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP13D320570158227",
-      "receipt_no": "SGMOW-43",
-      "_uid": "SGMOW-43_430010200479_32_1797423613081"
-    },
-    {
-      "date": "25/10/2026, 8:00:43 pm",
-      "target": "PAYAL JEWELLERS (MSEB)",
-      "id": "430011429372",
-      "amount": "6640",
-      "mode": "Credit Card",
-      "notes": "Hdfc 7277/HGAMP0888F0565200732",
-      "receipt_no": "SGMOW-42",
-      "_uid": "SGMOW-42_430011429372_33_1797423613081"
-    },
-    {
-      "date": "20/10/2026, 5:23:06 pm",
-      "target": "MYSELF (WATER BILL)",
-      "id": "102612581",
-      "amount": "900",
-      "mode": "Paytm (UPI)",
-      "notes": "PYTM/UPI/UICA/218545440034",
-      "receipt_no": "SGMOW-41",
-      "_uid": "SGMOW-41_102612581_34_1797423613081"
-    },
-    {
-      "date": "19/10/2026, 3:43:53 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010161597",
-      "amount": "5260",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508/RB066292BAMAAAACLRN8",
-      "receipt_no": "SGMOW-40",
-      "_uid": "SGMOW-40_430010161597_35_1797423613081"
-    },
-    {
-      "date": "19/10/2026, 3:42:03 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010202111",
-      "amount": "3490",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508/RB066292BAMAAAACLRNU",
-      "receipt_no": "SGMOW-39",
-      "_uid": "SGMOW-39_430010202111_36_1797423613081"
-    },
-    {
-      "date": "17/10/2026, 8:35:05 pm",
-      "target": "VIJAY MUNDRA (MSEB)",
-      "id": "430010202889",
-      "amount": "1280",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/Tea98681b573844668942537c29407edb",
-      "receipt_no": "SGMOW-38",
-      "_uid": "SGMOW-38_430010202889_37_1797423613081"
-    },
-    {
-      "date": "17/10/2026, 7:20:50 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430017341264",
-      "amount": "870",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/6455234459327",
-      "receipt_no": "SGMOW-37",
-      "_uid": "SGMOW-37_430017341264_38_1797423613081"
-    },
-    {
-      "date": "17/10/2026, 9:45:27 am",
-      "target": "MYSELF (MSEB)",
-      "id": "430010145699",
-      "amount": "2490",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/4569635773139",
-      "receipt_no": "SGMOW-36",
-      "_uid": "SGMOW-36_430010145699_39_1797423613081"
-    },
-    {
-      "date": "16/10/2026, 5:22:14 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010087893",
-      "amount": "6940",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/1792150552Cm/161026",
-      "receipt_no": "SGMOW-35",
-      "_uid": "SGMOW-35_430010087893_40_1797423613081"
-    },
-    {
-      "date": "16/10/2026, 5:19:50 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010137718",
-      "amount": "240",
-      "mode": "Credit Card",
-      "notes": "AMZN/CC/AZ016289171906DKCfZc",
-      "receipt_no": "SGMOW-34",
-      "_uid": "SGMOW-34_430010137718_41_1797423613081"
-    },
-    {
-      "date": "16/10/2026, 5:15:39 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430011467525",
-      "amount": "1060",
-      "mode": "Credit Card",
-      "notes": "BOB UNI/CC/MAHA/0664988137323",
-      "receipt_no": "SGMOW-33",
-      "_uid": "SGMOW-33_430011467525_42_1797423613081"
-    },
-    {
-      "date": "16/10/2026, 5:09:39 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430010041605",
-      "amount": "1320",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP03B330512151829",
-      "receipt_no": "SGMOW-32",
-      "_uid": "SGMOW-32_430010041605_43_1797423613081"
-    },
-    {
-      "date": "16/10/2026, 5:08:34 pm",
-      "target": "SUMIT MISHRA (MSEB)",
-      "id": "430011467517",
-      "amount": "550",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/MAHA/1792150638vZ/161026",
-      "receipt_no": "SGMOW-31",
-      "_uid": "SGMOW-31_430011467517_44_1797423613081"
-    },
-    {
-      "date": "16/10/2026, 1:44:16 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010258914",
-      "amount": "2780",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP0E4D20511082869",
-      "receipt_no": "SGMOW-30",
-      "_uid": "SGMOW-30_430010258914_45_1797423613081"
-    },
-    {
-      "date": "16/10/2026, 1:38:55 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430017373409",
-      "amount": "1560",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP14B6E0511053127",
-      "receipt_no": "SGMOW-29",
-      "_uid": "SGMOW-29_430017373409_46_1797423613081"
-    },
-    {
-      "date": "16/10/2026, 1:28:10 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010010122",
-      "amount": "430",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP0F0F40510992689",
-      "receipt_no": "SGMOW-28",
-      "_uid": "SGMOW-28_430010010122_47_1797423613081"
-    },
-    {
-      "date": "13/10/2026, 2:42:42 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430014490838",
-      "amount": "910",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP011C50492395693",
-      "receipt_no": "SGMOW-27",
-      "_uid": "SGMOW-27_430014490838_48_1797423613081"
-    },
-    {
-      "date": "13/10/2026, 2:25:54 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010145648",
-      "amount": "1920",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP071040492303180",
-      "receipt_no": "SGMOW-26",
-      "_uid": "SGMOW-26_430010145648_49_1797423613081"
-    },
-    {
-      "date": "9/10/2026, 8:40:54 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010149121",
-      "amount": "5440",
-      "mode": "Credit Card",
-      "notes": "Hdfc biz 7277/HD016282BAMAAAEN740E",
-      "receipt_no": "SGMOW-25",
-      "_uid": "SGMOW-25_430010149121_50_1797423613081"
-    },
-    {
-      "date": "9/10/2026, 8:39:21 pm",
-      "target": "PAPPU CHHITARKA (MSEB)",
-      "id": "430010002715",
-      "amount": "5440",
-      "mode": "Credit Card",
-      "notes": "Hdfc biz 7277/HGAMP071A60469183981",
-      "receipt_no": "SGMOW-24",
-      "_uid": "SGMOW-24_430010002715_51_1797423613081"
-    },
-    {
-      "date": "29/9/2026, 2:28:17 pm",
-      "target": "PANPALIYA (MSEB)",
-      "id": "430010200479",
-      "amount": "920",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP08BEC0400576090",
-      "receipt_no": "SGMOW-23",
-      "_uid": "SGMOW-23_430010200479_52_1797423613081"
-    },
-    {
-      "date": "26/9/2026, 10:18:38 am",
-      "target": "SUSHIL UNCLE (LANDLINE)",
-      "id": "07182233939",
-      "amount": "010",
-      "mode": "Credit Card",
-      "notes": "No bill generated amt no amt paid",
-      "receipt_no": "SGMOW-22",
-      "_uid": "SGMOW-22_07182233939_53_1797423613081"
-    },
-    {
-      "date": "26/9/2026, 10:17:31 am",
-      "target": "SUSHIL UNCLE (LANDLINE)",
-      "id": "07182231199",
-      "amount": "8",
-      "mode": "Credit Card",
-      "notes": "Hdfc 7277/HGAMP08BD20380940405",
-      "receipt_no": "SGMOW-21",
-      "_uid": "SGMOW-21_07182231199_54_1797423613081"
-    },
-    {
-      "date": "26/9/2026, 10:13:05 am",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010276980",
-      "amount": "440",
-      "mode": "Credit Card",
-      "notes": "HDFC 7277/HGAMP13EE70380901536",
-      "receipt_no": "SGMOW-20",
-      "_uid": "SGMOW-20_430010276980_55_1797423613081"
-    },
-    {
-      "date": "26/9/2026, 10:07:01 am",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010420321",
-      "amount": "1090",
-      "mode": "Credit Card",
-      "notes": "HDFC BIZ GROW 7277/HGAMP17B180380873261",
-      "receipt_no": "SGMOW-19",
-      "_uid": "SGMOW-19_430010420321_56_1797423613081"
-    },
-    {
-      "date": "26/9/2026, 10:05:40 am",
-      "target": "SUSHIL UNCLE (MSEB)",
-      "id": "430010126058",
-      "amount": "370",
-      "mode": "Credit Card",
-      "notes": "HDFC BIZ GROW 7277/HGAMP109110380862069",
-      "receipt_no": "SGMOW-18",
-      "_uid": "SGMOW-18_430010126058_57_1797423613081"
-    },
-    {
-      "date": "26/9/2026, 9:58:12 am",
-      "target": "MYSELF (MSEB)",
-      "id": "430010243640",
-      "amount": "2870",
-      "mode": "Credit Card",
-      "notes": "Hdfc biz groww 7277/HGAMP15CFB0380811131",
-      "receipt_no": "SGMOW-17",
-      "_uid": "SGMOW-17_430010243640_58_1797423613081"
-    },
-    {
-      "date": "24/9/2026, 3:23:50 pm",
-      "target": "AMREE VI (MOBILE RCS)",
-      "id": "9823111323",
-      "amount": "199",
-      "mode": "Google Pay (UPI)",
-      "notes": "AMREE CENTRAL BANK",
-      "receipt_no": "SGMOW-16",
-      "_uid": "SGMOW-16_9823111323_59_1797423613081"
-    },
-    {
-      "date": "23/9/2026, 3:01:19 pm",
-      "target": "AMREE JIO (MOBILE RCS)",
-      "id": "8668839510",
-      "amount": "299",
-      "mode": "PhonePe (UPI)",
-      "notes": "AMREE CENTRAL BANK",
-      "receipt_no": "SGMOW-15",
-      "_uid": "SGMOW-15_8668839510_60_1797423613081"
-    },
-    {
-      "date": "21/9/2026, 3:07:26 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010258914",
-      "amount": "5220",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508",
-      "receipt_no": "SGMOW-14",
-      "_uid": "SGMOW-14_430010258914_61_1797423613081"
-    },
-    {
-      "date": "21/9/2026, 3:05:48 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430010010122",
-      "amount": "400",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508",
-      "receipt_no": "SGMOW-13",
-      "_uid": "SGMOW-13_430010010122_62_1797423613081"
-    },
-    {
-      "date": "21/9/2026, 3:03:09 pm",
-      "target": "SANJU UNCLE (MSEB)",
-      "id": "430017373409",
-      "amount": "550",
-      "mode": "Credit Card",
-      "notes": "RBL CC 1508",
-      "receipt_no": "SGMOW-12",
-      "_uid": "SGMOW-12_430017373409_63_1797423613081"
-    },
-    {
-      "date": "21/9/2026, 2:02:54 am",
-      "target": "MYSELF (LIC)",
-      "id": "978447141",
-      "amount": "4900",
-      "mode": "Credit Card",
-      "notes": "Idfc app",
-      "receipt_no": "SGMOW-11",
-      "_uid": "SGMOW-11_978447141_64_1797423613081"
-    },
-    {
-      "date": "19/9/2026, 7:38:45 pm",
-      "target": "VIJAY MUNDRA (WATER BILL)",
-      "id": "102612075",
-      "amount": "430",
-      "mode": "Paytm (UPI)",
-      "notes": "UJJIVAN",
-      "receipt_no": "SGMOW-10",
-      "_uid": "SGMOW-10_102612075_65_1797423613081"
-    },
-    {
-      "date": "17/9/2026, 5:40:40 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010161597",
-      "amount": "5530",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP156010328180387",
-      "receipt_no": "SGMOW-9",
-      "_uid": "SGMOW-9_430010161597_66_1797423613081"
-    },
-    {
-      "date": "17/9/2026, 5:27:21 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430010202111",
-      "amount": "3750",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP077B60328101591",
-      "receipt_no": "SGMOW-8",
-      "_uid": "SGMOW-8_430010202111_67_1797423613081"
+      "receipt_no": "SGMOW-5",
+      "_uid": "SGMOW-5_430010145648_70_1797423613081"
     },
     {
       "date": "16/9/2026, 11:52:30 pm",
@@ -4385,18 +4345,8 @@
       "amount": "2740",
       "mode": "Credit Card",
       "notes": "Axis CC",
-      "receipt_no": "SGMOW-7",
-      "_uid": "SGMOW-7_430010145699_68_1797423613081"
-    },
-    {
-      "date": "16/9/2026, 4:00:43 pm",
-      "target": "ASHWIN UNCLE (MSEB)",
-      "id": "430017341264",
-      "amount": "720",
-      "mode": "Credit Card",
-      "notes": "AXIS CC/HGAMP071E00321050302",
-      "receipt_no": "SGMOW-6",
-      "_uid": "SGMOW-6_430017341264_69_1797423613081"
+      "receipt_no": "SGMOW-4",
+      "_uid": "SGMOW-4_430010145699_70_1797423437019"
     },
     {
       "date": "16/9/2026, 2:53:31 pm",
@@ -4405,8 +4355,8 @@
       "amount": "2020",
       "mode": "Credit Card",
       "notes": "AXIS CC/HGAMP166CF0320690251",
-      "receipt_no": "SGMOW-5",
-      "_uid": "SGMOW-5_430010145648_70_1797423613081"
+      "receipt_no": "SGMOW-4",
+      "_uid": "SGMOW-4_430010145648_70_1797423538301"
     },
     {
       "date": "16/9/2026, 2:50:16 pm",
@@ -4419,6 +4369,26 @@
       "_uid": "SGMOW-4_430014490838_71_1797423613081"
     },
     {
+      "date": "16/9/2026, 4:00:43 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430017341264",
+      "amount": "720",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP071E00321050302",
+      "receipt_no": "SGMOW-3",
+      "_uid": "SGMOW-3_430017341264_71_1797423437019"
+    },
+    {
+      "date": "16/9/2026, 2:50:16 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430014490838",
+      "amount": "880",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP0B04E0320670412",
+      "receipt_no": "SGMOW-3",
+      "_uid": "SGMOW-3_430014490838_71_1797423538301"
+    },
+    {
       "date": "16/12/2026, 5:15:04 pm",
       "target": "ASHWIN UNCLE (MSEB)",
       "id": "430017341264",
@@ -4427,7 +4397,47 @@
       "notes": "AXIS CC/HGANP0F67D0183953520",
       "receipt_no": "SGMOW-3",
       "_uid": "SGMOW-3_430017341264_72_1797423613081"
+    },
+    {
+      "date": "16/9/2026, 2:53:31 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430010145648",
+      "amount": "2020",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP166CF0320690251",
+      "receipt_no": "SGMOW-2",
+      "_uid": "SGMOW-2_430010145648_72_1797423437019"
+    },
+    {
+      "date": "16/12/2026, 5:31:36 pm",
+      "target": "ROUNAK SINGHANIYA BHIYA (MSEB)",
+      "id": "430010076174",
+      "amount": "330",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGANP0AABF0184051909",
+      "receipt_no": "SGMOW-2",
+      "_uid": "SGMOW-2_430010076174_72_1797423538301"
+    },
+    {
+      "date": "16/9/2026, 2:50:16 pm",
+      "target": "SANJU UNCLE (MSEB)",
+      "id": "430014490838",
+      "amount": "880",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGAMP0B04E0320670412",
+      "receipt_no": "SGMOW-1",
+      "_uid": "SGMOW-1_430014490838_73_1797423437019"
+    },
+    {
+      "date": "16/12/2026, 5:15:04 pm",
+      "target": "ASHWIN UNCLE (MSEB)",
+      "id": "430017341264",
+      "amount": "710",
+      "mode": "Credit Card",
+      "notes": "AXIS CC/HGANP0F67D0183953520",
+      "receipt_no": "SGMOW-1",
+      "_uid": "SGMOW-1_430017341264_73_1797423538301"
     }
   ],
-  "receipt_counter": 229
+  "receipt_counter": 230
 }

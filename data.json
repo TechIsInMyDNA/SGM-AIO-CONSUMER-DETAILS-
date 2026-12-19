@@ -488,7 +488,9 @@
       "person": "MYSELF",
       "id": "912659041",
       "name": "RASHMI AGRAWAL",
-      "extra": "DOB: 24-Jun-1972"
+      "extra": "DOB: 24-Jun-1972",
+      "last_paid_date": "2026-12-19",
+      "last_paid_amount": "2298.3"
     },
     {
       "category": "LIC",
@@ -668,6 +670,16 @@
     }
   ],
   "payment_history": [
+    {
+      "_uid": "SGMOW-236_1797657670667",
+      "receipt_no": "SGMOW-236",
+      "date": "19/12/2026, 10:51:10 am",
+      "target": "MYSELF (LIC)",
+      "id": "912659041",
+      "amount": "2298.3",
+      "mode": "Credit Card",
+      "notes": "Axis cc/HGANP0B1C50199836404"
+    },
     {
       "_uid": "SGMOW-235_1797657501148",
       "receipt_no": "SGMOW-235",
@@ -4489,5 +4501,5 @@
       "_uid": "SGMOW-1_430014490838_73_1797423437019"
     }
   ],
-  "receipt_counter": 235
+  "receipt_counter": 236
 }

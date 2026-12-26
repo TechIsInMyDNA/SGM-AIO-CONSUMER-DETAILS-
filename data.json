@@ -572,8 +572,8 @@
       "id": "102612581",
       "extra": "Municipal Council Gondia",
       "name": "SURESHKUMAR R AGRAWAL",
-      "last_paid_date": "2026-10-20",
-      "last_paid_amount": "900"
+      "last_paid_date": "2026-12-26",
+      "last_paid_amount": "450"
     },
     {
       "category": "WATER BILL",
@@ -672,6 +672,16 @@
     }
   ],
   "payment_history": [
+    {
+      "_uid": "SGMOW-243_1798282558409",
+      "receipt_no": "SGMOW-243",
+      "date": "26/12/2026, 4:25:58 pm",
+      "target": "MYSELF (WATER BILL)",
+      "id": "102612581",
+      "amount": "450",
+      "mode": "Paytm (UPI)",
+      "notes": "UICA/CA/322389600058"
+    },
     {
       "_uid": "SGMOW-242_1798282447229",
       "receipt_no": "SGMOW-242",
@@ -4563,5 +4573,5 @@
       "_uid": "SGMOW-1_430017341264_73_1797423538301"
     }
   ],
-  "receipt_counter": 242
+  "receipt_counter": 243
 }

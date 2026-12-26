@@ -580,7 +580,9 @@
       "person": "SUSHIL UNCLE",
       "id": "0102604590",
       "extra": "Municipal Council Gondia",
-      "name": "REWACHAND BUDHARMAL HARIRAMANI"
+      "name": "REWACHAND BUDHARMAL HARIRAMANI",
+      "last_paid_date": "2026-12-26",
+      "last_paid_amount": "450"
     },
     {
       "category": "WATER BILL",
@@ -670,6 +672,16 @@
     }
   ],
   "payment_history": [
+    {
+      "_uid": "SGMOW-240_1798281890542",
+      "receipt_no": "SGMOW-240",
+      "date": "26/12/2026, 4:14:50 pm",
+      "target": "SUSHIL UNCLE (WATER BILL)",
+      "id": "0102604590",
+      "amount": "450",
+      "mode": "Paytm (UPI)",
+      "notes": "UICA/CA/620972028601"
+    },
     {
       "_uid": "SGMOW-239_1798281704038",
       "receipt_no": "SGMOW-239",
@@ -4531,5 +4543,5 @@
       "_uid": "SGMOW-1_430017341264_73_1797423538301"
     }
   ],
-  "receipt_counter": 239
+  "receipt_counter": 240
 }

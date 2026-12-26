@@ -151,8 +151,8 @@
       "due_date": "2026-09-26",
       "due_type": "recurring",
       "due_recur": "monthly",
-      "last_paid_date": "2026-11-26",
-      "last_paid_amount": "330"
+      "last_paid_date": "2026-12-26",
+      "last_paid_amount": "130"
     },
     {
       "category": "MSEB",
@@ -670,6 +670,16 @@
     }
   ],
   "payment_history": [
+    {
+      "_uid": "SGMOW-239_1798281704038",
+      "receipt_no": "SGMOW-239",
+      "date": "26/12/2026, 4:11:44 pm",
+      "target": "SUSHIL UNCLE (MSEB)",
+      "id": "430010276980",
+      "amount": "130",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGANP106540242067622"
+    },
     {
       "_uid": "SGMOW-238_1798281649441",
       "receipt_no": "SGMOW-238",
@@ -4521,5 +4531,5 @@
       "_uid": "SGMOW-1_430017341264_73_1797423538301"
     }
   ],
-  "receipt_counter": 238
+  "receipt_counter": 239
 }

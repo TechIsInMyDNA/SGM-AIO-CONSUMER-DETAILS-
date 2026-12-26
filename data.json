@@ -347,8 +347,8 @@
       "due_date": "2026-09-17",
       "due_type": "recurring",
       "due_recur": "monthly",
-      "last_paid_date": "2026-11-21",
-      "last_paid_amount": "2920"
+      "last_paid_date": "2026-12-26",
+      "last_paid_amount": "2220"
     },
     {
       "category": "MSEB",
@@ -672,6 +672,16 @@
     }
   ],
   "payment_history": [
+    {
+      "_uid": "SGMOW-242_1798282447229",
+      "receipt_no": "SGMOW-242",
+      "date": "26/12/2026, 4:24:07 pm",
+      "target": "MYSELF (MSEB)",
+      "id": "430010145699",
+      "amount": "2220",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGANP08E070242121551"
+    },
     {
       "_uid": "SGMOW-241_1798282051555",
       "receipt_no": "SGMOW-241",
@@ -4553,5 +4563,5 @@
       "_uid": "SGMOW-1_430017341264_73_1797423538301"
     }
   ],
-  "receipt_counter": 241
+  "receipt_counter": 242
 }

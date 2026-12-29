@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_sync": "2026-12-26",
+  "last_sync": "2026-12-29",
   "accounts": [
     {
       "category": "MSEB",
@@ -481,7 +481,9 @@
       "person": "MYSELF",
       "id": "938753180",
       "name": "SHUBHAM AGRAWAL",
-      "extra": "DOB: 14-Apr-1998"
+      "extra": "DOB: 14-Apr-1998",
+      "last_paid_date": "2026-12-29",
+      "last_paid_amount": "8585"
     },
     {
       "category": "LIC",
@@ -672,6 +674,16 @@
     }
   ],
   "payment_history": [
+    {
+      "_uid": "SGMOW-244_1798523655987",
+      "receipt_no": "SGMOW-244",
+      "date": "29/12/2026, 11:24:15 am",
+      "target": "MYSELF (LIC)",
+      "id": "938753180",
+      "amount": "8585",
+      "mode": "Credit Card",
+      "notes": "HDFC 7277/HGANP0C83A0257341601"
+    },
     {
       "_uid": "SGMOW-243_1798282558409",
       "receipt_no": "SGMOW-243",
@@ -4573,5 +4585,5 @@
       "_uid": "SGMOW-1_430017341264_73_1797423538301"
     }
   ],
-  "receipt_counter": 243
+  "receipt_counter": 244
 }
